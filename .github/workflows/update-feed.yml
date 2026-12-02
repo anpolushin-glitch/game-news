@@ -32,7 +32,7 @@ jobs:
                   if data.get("status") == "ok":
                       for it in data.get("items", []):
                           if it.get("title") and it.get("link"):
-                              items.append({"title": it["title"], "link": it["link"], "src": u.split("rss_url=")[1][:30], "pub": it.get("pubDate",""), "img": (it.get("thumbnail") or it.get("enclosure", {}).get("url") or "") if isinstance((it.get("thumbnail") or it.get("enclosure", {}).get("url") or ""), str) and (it.get("thumbnail") or "").startswith("http") else ""})
+                              items.append({"title": it["title"], "link": it["link"], "src": u.split("rss_url=")[1][:30], "pub": it.get("pubDate",""), "img": "img": (it.get("enclosure", {}).get("link") or it.get("thumbnail") or (it.get("description") or "")[:0] or "") if isinstance((it.get("enclosure", {}).get("link") or it.get("thumbnail") or ""), str) and (it.get("enclosure", {}).get("link") or it.get("thumbnail") or "").startswith("http") else ""})
               except Exception:
                   pass
           items.sort(key=lambda x: x.get("pub",""), reverse=True)
