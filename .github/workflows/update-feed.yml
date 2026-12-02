@@ -10,29 +10,51 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: build feed
+          - name: build feed
         run: |
           python - <<'PY'
-          import json, urllib.request
+          import json, urllib.request, xml.etree.ElementTree as ET
           urls = [
-            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fstopgame.ru%2Frss%2Fnews",
-            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fdtf.ru%2Fgames%2Frss",
-            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fhabr.com%2Fru%2Frss%2Fhub%2Fgamedev%2F",
-            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fwww.goha.ru%2Frss%2Fvideogames",
-            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fwww.playground.ru%2Frss%2Fnews",
-            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fkanobu.ru%2Frss",
-            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fvgtimes.ru%2Frss"
+            "https://stopgame.ru/rss/news",
+            "https://dtf.ru/games/rss",
+            "https://habr.com/ru/rss/hub/gamedev/",
+            "https://www.goha.ru/rss/videogames",
+            "https://www.playground.ru/rss/news",
+            "https://kanobu.ru/rss",
+            "https://vgtimes.ru/rss"
           ]
+          def img_of(it):
+              cands = []
+              enc = it.find("enclosure")
+              if enc is not None and enc.get("url"):
+                  cands.append(enc.get("url"))
+              mc = it.find("{http://search.yahoo.com/mrss/}content")
+              if mc is not None and mc.get("url"):
+                  cands.append(mc.get("url"))
+              img = it.find("image")
+              if img is not None and img.text:
+                  cands.append(img.text.strip())
+              for t in it.findall(".//"):
+                  if t.tag.lower() in ("media:content", "media:thumbnail", "content") and t.get("url"):
+                      cands.append(t.get("url"))
+              for c in cands:
+                  if isinstance(c, str) and c.startswith("http"):
+                      return c
+              return ""
           items = []
           for u in urls:
               try:
                   req = urllib.request.Request(u, headers={"User-Agent": "GameNews/1.0"})
                   with urllib.request.urlopen(req, timeout=20) as r:
-                      data = json.load(r)
-                  if data.get("status") == "ok":
-                      for it in data.get("items", []):
-                          if it.get("title") and it.get("link"):
-                              items.append({"title": it["title"], "link": it["link"], "src": u.split("rss_url=")[1][:30], "pub": it.get("pubDate",""), "img": "img": (it.get("enclosure", {}).get("link") or it.get("thumbnail") or (it.get("description") or "")[:0] or "") if isinstance((it.get("enclosure", {}).get("link") or it.get("thumbnail") or ""), str) and (it.get("enclosure", {}).get("link") or it.get("thumbnail") or "").startswith("http") else ""})
+                      text = r.read().decode("utf-8", "replace")
+                  root = ET.fromstring(text)
+                  for it in root.iter("item"):
+                      title = it.findtext("title") or ""
+                      link = it.findtext("link") or ""
+                      if title and link:
+                          pub = it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date") or ""
+                          src = u.split("//", 1)[-1].split("/", 1)[0]
+                          items.append({"title": title, "link": link, "src": src[:30], "pub": pub, "img": img_of(it)})
               except Exception:
                   pass
           items.sort(key=lambda x: x.get("pub",""), reverse=True)
