@@ -35,7 +35,7 @@ jobs:
                               items.append({"title": it["title"], "link": it["link"], "src": u.split("rss_url=")[1][:30], "pub": it.get("pubDate",""), "img": (it.get("thumbnail") or it.get("enclosure", {}).get("url") or "") if isinstance((it.get("thumbnail") or it.get("enclosure", {}).get("url") or ""), str) and (it.get("thumbnail") or "").startswith("http") else ""})
               except Exception:
                   pass
-          items.sort(key=lambda x: x.get("pub", ""), reverse=True)
+          items.sort(key=lambda x: x.get("pub",""), reverse=True)
           with open("feed.json", "w", encoding="utf-8") as f:
               json.dump({"items": items[:120]}, f, ensure_ascii=False)
           print("OK", len(items))
