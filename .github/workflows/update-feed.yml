@@ -1,0 +1,49 @@
+name: update-feed
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: build feed
+        run: |
+          python - <<'PY'
+          import json, urllib.request
+          urls = [
+            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fstopgame.ru%2Frss%2Fnews",
+            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fdtf.ru%2Fgames%2Frss",
+            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fhabr.com%2Fru%2Frss%2Fhub%2Fgamedev%2F",
+            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fwww.goha.ru%2Frss%2Fvideogames",
+            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fwww.playground.ru%2Frss%2Fnews",
+            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fkanobu.ru%2Frss",
+            "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fvgtimes.ru%2Frss"
+          ]
+          items = []
+          for u in urls:
+              try:
+                  req = urllib.request.Request(u, headers={"User-Agent": "GameNews/1.0"})
+                  with urllib.request.urlopen(req, timeout=20) as r:
+                      data = json.load(r)
+                  if data.get("status") == "ok":
+                      for it in data.get("items", []):
+                          if it.get("title") and it.get("link"):
+                              items.append({"title": it["title"], "link": it["link"], "src": u.split("rss_url=")[1][:30], "pub": it.get("pubDate", "")})
+              except Exception:
+                  pass
+          items.sort(key=lambda x: x.get("pub", ""), reverse=True)
+          with open("feed.json", "w", encoding="utf-8") as f:
+              json.dump({"items": items[:120]}, f, ensure_ascii=False)
+          print("OK", len(items))
+          PY
+      - name: commit feed
+        run: |
+          git config user.name "actions-bot"
+          git config user.email "actions@github.com"
+          git add feed.json
+          git commit -m "update feed" || echo "no changes"
+          git push
