@@ -95,7 +95,7 @@
     if (!articles.length) { feedEl.innerHTML = `<div class="err">Не получилось подтянуть ленты.<br>Проверьте интернет и нажмите «Обновить»</div>`; return; }
     feedEl.innerHTML = articles.map(a => {
       const when = a.pub ? new Date(a.pub).toLocaleDateString("ru-RU", {day:"numeric", month:"short"}) : "";
-      const img = a.img ? `<img src="${a.img}" loading="lazy" alt="" onerror="this.style.display='none'">` : "";
+      const img = a.img ? `<img loading="lazy" alt="" onerror="this.style.display='none'" id="01a23793-30b3-70c7-82ea-53a8423ec61b">` : "";
       return `<article class="card"><div class="src">${a.src}</div><a href="${a.link}" target="_blank" rel="noopener">${img}<h2>${a.title}</h2><div class="time">${when}</div></a></article>`;
     }).join("");
   }
