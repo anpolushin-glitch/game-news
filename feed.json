@@ -1,6 +1,38 @@
 {
- "updated": 1796582722,
+ "updated": 1796586426,
  "items": [
+  {
+   "title": "Как установить DLSS 5 через DLSS 5 Swapper: инструкция, откат и ошибки",
+   "url": "https://vgtimes.ru/guides/176967-kak-ustanovit-dlss-5-cherez-dlss-5-swapper-poshagovaya-instrukciya-otkat-i-chastye-oshibki.html",
+   "source": "VGTimes",
+   "time": 1796585975,
+   "image": "https://files.vgtimes.ru/posts/2026-12/kak-ustanovit-dlss-5-cherez-dlss-5-swapper-poshagovaya-instrukciya-otkat-i-chastye-oshibki-176967.webp",
+   "text": "NVIDIA выпустила DLSS 5 с нейронным рендерингом 3 сентября 2026 года вместе с драйвером Game Ready 616.64 WHQL. Официально технология работает на видеокартах RTX 50 и в нескольких…"
+  },
+  {
+   "title": "Неофициальный ПК-порт GTA 6 запустили в 4К при 30-50 FPS — видео",
+   "url": "https://vgtimes.ru/gaming-news/176966-neoficialnyy-pk-port-gta-6-dostig-60-fps-s-dlss-no-vyletaet-kazhdye-1530-minut.html",
+   "source": "VGTimes",
+   "time": 1796585647,
+   "image": "https://files.vgtimes.ru/posts/2026-12/neoficialnyy-pk-port-gta-6-dostig-60-fps-s-dlss-no-vyletaet-kazhdye-1530-minut-176966.webp",
+   "text": "В сети появилась новая неофициальная тестовая сборка GTA 6 под названием CNF, позволяющая запускать ранний билд игры на ПК со скоростью 30-50 кадров в секунду в разрешении 4K с…"
+  },
+  {
+   "title": "3D-иллюстрации с персонажами World of Warcraft от Elwynn Bakery",
+   "url": "https://www.noob-club.ru/index.php?topic=112771.0",
+   "source": "Noob Club",
+   "time": 1796585333,
+   "image": "https://images.noob-club.ru/news/2026/12/615/1hkoavpjzi.jpg",
+   "text": "В сообществе World of Warcraft есть немало творческих игроков, которые, пусть даже иметь дело с 3D довольно непросто, занимаются обработкой внутриигровых моделей персонажей и…"
+  },
+  {
+   "title": "Издательство EA закрыло 15 игр за 2026 год, включая Anthem, Real Racing 3 и The Sims Mobile",
+   "url": "https://www.goha.ru/izdatelstvo-ea-zakrylo-15-igr-za-2026-god-vklyuchaya-anthem-real-racing-3-i-the-sims-mobile-dm7eaj",
+   "source": "GoHa",
+   "time": 1796583600,
+   "image": "https://images.goha.ru/E:Bh/Kr/QvmpQxZ9hZ.jpg",
+   "text": "Издательство Electronic Arts за 2026 год навсегда закрыло 15 игр, среди которых оказались сетевой экшен Anthem, гоночный симулятор Real Racing 3 и мобильная The Sims Mobile.…"
+  },
   {
    "title": "Реинкарнация шедевра: Обзор The Legend of Zelda: Ocarina of Time",
    "url": "https://gamemag.ru/reviews/reinkarnaciya-shedevra-obzor-the-legend-of-zelda-ocarina-of-time",
@@ -1058,14 +1090,6 @@
    "text": "Заключительным боссом Ядра мира станет Ксал'атат, и герои наконец смогут сразиться со злодейской, жаждущей заполучить душу Азерот. На PTR сражение с этим боссом не будет доступно…"
   },
   {
-   "title": "Гильдия Echo организует гонку прогресса в начальных рейдах Forever",
-   "url": "https://www.noob-club.ru/index.php?topic=112757.0",
-   "source": "Noob Club",
-   "time": 1796534826,
-   "image": "https://images.noob-club.ru/news/2026/12/615/e94yeg2utm.jpg",
-   "text": "Ночь 10 декабря для прохождения станут доступны начальные рейды Forever: группы искателей приключений повторно навестят Логово Ониксии и впервые заглянут в Обитель и на Гору…"
-  },
-  {
    "title": "Смертельно больной фанат смог протестировать The Elder Scrolls VI: Sentinel и остался в восторге",
    "url": "https://www.igromania.ru/news/170461/smertelno-bolnoj-fanat-smog-protestirovat-the-elder-scrolls-vi-sentinel-i-ostalsya-v-vostorge/",
    "source": "Игромания",
@@ -1096,14 +1120,6 @@
    "time": 1796503855,
    "image": "https://images.goha.ru/E:Be/X7/z6Ea2wR7PZ.jpg",
    "text": "Клиент использует графический API Metal и поддерживает чипы M1 Pro и более новые модели.Читать дальше →"
-  },
-  {
-   "title": "Loftia: первое зимнее обновление выйдет 18 декабря",
-   "url": "https://www.goha.ru/loftia-pervoe-zimnee-obnovlenie-vyjdet-18-dekabrya-dXRPnA",
-   "source": "GoHa",
-   "time": 1796503500,
-   "image": "https://images.goha.ru/E:CL/sN/HfljTNLoXo.jpg",
-   "text": "Разработчики также готовят новый мировой проект, зимние наряды, украшения и праздничные сундуки.Читать дальше →"
   },
   {
    "title": "Анонс Velvet: Borrowed Light — смеси Guitar Hero, платформера и симулятора свиданий",
@@ -1184,22 +1200,6 @@
    "time": 1796495559,
    "image": "https://coop-land.ru/uploads/posts/2026-12/1796495283_bitcraft-online-official-1.0-launch-gameplay-trailer-4k-0-3-screenshot.jpg",
    "text": "Теперь независимые студии и всякие энтузиасты могут воспользоваться наработками амбициозной MMO для собственных проектов."
-  },
-  {
-   "title": "Гейм-директор Crusader Kings III признался, что использовал ИИ для написания текстов",
-   "url": "https://stopgame.ru/newsdata/73764/geym_direktor_crusader_kings_iii_priznalsya_chto_ispolzoval_ii_dlya_napisaniya_tekstov",
-   "source": "StopGame",
-   "time": 1796494270,
-   "image": "https://images.stopgame.ru/news/2026/12/05/cNU7Fy64Y.jpg",
-   "text": "Гейм-директор Crusader Kings III Александр Ольтнер (Alexander Oltner) взял на себя ответственность за неудачные тексты из дополнения Silk and Silver. Студия перепишет их до…"
-  },
-  {
-   "title": "СМИ: Star Wars Eclipse глубоко увязла в производственном аду, но фанатам «Звёздных войн» скучать не придётся",
-   "url": "https://gamemag.ru/news/202432/star-wars-eclipse-development-hell-jedi-3-kotor-remake-tga-2026",
-   "source": "GameMag",
-   "time": 1796493840,
-   "image": "https://gamemag.ru/images/cache/News/News202432/a749bf0242-1_450x350.webp",
-   "text": "The Game Awards 2026 может оказаться богатой на анонсы для поклонников «Звёздных войн»."
   }
  ]
 }
