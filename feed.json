@@ -1,8 +1,48 @@
 {
- "updated": 1796680301,
+ "updated": 1796684143,
  "items": [
   {
-   "title": "Геймеры в шоке: Genshin вылетел к третьему этапу голосования Players’ Voice TGA 2026",
+   "title": "Портативная PlayStation 2 без эмуляции: моддер собрал консоль, которая 4,5 часа работает без подзарядки и запускает игры с SD-карты",
+   "url": "https://vgtimes.ru/tech-and-hardware/177114-modder-sozdal-portativnuyu-playstation-2-i-potratil-tysyachi-chasov-na-ee-ispytaniya.html",
+   "source": "VGTimes",
+   "time": 1796682736,
+   "image": "https://files.vgtimes.ru/posts/2026-12/modder-sozdal-portativnuyu-playstation-2-i-potratil-tysyachi-chasov-na-ee-ispytaniya-177114.webp",
+   "text": "Пятидюймовый экран, стики от Switch, кнопки от PS Vita, а внутри — настоящий процессор Emotion Engine вместо эмулятора. Автор работал над консолью три года и за последний год…"
+  },
+  {
+   "title": "Игроки снова в шоке от размера Path of Exile 2 — 150 ГБ звучат как «плохая оптимизация»",
+   "url": "https://www.goha.ru/igroki-snova-v-shoke-ot-razmera-path-of-exile-2-150-gb-zvuchat-kak-plohaya-optimizaciya-dB0Bw9",
+   "source": "GoHa",
+   "time": 1796682697,
+   "image": "https://images.goha.ru/E:Bv/uQ/eH67o6o16q.jpg",
+   "text": "Студия Grinding Gear Games опубликовала FAQ к релизу версии 1.0 для Path of Exile 2, назначенному на 11 декабря 2026 года.Читать дальше →"
+  },
+  {
+   "title": "Assassin's Creed Black Flag Resynced получит финальный патч сегодня: студия закрывает поддержку игры",
+   "url": "https://www.goha.ru/assassins-creed-black-flag-resynced-poluchit-finalnyj-patch-segodnya-studiya-zakryvaet-podderzhku-igry-xzBMbk",
+   "source": "GoHa",
+   "time": 1796681471,
+   "image": "https://images.goha.ru/E:NU/tq/DozF4aa2La.jpg",
+   "text": "Студия Ubisoft объявила о выходе последнего обновления с исправлением ошибок для Assassin's Creed Black Flag Resynced. Читать дальше →"
+  },
+  {
+   "title": "Утечка исходников Portal 2 могла аукнуться игрокам: Valve отключила поиск случайных напарников в кооперативе",
+   "url": "https://vgtimes.ru/gaming-news/177112-v-portal-2-otklyuchili-podbor-sluchaynyh-naparnikov-na-fone-opaseniy-vzloma-cherez-uyazvimost.html",
+   "source": "VGTimes",
+   "time": 1796680628,
+   "image": "https://files.vgtimes.ru/posts/2026-12/v-portal-2-otklyuchili-podbor-sluchaynyh-naparnikov-na-fone-opaseniy-vzloma-cherez-uyazvimost-177112.webp",
+   "text": "Всего за неделю в сеть утекли исходные коды Portal 2 и Left 4 Dead 2, а теперь Valve внезапно убрала подбор игроков из своей самой известной кооперативной головоломки. Связь между…"
+  },
+  {
+   "title": "Зал монументов в Guild Wars 2 свяжет игру с Guild Wars 3: подробности сегодняшнего обновления",
+   "url": "https://www.goha.ru/zal-monumentov-v-guild-wars-2-svyazhet-igru-s-guild-wars-3-podrobnosti-segodnyashnego-obnovleniya-xRrMXz",
+   "source": "GoHa",
+   "time": 1796680379,
+   "image": "https://images.goha.ru/E:N4/oq/35AxKqOwRp.jpg",
+   "text": "В Guild Wars 2 8 декабря появится обновленная система Зала монументов, которая связывает текущую игру с будущей Guild Wars 3. Читать дальше →"
+  },
+  {
+   "title": "Геймеры в шоке: Genshin вылетела к третьему этапу голосования Players’ Voice TGA 2026",
    "url": "https://www.goha.ru/gejmery-v-shoke-genshin-vyletel-k-tretemu-etapu-golosovaniya-players-voice-tga-2026-dZ1nrb",
    "source": "GoHa",
    "time": 1796679712,
@@ -26,7 +66,7 @@
    "text": "Аналитика сообщества ASGC от Амира Сатвата показала закрытие более 200 игровых студий за последние четыре года против 58 с 2017 по 2021 год.Читать дальше →"
   },
   {
-   "title": "2 200 лет истории исчезли за пять лет: с 2022 года закрылись 203 игровые студии — вчетверо больше, чем раньше",
+   "title": "2 200 лет истории исчезли за пять лет: с 2022 года закрылись 203 игровые студии — почти вчетверо больше, чем раньше",
    "url": "https://vgtimes.ru/gaming-news/177109-za-chetyre-goda-zakrylis-203-igrovye-studii-a-v-2026-m-uvolili-14-666-chelovek.html",
    "source": "VGTimes",
    "time": 1796678903,
@@ -82,12 +122,20 @@
    "text": "Глава Xbox Аша Шарма сообщила, что благодаря нововведению время регистрации сократилось практически вдвое — с 26,9 до 14,4 секунды."
   },
   {
-   "title": "Electronic Arts убрала упоминание о переводе Marvel's Iron Man на русский язык со страницы игры в Steam",
-   "url": "https://gamemag.ru/news/202451/marvels-iron-man-steam-ai-disclosure-suggests-ea-doesnt-know-if-or-where-it-used-ai-generative-ai-ma",
+   "title": "Сложно, но возможно: Atlus может взяться за создание ремейков Persona и Persona 2",
+   "url": "https://gamemag.ru/news/202458/persona-1-and-2-remakes-would-be-difficult-but-still-possible-atlus-lead-says",
    "source": "GameMag",
    "time": 1796677020,
-   "image": "https://gamemag.ru/images/cache/News/News202451/621be4b402-1_450x350.webp",
-   "text": "С момента выхода Dragon Age: The Veilguard в 2024 году текстовый русский перевод от Electronic Arts получали только спортивные симуляторы."
+   "image": "https://gamemag.ru/images/cache/News/News202458/17b06f592c-1_450x350.webp",
+   "text": "Главная проблема заключается в том, что в Atlus осталось совсем мало разработчиков, стоявших у истоков серии."
+  },
+  {
+   "title": "Larian Studios сделает мир Divinity гораздо интерактивнее по сравнению с Baldur’s Gate 3",
+   "url": "https://gamemag.ru/news/202457/free-of-baldurs-gate-3s-d-and-d-rules-divinity-promises-more-elemental-interactions-in-a-zelda-breat",
+   "source": "GameMag",
+   "time": 1796676960,
+   "image": "https://gamemag.ru/images/cache/News/News202457/86495a3f78-1_450x350.webp",
+   "text": "Концепцию можно сравнить с подходом Nintendo к созданию игрового мира The Legend of Zelda: Breath of the Wild."
   },
   {
    "title": "Ёсукэ в мусорном баке и Тедди в роли школьника: Atlus показала будни команды расследования из Persona 4 Revival",
@@ -96,6 +144,14 @@
    "time": 1796676927,
    "image": "https://files.vgtimes.ru/posts/2026-12/v-persona-4-revival-pokazali-komandu-syschikov-geroi-raskroyut-tayny-i-probudyat-persony-177105.webp",
    "text": "До выхода ремейка осталось чуть больше двух месяцев, и вместо очередной порции боёв Atlus показала то, за что Persona 4 любят до сих пор: дурацкие школьные будни, перепалки друзей…"
+  },
+  {
+   "title": "Electronic Arts убрала упоминание о переводе Marvel's Iron Man на русский язык со страницы игры в Steam",
+   "url": "https://gamemag.ru/news/202451/marvels-iron-man-steam-ai-disclosure-suggests-ea-doesnt-know-if-or-where-it-used-ai-generative-ai-ma",
+   "source": "GameMag",
+   "time": 1796676900,
+   "image": "https://gamemag.ru/images/cache/News/News202451/621be4b402-1_450x350.webp",
+   "text": "С момента выхода Dragon Age: The Veilguard в 2024 году текстовый русский перевод от Electronic Arts получали только спортивные симуляторы."
   },
   {
    "title": "В Marathon добавят первый постоянный PvE-режим — обновление «Симбиоз» выйдет 8 декабря",
@@ -394,12 +450,12 @@
    "text": "Эшли Уильямс почти двадцать лет носит в фандоме Mass Effect клеймо главной ксенофобки \"Нормандии\", хотя Гаррус и Грант при ней говорят вещи заметно жёстче. Свежим поводом стала…"
   },
   {
-   "title": "Blizzard подвели итоги 2026 года и поделились интересной статистикой о своих играх",
+   "title": "Blizzard подвела итоги 2026 года и поделились интересной статистикой о своих играх",
    "url": "https://www.noob-club.ru/index.php?topic=112787.0",
    "source": "Noob Club",
    "time": 1796667233,
    "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/1t/1T1RRE443F0A1795563845889.jpg?imwidth=600",
-   "text": "В опубликованной на официальном сайте статье Blizzard подвели итоги 2026 года и поделились некоторой развлекательной статистикой о своих играх.Читать далее"
+   "text": "В опубликованной на официальном сайте статье Blizzard подвела итоги 2026 года и поделились некоторой развлекательной статистикой о своих играх. Немного позднее игроки смогут…"
   },
   {
    "title": "Для Skyrim вышло неофициальное сюжетное дополнение Sjolthryn в духе Morrowind",
@@ -858,14 +914,6 @@
    "text": "Главный редактор иранского издания Gamefa Мохаммадхоссейн Карими заявил, что его оценку GTA 6 в 8 из 10 баллов заменили на 10 без согласия. Читать дальше →"
   },
   {
-   "title": "ИИ-апскейлинг в патенте Sony может помочь PS6 достичь 4K при 120 FPS",
-   "url": "https://vgtimes.ru/tech-and-hardware/177034-ii-apskeyling-v-patente-sony-mozhet-pomoch-ps6-dostich-4k-pri-120-fps.html",
-   "source": "VGTimes",
-   "time": 1796656358,
-   "image": "https://files.vgtimes.ru/posts/2026-12/ii-apskeyling-v-patente-sony-mozhet-pomoch-ps6-dostich-4k-pri-120-fps-177034.webp",
-   "text": "В США 3 декабря 2026 года опубликовали патент Sony Interactive Entertainment на Adaptive Super Resolution — технологию, которая может улучшить апскейлинг и помочь повысить частоту…"
-  },
-  {
    "title": "VALORANT получит свой короткий метр — его покажут в январе 2027, а пока лишь тизер",
    "url": "https://www.goha.ru/valorant-poluchit-svoj-korotkij-metr-ego-pokazhut-v-yanvare-2027-a-poka-lish-tizer-ljjrNy",
    "source": "GoHa",
@@ -952,14 +1000,6 @@
    "time": 1796655247,
    "image": "https://images.goha.ru/E:DH/LQ/VMd9q9ApGX.jpg",
    "text": "Сооснователь BioWare Трент Остер рассказал в соцсетях о сложностях в попытках спасти Mass Effect и Dragon Age после закрытия студии издательством Electronic Arts. Читать дальше →"
-  },
-  {
-   "title": "Представлен первый взгляд на официальный короткометражный фильм по VALORANT",
-   "url": "https://vgtimes.ru/movies-and-tv-series/177033-predstavlen-pervyy-vzglyad-na-oficialnyy-korotkometrazhnyy-film-po-valorant.html",
-   "source": "VGTimes",
-   "time": 1796655077,
-   "image": "https://files.vgtimes.ru/posts/2026-12/predstavlen-pervyy-vzglyad-na-oficialnyy-korotkometrazhnyy-film-po-valorant-177033.webp",
-   "text": "Riot Games представила первый тизер короткометражного фильма по мотивам VALORANT. Над анимацией работает французская студия Fortiche Production, известная по сериалу «Аркейн»…"
   },
   {
    "title": "Инсайдеры: Spyro: A Realm Beyond выйдет в марте 2027 года — предзаказы откроются сразу после The Game Awards",
@@ -1160,46 +1200,6 @@
    "time": 1796649068,
    "image": "https://images.goha.ru/E:CA/0r/7TnRAhy8Sr.jpg",
    "text": "Издатель Netmarble готовит глобальное празднование десятилетия мобильной многопользовательской игры Lineage 2: Revolution, вышедшей 14 декабря 2016 года. Читать дальше →"
-  },
-  {
-   "title": "Ветераны Path of Exile 2 призвали новичков не выбирать режим Standard на релизе 11 декабря 2026 года",
-   "url": "https://www.goha.ru/veterany-path-of-exile-2-prizvali-novichkov-ne-vybirat-rezhim-standard-na-relize-11-dekabrya-2026-goda-ln7jN8",
-   "source": "GoHa",
-   "time": 1796648837,
-   "image": "https://images.goha.ru/E:Bs/va/MlWd7BWGh3.jpg",
-   "text": "Бесплатный релиз ролевого экшена Path of Exile 2 состоится 11 декабря 2026 года в 22:00 по московскому времени.Читать дальше →"
-  },
-  {
-   "title": "Хайп-трейлер The Game Awards 2026 с претендентами на награды",
-   "url": "https://www.goha.ru/hajp-trejler-the-game-awards-2026-s-pretendentami-na-nagrady-40LYJL",
-   "source": "GoHa",
-   "time": 1796648820,
-   "image": "https://images.goha.ru/E:Co/xT/Pe6vkMzLNC.jpg",
-   "text": "Джефф Кили готовится к The Game Awards 2026 — начало 11 декабря в 03:30 МСК — и пытается привлечь аудиторию, на этот раз при помощи хайп-трейлера с лучшими проектами уходящего…"
-  },
-  {
-   "title": "Классовый праздник Покров для Жрецов пройдет в «Аллодах Онлайн» с 7 по 14 декабря 2026 года",
-   "url": "https://www.goha.ru/klassovyj-prazdnik-pokrov-dlya-zhrecov-projdet-v-allodah-onlajn-s-7-po-14-dekabrya-2026-goda-lWoPew",
-   "source": "GoHa",
-   "time": 1796648701,
-   "image": "https://images.goha.ru/E:CL/vu/7xjwI7Coy2.jpg",
-   "text": "В MMORPG «Аллоды Онлайн» стартовало ежегодное классовое событие Покров, посвященное Жрецам Лиги и Империи. Празднование началось 7 декабря и продлится до 14 декабря 2026…"
-  },
-  {
-   "title": "В Steam вышла игра, в которой нужно с нуля собрать собственную видеокарту",
-   "url": "https://shazoo.ru/2026/12/07/195200/v-steam-vysla-igra-v-kotoroi-nuzno-s-nulia-sobrat-sobstvennuiu-videokartu",
-   "source": "Shazoo",
-   "time": 1796648400,
-   "image": "https://cdn.shazoo.ru/894277_YIsJqOU_gpu.jpg",
-   "text": "За последние годы видеокарты из железа для геймеров превратились в один из главных ресурсов ИИ-индустрии. Дата-центры скупают графические чипы и видеопамять, и цены на…"
-  },
-  {
-   "title": "Разработчики The First Descendant рассказали про режим Colosseum-A и первое оружие ближнего боя высшего ранга",
-   "url": "https://www.goha.ru/razrabotchiki-the-first-descendant-rasskazali-pro-rezhim-colosseum-a-i-pervoe-oruzhie-blizhnego-boya-vysshego-ranga-x1DrLr",
-   "source": "GoHa",
-   "time": 1796648063,
-   "image": "https://images.goha.ru/E:NX/Xj/3ixcOqYxa3.jpg",
-   "text": "10 декабря The First Descendant получит крупное обновление с новым командным режимом Colosseum-A, первым трансцендентным оружием ближнего боя Thunderclap и переработкой нескольких…"
   }
  ]
 }
