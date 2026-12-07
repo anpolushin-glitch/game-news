@@ -1,6 +1,222 @@
 {
- "updated": 1796654915,
+ "updated": 1796659193,
  "items": [
+  {
+   "title": "«Мы верим в неё»: Разработчики Beyond Good & Evil 2 намерены довести игру до релиза",
+   "url": "https://gamemag.ru/news/202447/beyond-good-and-evil-2-still-in-development-christophe-heral",
+   "source": "GameMag",
+   "time": 1796658840,
+   "image": "https://gamemag.ru/images/cache/News/News202447/17bdf667bf-1_450x350.webp",
+   "text": "Команда по-прежнему верит в потенциал космического приключения и намерена довести его разработку до конца."
+  },
+  {
+   "title": "Epic Games продолжит использовать ИИ в Fortnite, несмотря на критику игроков",
+   "url": "https://vgtimes.ru/gaming-news/177040-epic-games-prodolzhit-ispolzovat-ii-v-fortnite-nesmotrya-na-kritiku-igrokov.html",
+   "source": "VGTimes",
+   "time": 1796658631,
+   "image": "https://files.vgtimes.ru/posts/2026-12/epic-games-prodolzhit-ispolzovat-ii-v-fortnite-nesmotrya-na-kritiku-igrokov-177040.webp",
+   "text": "Генеральный директор Epic Games Тим Суини (Tim Sweeney) заявил, что компания не отказывается от ИИ в Fortnite после критики игроков из-за нового сезона. Он подтвердил, что Epic…"
+  },
+  {
+   "title": "«Ведьмин лес» уже появился в «цифре» — его называют претендентом на «Оскар»",
+   "url": "https://vgtimes.ru/movies-and-tv-series/177038-vedmin-les-vyshel-v-cifre-kritiki-nazyvayut-ego-glavnym-pretendentom-na-oskar2026.html",
+   "source": "VGTimes",
+   "time": 1796658392,
+   "image": "https://files.vgtimes.ru/posts/2026-12/vedmin-les-vyshel-v-cifre-kritiki-nazyvayut-ego-glavnym-pretendentom-na-oskar2026-177038.webp",
+   "text": "К 7 декабря анимационный фильм «Ведьмин лес» (Wildwood) студии Laika появился на пиратских сайтах. Официальный цифровой релиз мультфильма запланирован на 8 декабря. Тем временем…"
+  },
+  {
+   "title": "Уютный симулятор магазина Tiny Shop: Make It Cozy выйдет 19 января",
+   "url": "https://www.igromania.ru/news/170490/uyutnyij-simulyator-magazina-tiny-shop-make-it-cozy-vyijdet-19-yanvarya/",
+   "source": "Игромания",
+   "time": 1796658071,
+   "image": "https://newcdn.igromania.ru//r/66b14109a091bbabb12b8a2c1ef1c90c/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/7/10bf08f8-8aa0-4035-9c6e-100369dc8847.jpg",
+   "text": "Симулятор магазина Tiny Shop: Make It Cozy обрёл дату релиза в Steam — управлять собственной уютной лавочкой можно будет с 19 января. Дату релиза разработчики объявили в свежем…"
+  },
+  {
+   "title": "На ПК вышел неофициальный порт первой Saints Row с трассировкой лучей и генерацией кадров",
+   "url": "https://vgtimes.ru/gaming-news/177037-dlya-saints-row-na-pk-vyshel-neoficialnyy-nativnyy-port-s-rtx-vulkan-i-snyatym-ogranicheniem-v-30-kadrov.html",
+   "source": "VGTimes",
+   "time": 1796657578,
+   "image": "https://files.vgtimes.ru/posts/2026-12/dlya-saints-row-na-pk-vyshel-neoficialnyy-nativnyy-port-s-rtx-vulkan-i-snyatym-ogranicheniem-v-30-kadrov-177037.webp",
+   "text": "Энтузиасты выпустили неофициальный нативный порт Saints Row для ПК, созданный на базе версии для Xbox 360"
+  },
+  {
+   "title": "Второй \"Дом у дороги\" с Джилленхолом и Палем выйдет в марте – смотрим трейлер",
+   "url": "https://shazoo.ru/2026/12/07/195236/vtoroi-dom-u-dorogi-s-dzillenxolom-i-palem-vyidet-v-marte-smotrim-treiler",
+   "source": "Shazoo",
+   "time": 1796657400,
+   "image": "https://cdn.shazoo.ru/894343_tmgdlp8_road-house-2.jpg",
+   "text": "Amazon MGM объявила дату премьеры \"Road House 2\" и представила первый трейлер боевика с Джейком Джилленхолом, котоырй вернётся к роли Далтона. Картину покажут 31 марта 2027 года,…"
+  },
+  {
+   "title": "OD Хидео Кодзимы могут показать на The Game Awards — на это намекнула фотография Джордана Пила",
+   "url": "https://vgtimes.ru/gaming-news/177041-od-hideo-kodzimy-mogut-pokazat-na-the-game-awards-na-eto-nameknula-fotografiya-dzhordana-pila.html",
+   "source": "VGTimes",
+   "time": 1796657195,
+   "image": "https://files.vgtimes.ru/posts/2026-12/od-hideo-kodzimy-mogut-pokazat-na-the-game-awards-na-eto-nameknula-fotografiya-dzhordana-pila-177041.webp",
+   "text": "Поклонники предположили, что хоррор OD от Хидео Кодзимы (Hideo Kojima) получит новый показ на предстоящей церемонии The Game Awards 2026. Поводом для обсуждений стала фотография…"
+  },
+  {
+   "title": "Авторы Games Without AI использовали ИИ везде, где могли, от рекламы до рассылки",
+   "url": "https://www.goha.ru/avtory-games-without-ai-ispolzovali-ii-vezde-gde-mogli-ot-reklamy-do-rassylki-lOmPRj",
+   "source": "GoHa",
+   "time": 1796657120,
+   "image": "https://images.goha.ru/E:CL/hx/XF0yAihrpY.jpg",
+   "text": "Фестиваль в Steam Games Without AI оказался в центре скандала после обвинений в применении генеративного ИИ для рассылок и рекламных материалов.Читать дальше →"
+  },
+  {
+   "title": "Продажи Grand Theft Auto 6 оценили в 58,5 млн копий и выручку в $5 млрд",
+   "url": "https://www.goha.ru/prodazhi-grand-theft-auto-6-ocenili-v-585-mln-kopij-i-vyruchku-v-5-mlrd-lPvqNw",
+   "source": "GoHa",
+   "time": 1796656960,
+   "image": "https://images.goha.ru/E:D2/q0/ViYAaqAXIr.jpg",
+   "text": "Аналитики GameDiscoverCo оценили продажи Grand Theft Auto 6 к концу ноября 2026 года примерно в 58,5 млн копий при $5 млрд выручки. Саймон Карлесс отметил, что реальный спрос…"
+  },
+  {
+   "title": "Моддеры показали снег в GTA 6, и зимняя Леонида выглядит невероятно",
+   "url": "https://shazoo.ru/2026/12/07/195195/moddery-pokazali-sneg-v-gta-6-i-zimniaia-leonida-vygliadit-neveroiatno",
+   "source": "Shazoo",
+   "time": 1796656800,
+   "image": "https://cdn.shazoo.ru/894263_aRZgWOh_gta-6.jpg",
+   "text": "С момента релиза 19 ноября GTA 6 успела пережить несколько историй, связанных с погодой. В первые дни после выхода игроки жаловались, что погодная система словно застывала на…"
+  },
+  {
+   "title": "А у вас в видеоигры играют? Скандал с оценкой GTA 6 в иранском игровом СМИ",
+   "url": "https://www.goha.ru/a-u-vas-v-videoigry-igrayut-skandal-s-ocenkoj-gta-6-v-iranskom-igrovom-smi-la5LN0",
+   "source": "GoHa",
+   "time": 1796656526,
+   "image": "https://images.goha.ru/E:DJ/zJ/BcjPNRAnVK.jpg",
+   "text": "Главный редактор иранского издания Gamefa Мохаммадхоссейн Карими заявил, что его оценку GTA 6 в 8 из 10 баллов заменили на 10 без согласия. Читать дальше →"
+  },
+  {
+   "title": "ИИ-апскейлинг в патенте Sony может помочь PS6 достичь 4K при 120 FPS",
+   "url": "https://vgtimes.ru/tech-and-hardware/177034-ii-apskeyling-v-patente-sony-mozhet-pomoch-ps6-dostich-4k-pri-120-fps.html",
+   "source": "VGTimes",
+   "time": 1796656358,
+   "image": "https://files.vgtimes.ru/posts/2026-12/ii-apskeyling-v-patente-sony-mozhet-pomoch-ps6-dostich-4k-pri-120-fps-177034.webp",
+   "text": "В США 3 декабря 2026 года опубликовали патент Sony Interactive Entertainment на Adaptive Super Resolution — технологию, которая может улучшить апскейлинг и помочь повысить частоту…"
+  },
+  {
+   "title": "VALORANT получит свой короткий метр — его покажут в январе 2027, а пока лишь тизер",
+   "url": "https://www.goha.ru/valorant-poluchit-svoj-korotkij-metr-ego-pokazhut-v-yanvare-2027-a-poka-lish-tizer-ljjrNy",
+   "source": "GoHa",
+   "time": 1796656300,
+   "image": "https://images.goha.ru/E:Bs/uw/qAWnIvMiKI.jpg",
+   "text": "Riot Games вместе со студией Fortiche представила короткий тизер 24-минутного анимационного фильма по шутеру VALORANT. Релиз картины запланирован на январь 2027 года, а…"
+  },
+  {
+   "title": "Ждём на PlayStation 6? Sony придумала способ ощутимо повысить качество графики без лишней нагрузки на консоль",
+   "url": "https://gamemag.ru/news/202446/playstation-6-4k-120-fps-target-sony-adaptive-super-resolution-16x-upscaling",
+   "source": "GameMag",
+   "time": 1796656020,
+   "image": "https://gamemag.ru/images/cache/News/News202446/7b73f84733-1_450x350.webp",
+   "text": "Описанная в новой патентной заявке компании технология получила название «Адаптивное суперразрешение»."
+  },
+  {
+   "title": "Приемник «Аркейна». Готовится короткометражка по Valorant",
+   "url": "https://coop-land.ru/news/37394-priemnik-arkeyna-gotovitsya-korotkometrazhka-po-valorant.html",
+   "source": "Coop-Land",
+   "time": 1796655736,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1796655673_2.jpg",
+   "text": "Премьера состоится в январе 2027 года."
+  },
+  {
+   "title": "Готовы к появлению Эллен и Астры? — стрим обновления 4.8 для Honkai: Star Rail пройдет в эту пятницу",
+   "url": "https://www.goha.ru/gotovy-k-poyavleniyu-ellen-i-astry-strim-obnovleniya-48-dlya-honkai-star-rail-projdet-v-etu-pyatnicu-dQYPNv",
+   "source": "GoHa",
+   "time": 1796655637,
+   "image": "https://images.goha.ru/E:BQ/Lw/pAMQ98Iy4Q.jpg",
+   "text": "Разработчики Honkai: Star Rail анонсировали специальный стрим версии 4.8, получившей название «Путешественник на кинопленке». Читать дальше →"
+  },
+  {
+   "title": "Возвращаемся в Раккун-Сити. Появились новые подробности DLC для Resident Evil Requiem",
+   "url": "https://coop-land.ru/news/37393-vozvraschaemsya-v-rakkun-siti-poyavilis-novye-podrobnosti-dlc-dlya-resident-evil-requiem.html",
+   "source": "Coop-Land",
+   "time": 1796655607,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1796655595_1.jpg",
+   "text": "Информацией поделился представитель Capcom."
+  },
+  {
+   "title": "Все о лошадях в средневековом симуляторе поселения Going Medieval",
+   "url": "https://www.goha.ru/vse-o-loshadyah-v-srednevekovom-simulyatore-poseleniya-going-medieval-lMoPyj",
+   "source": "GoHa",
+   "time": 1796655600,
+   "image": "https://images.goha.ru/E:N2/Kp/X49mFzmOqa.jpg",
+   "text": "Разработчики средневекового градостроительного симулятора Going Medieval рассказали о содержании следующего бесплатного обновления. Главными новинками станут ездовые животные,…"
+  },
+  {
+   "title": "Стримерша PrincessUnicorn рефанднула GTA 6 спустя пять часов из-за миссии с самолётом",
+   "url": "https://shazoo.ru/2026/12/07/195206/strimersa-princessunicorn-refandnula-gta-6-spustia-piat-casov-iz-za-missii-s-samoletom",
+   "source": "Shazoo",
+   "time": 1796655600,
+   "image": "https://cdn.shazoo.ru/894272_vK8nLGc_hyyjwqsayaalozh.jpeg",
+   "text": "Стримерша PrincessUnicorn с Twitch оформила возврат GTA 6 после пяти часов в игре, сославшись на несогласие с её контентом. Параллельно в сети разошлись клипы, где она пытается…"
+  },
+  {
+   "title": "Пройти Diablo II, используя только предметы, название которых начинается с буквы «A»? Легко!",
+   "url": "https://www.noob-club.ru/index.php?topic=112781.0",
+   "source": "Noob Club",
+   "time": 1796655422,
+   "image": "https://images.noob-club.ru/news/2021/09/615/jtfseiwmdv.jpg",
+   "text": "В Diablo II обычно смотрят на характеристики предмета, прежде чем его надеть. Alchemist_is_op же решил обращать внимание прежде всего на первую букву названия. Игрок взялся за…"
+  },
+  {
+   "title": "Кадзухиса Вада сообщил о внутреннем изучении вопроса о создании ремейков Persona 1 и Persona 2 в Atlus",
+   "url": "https://www.goha.ru/kadzuhisa-vada-soobshhil-o-vnutrennem-izuchenii-voprosa-o-sozdanii-remejkov-persona-1-i-persona-2-v-atlus-d2y5X1",
+   "source": "GoHa",
+   "time": 1796655415,
+   "image": "https://images.goha.ru/E:Ca/3f/BxKMiLdgiy.jpg",
+   "text": "Продюсер серии Persona Кадзухиса Вада рассказал в интервью, что студия Atlus изучает возможность создания ремейков Persona 1, Persona 2: Innocent Sin и Persona 2: Eternal…"
+  },
+  {
+   "title": "Номинанты на «Золотой глобус 2027»: «Одиссея», «Паук-Нуар», Паттинсон, Паскаль и Юрка Борисов",
+   "url": "https://www.goha.ru/nominanty-na-zolotoj-globus-2027-odisseya-pauk-nuar-pattinson-paskal-i-yurka-borisov-l5Z8G5",
+   "source": "GoHa",
+   "time": 1796655363,
+   "image": "https://images.goha.ru/E:Bh/Rj/fJxxN75WAn.jpg",
+   "text": "В ночь на 11 января 2027 года Голливудская ассоциация иностранной прессы традиционно вручит особо отличившимся статуэтки «Золотой глобус 2027», а вот и список претендентов.Читать…"
+  },
+  {
+   "title": "Marathon получила кинематографичный трейлер обновления «Симбиоз»",
+   "url": "https://www.igromania.ru/news/170489/marathon-poluchila-kinematografichnyij-trejler-obnovleniya-simbioz/",
+   "source": "Игромания",
+   "time": 1796655260,
+   "image": "https://newcdn.igromania.ru//r/fc48817c566f6f6cfe49c90dc2d7e831/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/7/e9cc23c0-06ef-45f5-8a05-63c7368977b6.jpg",
+   "text": "Студия Bungie выпустила кинематографичный трейлер Marathon (2026) — он посвящён обновлению «Симбиоз», которое выйдет уже завтра и запустит третий сезон."
+  },
+  {
+   "title": "Судьба Mass Effect 5: переговоры об инвестициях и господдержке сталкиваются с серьезными препятствиями",
+   "url": "https://www.goha.ru/sudba-mass-effect-5-peregovory-ob-investiciyah-i-gospodderzhke-stalkivayutsya-s-sereznymi-prepyatstviyami-lrV6NN",
+   "source": "GoHa",
+   "time": 1796655247,
+   "image": "https://images.goha.ru/E:DH/LQ/VMd9q9ApGX.jpg",
+   "text": "Сооснователь BioWare Трент Остер рассказал в соцсетях о сложностях в попытках спасти Mass Effect и Dragon Age после закрытия студии издательством Electronic Arts. Читать дальше →"
+  },
+  {
+   "title": "Представлен первый взгляд на официальный короткометражный фильм по VALORANT",
+   "url": "https://vgtimes.ru/movies-and-tv-series/177033-predstavlen-pervyy-vzglyad-na-oficialnyy-korotkometrazhnyy-film-po-valorant.html",
+   "source": "VGTimes",
+   "time": 1796655077,
+   "image": "https://files.vgtimes.ru/posts/2026-12/predstavlen-pervyy-vzglyad-na-oficialnyy-korotkometrazhnyy-film-po-valorant-177033.webp",
+   "text": "Riot Games представила первый тизер короткометражного фильма по мотивам VALORANT. Над анимацией работает французская студия Fortiche Production, известная по сериалу «Аркейн»…"
+  },
+  {
+   "title": "Инсайдеры: Spyro: A Realm Beyond выйдет в марте 2027 года — предзаказы откроются сразу после The Game Awards",
+   "url": "https://gamemag.ru/news/202445/spyro-a-realm-beyond-pre-orders-the-game-awards-2026",
+   "source": "GameMag",
+   "time": 1796655060,
+   "image": "https://gamemag.ru/images/cache/News/News202445/fdb00d8bfd-3_450x350.webp",
+   "text": "Новая игра про дракончика Спайро будет доступна на всех актуальных консолях и ПК."
+  },
+  {
+   "title": "Отец Mortal Kombat пока никуда не собирается уходить и гарантирует, что следующая Mortal Kombat точно не будет «очередным перезапуском»",
+   "url": "https://www.goha.ru/otec-mortal-kombat-poka-nikuda-ne-sobiraetsya-uhodit-i-garantiruet-chto-sleduyushhaya-mortal-kombat-tochno-ne-budet-ocherednym-perezapuskom-dYzWN7",
+   "source": "GoHa",
+   "time": 1796655035,
+   "image": "https://images.goha.ru/E:D5/pQ/F76WwqAMYD.jpg",
+   "text": "Создатель Mortal Kombat Эд Бун опроверг слухи о том, что следующая игра серии снова перезапустит сюжетную линию. Читать дальше →"
+  },
   {
    "title": "Crimson Desert купили уже 7 миллионов раз",
    "url": "https://www.goha.ru/crimson-desert-kupili-uzhe-7-millionov-raz-l9qRYg",
@@ -8,6 +224,14 @@
    "time": 1796654591,
    "image": "https://images.goha.ru/E:CO/Wv/UtoBIJ827g.jpg",
    "text": "Студия Pearl Abyss только что сообщила, что продажи базовой версии Crimson Desert превысили 7 миллионов копий по всему миру. Читать дальше →"
+  },
+  {
+   "title": "Джейсон Шрайер не слышал ни об одном мегасюрпризе для The Game Awards",
+   "url": "https://shazoo.ru/2026/12/07/195219/dzeison-sraier-ne-slysal-ni-ob-odnom-megasiurprize-dlia-the-game-awards",
+   "source": "Shazoo",
+   "time": 1796654400,
+   "image": "https://cdn.shazoo.ru/894300_3zamLMv_bioshock.jpg",
+   "text": "Джейсон Шрайер, журналист Bloomberg и, пожалуй, самый цитируемый инсайдер индустрии, признался, что не знает ни одного по-настоящему шокирующего анонса для грядущей The Game…"
   },
   {
    "title": "В World of Warcraft: Forever нашли скрытые таланты: один из них увеличивает урон на 10%",
@@ -32,6 +256,14 @@
    "time": 1796653740,
    "image": "https://gamemag.ru/images/cache/News/News202444/685418d8f8-1_450x350.webp",
    "text": "В сети раскритиковали новые образы персонажей Fortnite Infinite."
+  },
+  {
+   "title": "Соавтор Halo готов помочь в разработке новой части серии",
+   "url": "https://stopgame.ru/newsdata/73781/soavtor_halo_gotov_pomoch_v_razrabotke_novoy_chasti_serii",
+   "source": "StopGame",
+   "time": 1796653515,
+   "image": "https://images.stopgame.ru/news/2026/12/07/D4tujtxe.jpg",
+   "text": "Congratulations to the @MethodicalGames team taking the helm of the next chapter of Halo!Halo is a universe I’ve spent a huge part of my life building, and I’m excited to see…"
   },
   {
    "title": "Игроки нашли в GTA 6 открытку, которая может раскрывать место действия GTA 7",
@@ -80,6 +312,14 @@
    "time": 1796652325,
    "image": "https://images.goha.ru/E:D5/hk/sooLwV0MbW.jpg",
    "text": "В будущей картине с рабочим названием Star Wars: Episode 10 вместе с Рей в исполнении Дейзи Ридли появятся другие классические персонажи франшизы. Читать дальше →"
+  },
+  {
+   "title": "Приключенческий 3D-платформер Duskfade получил бесплатное DLC",
+   "url": "https://stopgame.ru/newsdata/73780/priklyuchencheskiy_3d_platformer_duskfade_poluchil_besplatnoe_dlc",
+   "source": "StopGame",
+   "time": 1796652224,
+   "image": "https://images.stopgame.ru/news/2026/12/07/NCCOmsAY.jpg",
+   "text": "Этим летом создатели «Похвальной» Clid the Snail из студии Weird Beluga выпустили свою новую игру в лице приключенческого экшен-платформера Duskfade. С момента релиза не прошло и…"
   },
   {
    "title": "Энтузиаст показал коллекцию из более чем 100 видеокарт, от 3dfx Voodoo до RTX 5090",
@@ -146,14 +386,6 @@
    "text": "Независимая студия Alientrap, которую геймеры могут помнить по Wytchwood, анонсировала свою новую игру. В этот раз команда трудится над красочным приключением Merky Bay про…"
   },
   {
-   "title": "Юра Борисов номинирован на лучшую мужскую роль на «Золотом глобусе»",
-   "url": "https://cyber.sports.ru/cinema/1117461075-yura-borisov-nominirovan-na-luchshuyu-muzhskuyu-rol-na-zolotom-globuse.html",
-   "source": "Sports Кибер",
-   "time": 1796650320,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/107/5/share/7c657d_no_text_300x300.jpg",
-   "text": "🐔А говорили курицы не летают... Юра Борисов  получил номинацию на «Золотом глобусе-2027». Российский актер поборется в категории «Лучшая мужская роль в фильме (комедия или…"
-  },
-  {
    "title": "Уязвимости Azure API Management попали в каталог эксплуатируемых: атаки на Equinor и Skagerak Energi",
    "url": "https://vgtimes.ru/tech-and-hardware/177021-ekstrennaya-mera-dlya-exchange-meshaet-pechatat-kalendari-i-otobrazhat-izobrazheniya.html",
    "source": "VGTimes",
@@ -200,14 +432,6 @@
    "time": 1796649431,
    "image": "https://images.goha.ru/E:BQ/57/NOJdZGoSH9.jpg",
    "text": "В многопользовательской ролевой игре SOL: enchant открылся новый игровой мир Infinity со стримерскими серверами Infinity 1 и Infinity 2. Читать дальше →"
-  },
-  {
-   "title": "Comic Con Игромир посетили 45 тысяч гостей. Фестиваль вернется в 2027 году",
-   "url": "https://cyber.sports.ru/games/1117461062-comic-con-igromir-posetili-45-tysyach-gostej-festival-vernyotsya-v-202.html",
-   "source": "Sports Кибер",
-   "time": 1796649300,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/106/2/share/b3f695_no_text_300x300.jpg",
-   "text": "🐔А говорили курицы не летают..."
   },
   {
    "title": "Продажи Crimson Desert превысили 6 миллионов копий на фоне похвалы технологий движка BlackSpace Engine",
@@ -290,7 +514,7 @@
    "text": "В 2019 году студия nWay выпустила Power Rangers: Battle for the Grid — динамичный файтинг по вселенной «Могучих Рейнджеров», который так и не смог привлечь широкую аудиторию. В…"
   },
   {
-   "title": "Флаг Тайваня в GTA 6 возмутил китайских игроков — скандал подхватили государственные СМИ",
+   "title": "Скандал с флагом Тайваня в GTA 6 перешел в государственные СМИ Китая",
    "url": "https://www.goha.ru/flag-tajvanya-v-gta-6-vozmutil-kitajskih-igrokov-skandal-podhvatili-gosudarstvennye-smi-xzBMJY",
    "source": "GoHa",
    "time": 1796647554,
@@ -352,14 +576,6 @@
    "time": 1796646991,
    "image": "https://images.goha.ru/E:Mn/px/SG0w3zCbPp.jpg",
    "text": "Beyond Good and Evil 2 снова подала признаки жизни. Композитор серии Кристоф Эраль подтвердил, что работает над продолжением в Ubisoft Montpellier, и заверил: команда верит в…"
-  },
-  {
-   "title": "Google запустила нейросеть для создания игр",
-   "url": "https://cyber.sports.ru/tech/1117461036-google-zapustila-nejroset-dlya-sozdaniya-igr.html",
-   "source": "Sports Кибер",
-   "time": 1796646960,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/103/6/share/a357cf_no_text_300x300.jpg",
-   "text": "✈️Все-таки курицы летают. Вот доказательство Платформа сделана на базе Gemini 4 для создания, доработки, ремиксов и обмена 2D/3D-играми без кодинга. Отмечается, что правки в…"
   },
   {
    "title": "Предзаказы Spyro: A Realm Beyond могут открыть сразу после The Game Awards 2026",
@@ -562,14 +778,6 @@
    "text": "Какая игра займёт место GTA 6 в списке самых ожидаемых? Разбираем шансы The Witcher 4, Cyberpunk 2, The Elder Scrolls 6, новой Zelda и Half-Life 3"
   },
   {
-   "title": "sikle: «Новый герой, Bex, выйдет до конца 2026 года»",
-   "url": "https://cyber.sports.ru/dota2/1117460950-sikle-novyj-geroj-bex-vyjdet-do-koncza-2026-goda.html",
-   "source": "Sports Кибер",
-   "time": 1796641140,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/095/0/share/a1c2e4_no_text_300x300.jpg",
-   "text": "🐔А говорили курицы не летают... Предположением Денис « sikle » Лерман поделился в телеграм-канале. «Новый герой (Bex) выйдет до конца этого года – предикт. Мы уже видели Primal…"
-  },
-  {
    "title": "Хайп-трейлер церемонии The Game Awards 2026",
    "url": "https://stopgame.ru/newsdata/73775/hayp_trailer_ceremonii_the_game_awards_2026",
    "source": "StopGame",
@@ -658,14 +866,6 @@
    "text": "Кто-то уже умудрился пройти Grand Theft Auto VI на платину, но большинство игроков не закончили четвёртую главу. На это обратил внимание автор Forbes."
   },
   {
-   "title": "В файлы Доты добавили способности нового героя – Bex",
-   "url": "https://cyber.sports.ru/dota2/1117460898-v-fajly-doty-dobavili-sposobnosti-novogo-geroya-bex.html",
-   "source": "Sports Кибер",
-   "time": 1796636880,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/089/8/share/0eddc4_no_text_300x300.jpg",
-   "text": "Подробностями поделился автор телеграм-канала Data.VPK. «В npc_ability_ids_custom.txt аддона dark_carnival добавлены ID 13448–13476, среди них отдельная способность Bex…"
-  },
-  {
    "title": "Трейлер Marvel's Iron Man планировали показать на The Game Awards, но помешала утечка",
    "url": "https://shazoo.ru/2026/12/07/195221/treiler-marvels-iron-man-planirovali-pokazat-na-the-game-awards-no-pomesala-utecka",
    "source": "Shazoo",
@@ -698,14 +898,6 @@
    "text": "Сборы картины «Голодные игры: Рассвет жатвы» за две недели российского проката превысили отметку в 951 млн рублей."
   },
   {
-   "title": "Первый трейлер «Человека-паука: За пределами вселенной». Премьера – 18 июня 2027 года",
-   "url": "https://cyber.sports.ru/cinema/1117460849-pervyj-trejler-cheloveka-pauka-za-predelami-vselennoj-premera-18-iyuny.html",
-   "source": "Sports Кибер",
-   "time": 1796634480,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/084/9/share/2799d1_no_text_300x300.jpg",
-   "text": "🐔А говорили курицы не летают... Ролик появился на Ютуб-канале Marvel Entertainment. Действие картины разворачивается сразу после второй части. По сюжету Майлз попадает в ловушку в…"
-  },
-  {
    "title": "Создатель крупного пиратского аниме-сервиса HiAnime получил 10 лет тюрьмы",
    "url": "https://vgtimes.ru/news/176998-sozdatel-krupnogo-piratskogo-anime-servisa-hianime-poluchil-10-let-tyurmy.html",
    "source": "VGTimes",
@@ -728,14 +920,6 @@
    "time": 1796634000,
    "image": "https://cdn.shazoo.ru/894283_5O1f1dq_gta6.jpg",
    "text": "Ролик длиной 48 секунд со шквальным штормом в GTA 6 выглядит как демонстрация возможностей нового поколения. Пальмы гнутся почти до земли, ливень бьёт стеной, вода в бассейне…"
-  },
-  {
-   "title": "Мэддисон заработал 12,3 тысячи долларов за стрим по Clair Obscur: Expedition 33 на Kick",
-   "url": "https://cyber.sports.ru/streamers-twitch/1117460829-meddison-zarabotal-12-3-tysyachi-dollarov-za-strim-po-clair-obscur-exp.html",
-   "source": "Sports Кибер",
-   "time": 1796633700,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/082/9/share/10492b_no_text_300x300.jpg",
-   "text": "Ждешь Новый год? А он уже ЗДЕСЬ! Забери топовые призы и часть от 100 000 000 фрибетов. Илья Мэддисон  показал страницу с доходами на Kick во время прямой трансляции."
   },
   {
    "title": "Бессмертный вернётся в 2028-м: перезапуск «Горца» со звездой «Ведьмака» получил год выхода",
@@ -776,14 +960,6 @@
    "time": 1796632200,
    "image": "https://cdn.shazoo.ru/894311_Fm6HozN_beyond-spider-verse.jpg",
    "text": "Sony опубликовала первый официальный трейлер \"Человек-паук: За пределами вселенных\", третьей части анимационной саги о Майлзе Моралесе. Вместе с роликом студия представила новое…"
-  },
-  {
-   "title": "Матч Spirit – Mouz за выход в плей-офф PGL Major Singapore собрал 926 тысяч зрителей в пике",
-   "url": "https://cyber.sports.ru/cs/1117460811-match-spirit-mouz-za-vyxod-v-plej-off-pgl-major-singapore-sobral-926-t.html",
-   "source": "Sports Кибер",
-   "time": 1796632140,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/081/1/share/d528a2_no_text_300x300.jpg",
-   "text": "🐔А говорили курицы не летают... По данным Esports Charts, пиковый онлайн на матче составил 926 811 человек. Это лучший результат турнира на данный момент."
   },
   {
    "title": "Геймдиректор Crusader Kings 3 признал, что писал тексты для DLC Silk and Silver с помощью ИИ",
@@ -882,14 +1058,6 @@
    "text": "Эксперты Digital Foundry обсудили рекламную кампанию Grand Theft Auto 6 со слоганом «Лучше всего играть на PlayStation 5». По их мнению, такая формулировка может создать…"
   },
   {
-   "title": "Брюс Уиллис практически утратил возможность говорить из-за деменции",
-   "url": "https://cyber.sports.ru/cinema/1117460743-bryus-uillis-prakticheski-utratil-vozmozhnost-govorit-iz-za-demenczii.html",
-   "source": "Sports Кибер",
-   "time": 1796628180,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/074/3/share/4633bf_no_text_300x300.jpg",
-   "text": "По информации Page Six,  Брюс Уиллис  почти не разговаривает из-за развивающейся лобно-височной деменции. При этом в издании подчеркнули, что внешне актер выглядит неплохо. В…"
-  },
-  {
    "title": "The Game Awards приглашает на остров Рокфорт, где покажут Resident Evil Veronica",
    "url": "https://shazoo.ru/2026/12/07/195194/the-game-awards-priglasaet-na-ostrov-rokfort-gde-pokazut-resident-evil-veronica",
    "source": "Shazoo",
@@ -936,14 +1104,6 @@
    "time": 1796626800,
    "image": "https://cdn.shazoo.ru/894233_bQv9sWk_solomons.jpg",
    "text": "Палеонтологи описали новый вид тираннозавроида, жившего на территории современной Канады около 77 миллионов лет назад. Хищника назвали Tromerosaurus solumons, а его видовое имя…"
-  },
-  {
-   "title": "Выступление Дрейка в Fortnite привлекло более 19 млн пользователей",
-   "url": "https://cyber.sports.ru/games/1117460719-vystuplenie-drejka-v-fortnite-privleklo-bolee-19-mln-polzovatelej.html",
-   "source": "Sports Кибер",
-   "time": 1796626740,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/071/9/share/f8b5a0_no_text_300x300.jpg",
-   "text": "Ждешь Новый год? А он уже ЗДЕСЬ! Забери топовые призы и часть от 100 000 000 фрибетов. Канадский рэпер и продюсер Дрейк устроил концерт в королевской битве Fortnite 5 декабря в…"
   },
   {
    "title": "Нейросети научились взламывать инфраструктуру за часы — сооснователь Positive Technologies предрёк цифровой коллапс в 2027 году",
@@ -994,14 +1154,6 @@
    "text": "Virtual Apocalypse — браузерная песочница, в которой можно устраивать планетарные катастрофы и наблюдать за их последствиями. Игроку здесь предлагают выступить в роли злого бога:…"
   },
   {
-   "title": "Ninja завершил стримерскую карьеру",
-   "url": "https://cyber.sports.ru/streamers-twitch/1117460700-ninja-zavershil-strimerskuyu-kareru.html",
-   "source": "Sports Кибер",
-   "time": 1796624820,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/070/0/share/798968_no_text_300x300.jpg",
-   "text": "🐔А говорили курицы не летают... Тайлер «Ninja» Блевинс заверил, что прекратит проводить трансляции на всех платформах. Стример отметил, что хочет уделять больше времени семье.  …"
-  },
-  {
    "title": "Свежие обновления Windows 11 вызывают бесконечную перезагрузку ПК, и причина кроется в старом драйвере",
    "url": "https://shazoo.ru/2026/12/07/195170/svezie-obnovleniia-windows-11-vyzyvaiut-beskonecnuiu-perezagruzku-pk-i-pricina-kroetsia-v-starom-draivere",
    "source": "Shazoo",
@@ -1034,14 +1186,6 @@
    "text": "Bethesda Game Studios вышла на связь с поклонником серии, который борется с редкой формой рака, и позволила ему одним из первых поиграть в The Elder Scrolls 6: Sentinel. Фанат…"
   },
   {
-   "title": "Staehr заменит Киосуке в Falcons (OverDrive)",
-   "url": "https://cyber.sports.ru/cs/1117460684-staehr-zamenit-kiosuke-v-falcons-overdrive.html",
-   "source": "Sports Кибер",
-   "time": 1796623140,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/068/4/share/9e0c87_no_text_300x300.jpg",
-   "text": "✈️Все-таки курицы летают. Вот доказательство По информации Алексея « OverDrive » Бирюков, место рифлер займет 22-летний Виктор « Staehr » Стаер, который выступает за Astralis.…"
-  },
-  {
    "title": "Игрок Forever обнаружил несколько скрытых талантов охотника и жреца и смог их изучить",
    "url": "https://www.noob-club.ru/index.php?topic=112776.0",
    "source": "Noob Club",
@@ -1050,156 +1194,12 @@
    "text": "Изучая устройство интерфейса Forever, создатель видеороликов по имени Dave on Dev обнаружил любопытную деталь. Оказывается, некоторые старые и ныне удаленные таланты классов на…"
   },
   {
-   "title": "«Семья, любовь и забота о чём-то большем»: ведущий The Game Awards показал хайп-трейлер церемонии с GTA 6 и The Legend of Zelda: Ocarina of Time",
-   "url": "https://vgtimes.ru/gaming-news/176974-dzheff-keyli-sam-smontiroval-hayp-treyler-the-game-awards-2026-s-gta-6-i-zelda.html",
-   "source": "VGTimes",
-   "time": 1796622989,
-   "image": "https://files.vgtimes.ru/posts/2026-12/dzheff-keyli-sam-smontiroval-hayp-treyler-the-game-awards-2026-s-gta-6-i-zelda-176974.webp",
-   "text": "До главного игрового шоу года осталось несколько дней, и его организатор, как обычно, сам собрал ролик, который задаёт настроение церемонии. На этот раз он не стал нагнетать эпик,…"
-  },
-  {
-   "title": "Boxi и Micke сыграли 2015 карт вместе. Это рекорд про-сцены",
-   "url": "https://cyber.sports.ru/dota2/1117460682-boxi-i-micke-sygrali-2015-kart-vmeste-eto-rekord-pro-sczeny.html",
-   "source": "Sports Кибер",
-   "time": 1796622900,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/068/2/share/abb8aa_no_text_300x300.jpg",
-   "text": "🐔А говорили курицы не летают... Самуэль « Boxi » Сван и Майкл « Micke » Ву провели вместе 2015 карт. Это наибольшее количество матчей в дуэте на про-сцене. Винрейт игроков Liquid…"
-  },
-  {
-   "title": "OverDrive: «Киосуке никто и никуда не отпустит. А выкупать его не будут, потому что это очень дорого»",
-   "url": "https://cyber.sports.ru/cs/1117460676-overdrive-kiosuke-nikto-i-nikuda-ne-otpustit-a-vykupat-ego-nikto-ne-bu.html",
-   "source": "Sports Кибер",
-   "time": 1796622420,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/067/6/share/2fcd0a_no_text_300x300.jpg",
-   "text": "✈️Все-таки курицы летают. Вот доказательство Алексей « OverDrive » Бирюков подтвердил факт кика Максима « Kyousuke » Лукина из Falcons. «Киосуке реально кикнули. Это факт, это…"
-  },
-  {
    "title": "Кликер про терраформирование Марса в интерфейсе Windows 98 получил демоверсию в Steam",
    "url": "https://shazoo.ru/2026/12/07/195167/kliker-pro-terraformirovanie-marsa-v-interfeise-windows-98-polucil-demoversiiu-v-steam",
    "source": "Shazoo",
    "time": 1796621400,
    "image": "https://cdn.shazoo.ru/894227_xB2VRqJ_mars-inc.jpg",
    "text": "В Steam вышла демоверсия Mars Inc 98 – инкрементальной игры о превращении Марса в пригодную для жизни планету. До полноценного релиза ещё далеко, но пробный билд уже даёт понять,…"
-  },
-  {
-   "title": "Следующая Mortal Kombat может оказаться ремейком или кроссовером — создатель серии опроверг слухи о третьем перезапуске",
-   "url": "https://vgtimes.ru/gaming-news/176973-sleduyuschaya-mortal-kombat-ne-stanet-ocherednym-perezapuskom-vozmozhny-remeyk-ili-vozvraschenie-k-prezhney-vremennoy-linii.html",
-   "source": "VGTimes",
-   "time": 1796621284,
-   "image": "https://files.vgtimes.ru/posts/2026-12/sleduyuschaya-mortal-kombat-ne-stanet-ocherednym-perezapuskom-vozmozhny-remeyk-ili-vozvraschenie-k-prezhney-vremennoy-linii-176973.webp",
-   "text": "Слух о том, что NetherRealm снова собирается начать историю Mortal Kombat с нуля, прожил меньше суток. Соавтор серии ответил на него одной фразой, но она только раздула споры, и…"
-  },
-  {
-   "title": "Разработчики Fortnite показали трейлер режима с видом от первого лица",
-   "url": "https://www.igromania.ru/news/170476/razrabotchiki-fortnite-pokazali-trejler-rezhima-s-vidom-ot-pervogo-litsa/",
-   "source": "Игромания",
-   "time": 1796621280,
-   "image": "https://newcdn.igromania.ru//r/74e0fc15103bccd624ed699aee87de7d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/7/d27832fe-0412-44b0-af26-3786601994d0.jpeg",
-   "text": "Разработчики Fortnite показали новый короткий трейлер, который посвящён режиму с видом от первого лица. Он стал одним из основных нововведений Fortnite «Бесконечность»."
-  },
-  {
-   "title": "Модели декоративной «Филигранной» брони и оружия из обновления 12.2",
-   "url": "https://www.noob-club.ru/index.php?topic=112775.0",
-   "source": "Noob Club",
-   "time": 1796619974,
-   "image": "https://images.noob-club.ru/news/2026/12/615/vvfnf4gw0y.jpg",
-   "text": "Датамайнеры продолжают проводить раскопки в файлах первой публичной сборки обновления 12.2 на PTR и на этот раз откопали серию \"Филигранных\" комплектов брони и предметов оружия в…"
-  },
-  {
-   "title": "Intel избавит свои Core 14 поколения от вероятности деградации — с помощью выпуска \"новых\" процессоров Core 2000 на той же архитектуре",
-   "url": "https://www.goha.ru/intel-izbavit-svoi-core-14-pokoleniya-ot-veroyatnosti-degradacii-s-pomoshhyu-vypuska-novyh-processorov-core-2000-na-toj-zhe-arhitekture-dpPajA",
-   "source": "GoHa",
-   "time": 1796619600,
-   "image": "https://images.goha.ru/E:Mn/UM/Kqmg6RCuPr.jpg",
-   "text": "Надежный инсайдер Jaykihn опубликовал подробные таблицы характеристик настольной и мобильной линеек процессоров Intel Raptor Lake Next, которые выйдут на рынок под четырехзначным…"
-  },
-  {
-   "title": "RimWorld отказалась от Unity и стала работать в 2–4 раза быстрее",
-   "url": "https://shazoo.ru/2026/12/07/195166/rimworld-otkazalas-ot-unity-i-stala-rabotat-v-2-4-raza-bystree",
-   "source": "Shazoo",
-   "time": 1796619600,
-   "image": "https://cdn.shazoo.ru/894226_VZUvjfr_rimworld.jpg",
-   "text": "Ludeon Studios выпустила обновление 1.7 для RimWorld, которое переводит культовый симулятор колонии с Unity на собственный движок студии Waylith. Разработчики называют этот…"
-  },
-  {
-   "title": "Mabinogi Mobile: представлен рейд с Белой суккубой",
-   "url": "https://www.goha.ru/mabinogi-mobile-predstavlen-rejd-s-beloj-sukkuboj-lPvqp7",
-   "source": "GoHa",
-   "time": 1796617800,
-   "image": "https://images.goha.ru/E:N2/LT/3uWCQKeL7s.jpg",
-   "text": "Игра студии devCAT доступна на мобильных устройствах и ПК с поддержкой кроссплея.Читать дальше →"
-  },
-  {
-   "title": "Подборка интересной и необычной трансмогрификации от сообщества WoW – 7 декабря",
-   "url": "https://www.noob-club.ru/index.php?topic=112774.0",
-   "source": "Noob Club",
-   "time": 1796616595,
-   "image": "https://images.noob-club.ru/news/2026/12/615/ce0i186hpk.jpg",
-   "text": "Трансмогрификация дает героям Азерота возможность выглядеть именно так, как им хочется, а это зачастую – максимально заметнее и круче или в тематическом соответствии образу и…"
-  },
-  {
-   "title": "Обсуждение: Какой класс WoW больше всего обижен разработчиками?",
-   "url": "https://www.noob-club.ru/index.php?topic=112764.0",
-   "source": "Noob Club",
-   "time": 1796616003,
-   "image": "https://images.noob-club.ru/news/2026/12/615/n6rgtnmba4.jpg",
-   "text": "В World of Warcraft доступно 13 игровых классов, и хоть разработчики стараются работать со всеми, одни неизбежно получают меньше внимания, чем другие. В отдельных случаях это уже…"
-  },
-  {
-   "title": "Albion Online: за ноябрь заблокировали более 40 тысяч аккаунтов",
-   "url": "https://www.goha.ru/albion-online-za-noyabr-zablokirovali-bolee-40-tysyach-akkauntov-la5LRK",
-   "source": "GoHa",
-   "time": 1796616000,
-   "image": "https://images.goha.ru/E:MZ/Xo/h1cEbKdnYk.jpg",
-   "text": "В октябре число блокировок составило 34 649, а в сентябре — 20 673.Читать дальше →"
-  },
-  {
-   "title": "Kyousuke под угрозой неожиданного кика из Falcons, Spirit на тоненьком, но прошла в плей-офф мейджора в Сингапуре, «Балаган безумия» вдохнул в Доту новую жизнь и другие новости утра",
-   "url": "https://cyber.sports.ru/dota2/1117460480-kyousuke-pod-ugrozoj-neozhidannogo-kika-iz-falcons-spirit-na-tonenkom-.html",
-   "source": "Sports Кибер",
-   "time": 1796616000,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/048/0/share/d68042_no_text_300x300.jpg",
-   "text": "1. Российский игрок Максим «Kyousuke» Лукин  начнет  следующий соревновательный сезон на скамейке запасных. Отмечается, что Falcons проведут две замены перед стартом нового…"
-  },
-  {
-   "title": "Подборка полезных и забавных аддонов для World of Warcraft #80",
-   "url": "https://www.noob-club.ru/index.php?topic=112773.0",
-   "source": "Noob Club",
-   "time": 1796615909,
-   "image": "https://images.noob-club.ru/news/2026/12/615/wsu0i7ovom.jpg",
-   "text": "Пользовательские аддоны продолжают оставаться надёжным подспорьем для любителей World of Warcraft. Разработчики по мере возможностей улучшают стандартный интерфейс – в последних…"
-  },
-  {
-   "title": "Коды для Snipe For Animals Roblox (декабрь 2026)",
-   "url": "https://vgtimes.ru/cheats/176971-kody-dlya-snipe-for-animals-roblox.html",
-   "source": "VGTimes",
-   "time": 1796614107,
-   "image": "https://files.vgtimes.ru/posts/2026-12/kody-dlya-snipe-for-animals-roblox-dekabr-2026-176971.webp",
-   "text": "Snipe For Animals — симулятор-тайкун в Roblox от Marde Studios: вы стоите на краю обрыва со снайперской винтовкой и «отстреливаете» животных внизу — пойманные звери попадают в ваш…"
-  },
-  {
-   "title": "Сегодня проводится маленький праздник Фестиваль странника",
-   "url": "https://www.noob-club.ru/index.php?topic=112740.0",
-   "source": "Noob Club",
-   "time": 1796612404,
-   "image": "https://images.noob-club.ru/news/2024/12/615/n91demo7w2.jpg",
-   "text": "Сегодня в современном World of Warcraft проводится маленький праздник Фестиваль странника. В этот день путешественники со всего мира собираются на далеком пляже Красарангских…"
-  },
-  {
-   "title": "Энтузиаст выпустил неофициальные ПК-порты Valkyria Chronicles 2 и 3 — 165 FPS, кооператив и современное управление",
-   "url": "https://vgtimes.ru/gaming-news/176969-v-neoficialnom-porte-valkyria-chronicles-2-dlya-pk-poyavilsya-kooperativnyy-rezhim.html",
-   "source": "VGTimes",
-   "time": 1796605255,
-   "image": "https://files.vgtimes.ru/posts/2026-12/v-neoficialnom-porte-valkyria-chronicles-2-dlya-pk-poyavilsya-kooperativnyy-rezhim-176969.webp",
-   "text": "Разработчик под ником amritadyne выпустил Gallian Chronicles — неофициальные порты с нативным запуском Valkyria Chronicles 2 и Valkyria Chronicles 3 для Windows 10 и 11. В…"
-  },
-  {
-   "title": "Star Citizen: противники в Alpha 5.0 будут учитывать свое снаряжение и опыт",
-   "url": "https://www.goha.ru/star-citizen-protivniki-v-alpha-50-budut-uchityvat-svoe-snaryazhenie-i-opyt-ljjrBZ",
-   "source": "GoHa",
-   "time": 1796593462,
-   "image": "https://images.goha.ru/E:Mn/YW/hITWnIWmm0.jpg",
-   "text": "Броня заметнее повлияет на бой, а транспорт будет лучше реагировать на поверхность. Некоторые корабли получат бортовые фабрикаторы.Читать дальше →"
   }
  ]
 }
