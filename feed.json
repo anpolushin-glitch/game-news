@@ -1,6 +1,190 @@
 {
- "updated": 1796720219,
+ "updated": 1796724295,
  "items": [
+  {
+   "title": "220 000 Android-устройств заражены вирусом, который выживает даже после полного сброса смартфона",
+   "url": "https://www.goha.ru/220-000-android-ustrojstv-zarazheny-virusom-kotoryj-vyzhivaet-dazhe-posle-polnogo-sbrosa-smartfona-d72VYB",
+   "source": "GoHa",
+   "time": 1796724258,
+   "image": "https://images.goha.ru/E:NI/zN/h4GRde8OFE.jpg",
+   "text": "Kaspersky сообщает о резком росте вредоносного ПО, встроенного в прошивки Android-устройств. В период с января по октябрь 2026 года было обнаружено свыше 220 000 устройств, на…"
+  },
+  {
+   "title": "Фанат выпустил неофициальный нативный порт Need for Speed III с 4K на ПК и кроссплеем между Windows, PS3 и Vit",
+   "url": "https://vgtimes.ru/gaming-news/177159-need-for-speed-iii-poluchila-nativnyy-port-s-podderzhkoy-4k-na-pk-i-krosspleya-mezhdu-windows-ps3-i-vita.html",
+   "source": "VGTimes",
+   "time": 1796724246,
+   "image": "https://files.vgtimes.ru/posts/2026-12/need-for-speed-iii-poluchila-nativnyy-port-s-podderzhkoy-4k-na-pk-i-krosspleya-mezhdu-windows-ps3-i-vita-177159.webp",
+   "text": "Онур Бюйюкчаглар (Onur Buyukcaglar) выпустил неофициальный порт Need for Speed III: Hot Pursuit для Windows, PlayStation 3 и PlayStation Vita. Игра запускается без эмуляторов и…"
+  },
+  {
+   "title": "Как создать турецкий аккаунт PlayStation в России в 2026 году",
+   "url": "https://vgtimes.ru/guides/177121-kak-sozdat-tureckiy-akkaunt-playstation-v-rossii-v-2026-godu-registraciya-popolnenie-i-pokupka-igr.html",
+   "source": "VGTimes",
+   "time": 1796724078,
+   "image": "https://files.vgtimes.ru/posts/2026-12/kak-sozdat-tureckiy-akkaunt-playstation-v-rossii-v-2026-godu-registraciya-popolnenie-i-pokupka-igr-177121.webp",
+   "text": "С момента приостановки работы российского PlayStation Store прошло уже несколько лет, однако вопрос покупки цифровых игр на консолях Sony по-прежнему актуален. Одним из популярных…"
+  },
+  {
+   "title": "Студия Sports Interactive выпустила обновление 27.2.0 для Football Manager 27 с правками движка матча",
+   "url": "https://www.goha.ru/studiya-sports-interactive-vypustila-obnovlenie-2720-dlya-football-manager-27-s-pravkami-dvizhka-matcha-430WvA",
+   "source": "GoHa",
+   "time": 1796724000,
+   "image": "https://images.goha.ru/E:Nl/pC/zPrZ8TVjSe.jpg",
+   "text": "Студия Sports Interactive выпустила обновление 27.2.0 для футбольного менеджера Football Manager 27, которое доработало движок матча и расширило влияние тактической…"
+  },
+  {
+   "title": "В сети раскрыли вырезанные механики и ракурсы камеры из ремейка Resident Evil 2",
+   "url": "https://www.goha.ru/v-seti-raskryli-vyrezannye-mehaniki-i-rakursy-kamery-iz-remejka-resident-evil-2-d72VQB",
+   "source": "GoHa",
+   "time": 1796724000,
+   "image": "https://images.goha.ru/E:BE/Qn/NYqnSjtrRV.jpg",
+   "text": "В сети появились подробности о вырезанном контенте из ремейка Resident Evil 2, включающем фиксированную камеру, добивания и варианты интерфейса. Читать дальше →"
+  },
+  {
+   "title": "В шутер Hell Let Loose: Vietnam добавили новую карту и персонажей",
+   "url": "https://www.igromania.ru/news/170520/v-shuter-hell-let-loose-vietnam-dobavili-novuyu-kartu-i-personazhej/",
+   "source": "Игромания",
+   "time": 1796723910,
+   "image": "https://newcdn.igromania.ru//r/5dd8b17ddf5f9fd668b775d7b917a510/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/8/966e7730-4708-40f3-954c-e2bc0a5b502e.jpg",
+   "text": "Разработчики Hell Let Loose: Vietnam выпустили крупнейшее обновление 2.0. Главное из нововведений: карта Khe Sanh с динамической погодой и высокой травой;"
+  },
+  {
+   "title": "Китайцы сражаются за нашу память — MiniMax выпустила решение для снижения потребления нейросетями оперативной памяти",
+   "url": "https://www.goha.ru/kitajcy-srazhayutsya-za-nashu-pamyat-minimax-vypustila-reshenie-dlya-snizheniya-potrebleniya-nejrosetyami-operativnoj-pamyati-xkJ5gK",
+   "source": "GoHa",
+   "time": 1796723767,
+   "image": "https://images.goha.ru/E:D5/sv/EeLFuwl8EP.jpg",
+   "text": "Китайская компания MiniMax выпустила движок MFlashKV — NVMe-интерфейс хранения KV-кэшей языковых моделей в SSD без потери скорости инференса. Читать дальше →"
+  },
+  {
+   "title": "Ушел из жизни Джун Маэда, создатель «Кланнад», «Эир» и «Ангельских Ритмов»",
+   "url": "https://www.goha.ru/ushel-iz-zhizni-dzhun-maeda-sozdatel-klannad-eir-i-angelskih-ritmov-dm7ewr",
+   "source": "GoHa",
+   "time": 1796723096,
+   "image": "https://images.goha.ru/E:NG/SU/qGLGpkmhRS.jpg",
+   "text": "Студия Key и издательство Visual Art's сообщили о кончине одного из своих основателей и автора огромного количества культовых новелл Джуна МаэдыЧитать дальше →"
+  },
+  {
+   "title": "По подсчётам фаната, на активный геймплей в GTA 6 приходится лишь 18,5% кампании",
+   "url": "https://vgtimes.ru/gaming-news/177158-polzovatel-podschital-na-polnocennyy-geympley-prihoditsya-lish-185-kampanii-gta-6.html",
+   "source": "VGTimes",
+   "time": 1796722742,
+   "image": "https://files.vgtimes.ru/posts/2026-12/polzovatel-podschital-na-polnocennyy-geympley-prihoditsya-lish-185-kampanii-gta-6-177158.webp",
+   "text": "Пользователь под ником Insane Frog сравнил сюжетные кампании шести основных трёхмерных игр серии Grand Theft Auto и пришёл к выводу, что последняя часть занимает последнее место…"
+  },
+  {
+   "title": "«Собери и играй»: пять актуальных конфигураций игровых ПК",
+   "url": "https://www.goha.ru/soberi-i-igraj-pyat-aktualnyh-konfiguracij-igrovyh-pk-4w3e8r",
+   "source": "GoHa",
+   "time": 1796722603,
+   "image": "https://images.goha.ru/E:Bt/Fs/bTVt3R1v7y.jpg",
+   "text": "Новый выпуск руководства «Собери и играй» предлагает пять актуальных конфигураций игровых ПК и рекомендации по выбору комплектующих.Читать дальше →"
+  },
+  {
+   "title": "Атмосферный симулятор «Ларек на улице Ленина» выйдет 22 января 2027 года в Steam",
+   "url": "https://www.igromania.ru/news/170519/atmosfernyij-simulyator-larek-na-ulitse-lenina-vyijdet-22-yanvarya-2027-goda-v-steam/",
+   "source": "Игромания",
+   "time": 1796722536,
+   "image": "https://newcdn.igromania.ru//r/bbc96d35d6346cfb7daaac78cb88de52/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/8/2e03d0ef-c526-4aba-bc65-fdaeda67dd82.jpg",
+   "text": "Студия perelesoq объявила, что её атмосферный нарративный симулятор Ларек на улице Ленина выйдет 22 января 2027 года на PC. Игру можно добавить в желаемое в Steam — там же…"
+  },
+  {
+   "title": "Тим Суини жестко ответил на споры об ИИ в Fortnite Infinite и заявил о полной ставке на нейросети",
+   "url": "https://www.goha.ru/tim-suini-zhestko-otvetil-na-spory-ob-ii-v-fortnite-infinite-i-zayavil-o-polnoj-stavke-na-nejroseti-4VePAB",
+   "source": "GoHa",
+   "time": 1796722200,
+   "image": "https://images.goha.ru/E:D5/as/eGUL8iHyKB.jpg",
+   "text": "Глава Epic Games Тим Суини публично защитил применение искусственного интеллекта в разработке игр на фоне претензий пользователей к Fortnite Infinite, вышедшей 5 декабря 2026…"
+  },
+  {
+   "title": "Мод для Oblivion Remastered, созданный с помощью ИИ Claude, вышел из беты и почти избавил игру от статтеров",
+   "url": "https://shazoo.ru/2026/12/08/195271/mod-dlia-oblivion-remastered-sozdannyi-s-pomoshhiu-ii-claude-vysel-iz-bety-i-pocti-izbavil-igru-ot-statterov",
+   "source": "Shazoo",
+   "time": 1796722200,
+   "image": "https://cdn.shazoo.ru/894432_fKe4dVp_oblivion.jpg",
+   "text": "Модер LTSharpe выпустил версию 2.0.0 мода Oblivion Remastered Performance Fix, и вместе с ней модификация официально покинула бету. Работал моддер не один, а в паре с ИИ Claude от…"
+  },
+  {
+   "title": "Grave Benders – кооперативный хоррор с эвакуацией, в котором воры грабят могилы городских богачей",
+   "url": "https://coop-land.ru/helpguides/new/37405-grave-benders-kooperativnyy-horror-s-evakuaciey-v-kotorom-vory-grabyat-mogily-gorodskih-bogachey.html",
+   "source": "Coop-Land",
+   "time": 1796722093,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1796721756_1.jpg",
+   "text": "Грядущая новинка обыгрывает альтернативный послевоенный период, в котором свирепствует чума, а поживиться можно только на карантинных кладбищах…"
+  },
+  {
+   "title": "Battlefield 1 и Battlefield V могли лишиться Denuvo спустя годы после выхода",
+   "url": "https://vgtimes.ru/gaming-news/177156-ispolnyaemye-fayly-battlefield-1-i-v-umenshilis-posle-udaleniya-denuvo-ea-ne-podtverdila-eto.html",
+   "source": "VGTimes",
+   "time": 1796721852,
+   "image": "https://files.vgtimes.ru/posts/2026-12/ispolnyaemye-fayly-battlefield-1-i-v-umenshilis-posle-udaleniya-denuvo-ea-ne-podtverdila-eto-177156.webp",
+   "text": "Судя по обновлениям в SteamDB от 7 декабря 2026 года, Electronic Arts возможно удалила защиту Denuvo из Battlefield 1 и Battlefield V. Компания официально этого не подтвердила.…"
+  },
+  {
+   "title": "В Rayman Legends Retold нашли послание против искусственного интеллекта",
+   "url": "https://www.igromania.ru/news/170518/v-rayman-legends-retold-nashli-poslanie-protiv-iskusstvennogo-intellekta/",
+   "source": "Игромания",
+   "time": 1796721779,
+   "image": "https://newcdn.igromania.ru//r/8097788388dc150a81fed7c35cb6b3ac/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/8/ed8b75c7-579a-4ca5-a24a-75adce0aaece.jpg",
+   "text": "Геймеры нашли в Rayman Legends Retold скрытое послание против искусственного интеллекта."
+  },
+  {
+   "title": "Dawn of War 4 установила рекорд серии в Steam и почти догнала Age of Empires 4",
+   "url": "https://shazoo.ru/2026/12/08/195246/dawn-of-war-4-ustanovila-rekord-serii-v-steam-i-pocti-dognala-age-of-empires-4",
+   "source": "Shazoo",
+   "time": 1796721600,
+   "image": "https://cdn.shazoo.ru/894387_OaAPU8D_dawn-of-war-4.jpg",
+   "text": "Dawn of War 4 стартовала лучше всех предыдущих частей серии в Steam. По данным SteamDB, в первые выходные после релиза пиковый онлайн стратегии добрался до 71 163 одновременных…"
+  },
+  {
+   "title": "Описание обновления 37.2.1 для Hearthstone",
+   "url": "https://www.noob-club.ru/index.php?topic=112804.0",
+   "source": "Noob Club",
+   "time": 1796721117,
+   "image": "https://images.noob-club.ru/news/2024/02/615/dexn5tigag.jpg",
+   "text": "Вчера для Hearthstone вышло очередное небольшое обновление, посвящённое Полям Сражений. Разработчики исправили несколько неполадок и слегка подкорректировали баланс. Обновление…"
+  },
+  {
+   "title": "В базе SteamDB заметили страницу закрытого бета-теста Back 4 Blood 2",
+   "url": "https://stopgame.ru/newsdata/73789/v_baze_steamdb_zametili_stranicu_zakrytogo_beta_testa_back_4_blood_2",
+   "source": "StopGame",
+   "time": 1796720568,
+   "image": "https://images.stopgame.ru/news/2026/12/08/ql2sSmX7.jpg",
+   "text": "Несколько лет назад появился слух, что Turtle Rock Studios корпит над продолжением кооп-шутера Back 4 Blood. Неанонсированный сиквел вновь напомнил о себе через базу данных…"
+  },
+  {
+   "title": "Bonfire Studios готовится к закрытию и прекращает работу над Arkheron",
+   "url": "https://www.noob-club.ru/index.php?topic=112803.0",
+   "source": "Noob Club",
+   "time": 1796720464,
+   "image": "https://images.noob-club.ru/news/2026/12/615/nhufc1iyu4.jpg",
+   "text": "Ещё в 2016 году бывший творческий директор Blizzard Роб Пардо вместе с другими именитыми разработчиками покинул компанию и основал Bonfire Studios. В 2025 году они представили…"
+  },
+  {
+   "title": "Capcom запустила опрос игроков по Onimusha: Way of the Sword для будущих игр серии",
+   "url": "https://www.goha.ru/capcom-zapustila-opros-igrokov-po-onimusha-way-of-the-sword-dlya-budushhih-igr-serii-xkJ57K",
+   "source": "GoHa",
+   "time": 1796720400,
+   "image": "https://images.goha.ru/E:Bt/2c/2qmOe59GE2.jpg",
+   "text": "Capcom запустила опрос игроков по экшену Onimusha: Way of the Sword, чтобы собрать отзывы для развития будущих игр серии.Читать дальше →"
+  },
+  {
+   "title": "В инди-рогалике Hell Operators можно пострелять из инопланетного оружия в духе \"Района №9\", а орды демонов эволюционируют в целые экосистемы",
+   "url": "https://shazoo.ru/2026/12/08/195241/v-indi-rogalike-hell-operators-mozno-postreliat-iz-inoplanetnogo-oruziia-v-duxe-raiona-9-a-ordy-demonov-evoliucioniruiut-v-celye-ekosistemy",
+   "source": "Shazoo",
+   "time": 1796720400,
+   "image": "https://cdn.shazoo.ru/894381_T7k4JiD_hell.jpg",
+   "text": "Независимая студия Tericon Games продолжает показывать Hell Operators – сатирический рогалик о выживании против орд, где игрок командует отрядом военных операторов в аду. Свежий…"
+  },
+  {
+   "title": "Создателям сериала «Гарри Поттер» хотелось бы выпускать по сезону в год, но есть проблема",
+   "url": "https://www.igromania.ru/news/170517/sozdatelyam-seriala-garri-pottera-hotelos-byi-vyipuskat-po-sezonu-v-god-no-est-problema/",
+   "source": "Игромания",
+   "time": 1796720340,
+   "image": "https://newcdn.igromania.ru//r/be75d0cb51176f88fb7c01dd90201a2e/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/8/bc141b01-ef3b-4c5f-931e-0c8fbdc3110e.jpg",
+   "text": "В HBO не могут гарантировать, что новые сезоны сериала «Гарри Поттера» будут выходить каждый год. Столь регулярное расписание просто убьёт производственную команду, которая и так…"
+  },
   {
    "title": "«Дом гоночных игр» без гонок: у авторов DIRT и GRID пропали соцсети, но о закрытии Codemasters EA пока не объявляла",
    "url": "https://vgtimes.ru/gaming-news/177152-electronic-arts-udalila-akkaunty-codemasters-dirt-i-grid-poshli-sluhi-o-zakrytii-studii.html",
@@ -26,6 +210,14 @@
    "text": "Моддер janblade выпустил версию 0.1.41 модификации OptiScaler-F5-DLSSNR-Multipass: обновление касается стороннего инструмента, а не официального DLSS 5 от NVIDIA, и вышло на фоне…"
   },
   {
+   "title": "ИИ Claude сам провёл дешёвый дрон через дверной проём и нашёл спрятанную картину",
+   "url": "https://shazoo.ru/2026/12/08/195238/ii-claude-sam-provel-desevyi-dron-cerez-dvernoi-proem-i-nasel-spriatannuiu-kartinu",
+   "source": "Shazoo",
+   "time": 1796719200,
+   "image": "https://cdn.shazoo.ru/894345_2KOP2o5_drone.jpg",
+   "text": "Разработчик Александр Горпинич подключил Claude от Anthropic к дрону Ryze Tello за 100 долларов и поручил ИИ найти в доме определённую картину. Модель справилась без карты…"
+  },
+  {
    "title": "Дрифт как в «Инициале D» и случайное сальто: игрок GTA 6 перевернул Karin Futo на серпантине — и приземлился на колёса",
    "url": "https://vgtimes.ru/gaming-news/177151-yaponskiy-igrok-v-gta-6-perevernulsya-na-mashine-v-vozduhe-i-idealno-prizemlilsya-rolik-nabral-14-mln-prosmotrov.html",
    "source": "VGTimes",
@@ -34,12 +226,12 @@
    "text": "Японский игрок дрифтовал на горном серпантине в GTA 6 на Karin Futo — местной версии Toyota AE86 из «Инициала D», — и машина перевернулась. Он уже решил, что разбился, но…"
   },
   {
-   "title": "Мэддисон: «Если говорить о спортсменах, которых американцы любят, я бы вспомнил фигуриста Малинина. Овечкина знают любители хоккея»",
-   "url": "https://cyber.sports.ru/streamers-twitch/1117461771-meddison-ne-schitaet-chto-ovechkina-massovo-uznayut-v-ssha-ya-by-vspom.html",
-   "source": "Sports Кибер",
-   "time": 1796718660,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/177/1/share/978f0b_no_text_300x300.jpg",
-   "text": "🐔А говорили курицы не летают... Илья Мэддисон  поразмышлял о самом популярном русском в США."
+   "title": "GTA VI возглавила ноябрьский чарт загрузок PS Store",
+   "url": "https://stopgame.ru/newsdata/73788/gta_vi_vozglavila_noyabrskiy_chart_zagruzok_ps_store",
+   "source": "StopGame",
+   "time": 1796718820,
+   "image": "https://images.stopgame.ru/news/2026/12/08/uoONKmUC.jpg",
+   "text": "Учитывая, что Grand Theft Auto VI продемонстрировала самый масштабный запуск за всю историю PlayStation, вполне ожидаемо увидеть творение Rockstar Games на первой строчке чарта…"
   },
   {
    "title": "Для режиссёрской версии Death Stranding вышел мод для совместного прохождения",
@@ -146,22 +338,6 @@
    "text": "В GTA 6 Джейсон получает сердечки за поручения Лусии, и одна разработчица перенесла эту механику в реальную жизнь. Она сделала веб-приложение, которое оформляет просьбы купить…"
   },
   {
-   "title": "GTA 6, RE Requiem и китайская гача 2024 года Wuthering Waves вошли в финал голосования в категории «Голос игроков» на The Game Awards 2026",
-   "url": "https://cyber.sports.ru/games/1117461748-gta-6-resident-evil-requiem-i-pragmata-voshli-v-finalnyj-etap-golosova.html",
-   "source": "Sports Кибер",
-   "time": 1796716740,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/174/8/share/d010c3_no_text_300x300.jpg",
-   "text": "🐔А говорили курицы не летают... Организаторы The Game Awards открыли финальный этап голосования и представили список из 5 игр, которые поборются за победу в категории «Голос…"
-  },
-  {
-   "title": "SirActionSlacks: «PvE-режимы – это очень важная часть Доты. Это позволяет привлекать новых игроков и создавать менее токсичную атмосферу»",
-   "url": "https://cyber.sports.ru/dota2/1117461728-siractionslacks-pve-rezhimy-eto-ochen-vazhnaya-chast-doty-eto-pozvolya.html",
-   "source": "Sports Кибер",
-   "time": 1796715960,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/172/8/share/945926_no_text_300x300.jpg",
-   "text": "🐔А говорили курицы не летают... Джейк « SirActionSlacks » Каннер поблагодарил Valve за PvE-режим. «Мне нравится. PvE-режимы – это очень важная часть Доты. Обычные матчи в игре…"
-  },
-  {
    "title": "Silver Pines разошлась тиражом в 200 000 копий",
    "url": "https://www.goha.ru/silver-pines-razoshlas-tirazhom-v-200-000-kopij-lKL3yr",
    "source": "GoHa",
@@ -192,14 +368,6 @@
    "time": 1796715600,
    "image": "https://cdn.shazoo.ru/894341_0rubRdb_gowergames.jpg",
    "text": "Студия Gower Games показала геймплей Fawndell – уютной игры о выживании и строительстве в лесу. Ролик посвящён первому дню, с которого начинается прохождение. Главная фишка…"
-  },
-  {
-   "title": "Batyuk: «Мы продолжаем искать героев для своего пула. У нас с этим есть определенные проблемы»",
-   "url": "https://cyber.sports.ru/dota2/1117461722-batyuk-my-prodolzhaem-iskat-geroev-dlya-svoego-pula-u-nas-s-etim-est-o.html",
-   "source": "Sports Кибер",
-   "time": 1796715420,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/172/2/share/1b872e_no_text_300x300.jpg",
-   "text": "✈️Все-таки курицы летают. Вот доказательство Богдан « Batyuk » Батюк порассуждал о патче 7.42 в Доте. Об адаптации к патчу 7.42 «Мы все еще ищем свою игру в новом патче. Мы не…"
   },
   {
    "title": "Комитет парламента Великобритании открыл расследование об индустрии игр",
@@ -626,14 +794,6 @@
    "text": "Директор ЦРУ Джон Рэтклифф прокомментировал скандал вокруг главы Nvidia Дженсена Хуанга и его отношений с предпринимательницей Элис Хуан. Читать дальше →"
   },
   {
-   "title": "Соседи ломились в дверь буткемпа Team Yandex во время игры с Liquid, Юру Борисова снова номинировали на «Золотой глобус», нашлась замена Киосуке в Falcons и другие новости утра",
-   "url": "https://cyber.sports.ru/dota2/1117461483-sosedi-lomilis-v-dver-butkempa-team-yandex-vo-vremya-igry-s-liquid-yur.html",
-   "source": "Sports Кибер",
-   "time": 1796702400,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/148/3/share/43acf0_no_text_300x300.jpg",
-   "text": "1. Доброе утро! Недоброе оно было для Team Yandex вчера, когда им  мешала парочка соседей из Италии  – стучали в дверь и по стенам. Хорошо, что менеджер порешал.  2. В файлах Доты…"
-  },
-  {
    "title": "Beyond Good & Evil 2 всё ещё в разработке – Ubisoft не забыла про долгострой",
    "url": "https://shazoo.ru/2026/12/08/195226/beyond-good-evil-2-vse-eshhe-v-razrabotke-ubisoft-ne-zabyla-pro-dolgostroi",
    "source": "Shazoo",
@@ -794,6 +954,14 @@
    "text": "Пятерка претендентов на зрительскую награду Players' Voice в рамках церемонии The Game Awards 2026 стала известна благодаря публикации продюсера шоу Джеффа Кили в социальной сети…"
   },
   {
+   "title": "Overwatch: обзор 6-го сезона",
+   "url": "https://glasscannon.ru/2026/12/overwatch-season-6/",
+   "source": "Glass Cannon",
+   "time": 1796679188,
+   "image": "https://glasscannon.ru/wp-content/uploads/2026/02/overwatch-the-reign-of-talon-placeholder-thumb.jpg",
+   "text": "Разработчики готовятся к запуску 6-го сезона Overwatch, который стартует 8 декабря. В игру будет добавлен новый герой Хадсон, поле боя «Blizzard World» будет переработано,…"
+  },
+  {
    "title": "Свыше 200 игровых студий закрылись за четыре года, и 89% пришлись на США, Канаду и Европу",
    "url": "https://www.goha.ru/svyshe-200-igrovyh-studij-zakrylis-za-chetyre-goda-i-89-prishlis-na-ssha-kanadu-i-evropu-ln7j68",
    "source": "GoHa",
@@ -808,22 +976,6 @@
    "time": 1796678903,
    "image": "https://files.vgtimes.ru/posts/2026-12/za-chetyre-goda-zakrylis-203-igrovye-studii-a-v-2026-m-uvolili-14-666-chelovek-177109.webp",
    "text": "Если сложить годы существования всех игровых студий, которые закрылись с 2022 года, получится больше 2 200 лет. И это были не стартапы-однодневки: средняя студия к моменту…"
-  },
-  {
-   "title": "PARIVISION впервые с марта не прошла в топ-8 на турнире по Доте",
-   "url": "https://cyber.sports.ru/dota2/1117461550-parivision-vpervye-s-marta-ne-proshla-v-top-8-na-turnire-po-dote.html",
-   "source": "Sports Кибер",
-   "time": 1796678880,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/155/0/share/d38348_no_text_300x300.jpg",
-   "text": "PARIVISION со счетом 3-3 завершила швейцарку на DreamLeague 30. Команда Клемента «Puppey» Иванова победила Lynx, Rise и Aurora, но проиграла Team Yandex, 1win и LGD. Результата не…"
-  },
-  {
-   "title": "NAVI, 1win, Xtreme, Spirit, LGD и Do Konca присоединились к Liquid и Team Yandex в плей-офф DreamLeague 30",
-   "url": "https://cyber.sports.ru/dota2/1117461549-navi-1win-xtreme-spirit-lgd-i-do-konca-prisoedinilis-k-liquid-i-team-y.html",
-   "source": "Sports Кибер",
-   "time": 1796678640,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/154/9/share/f55f38_no_text_300x300.jpg",
-   "text": "По итогам швейцарки в групповом этапе DreamLeague 30 определились 8 участников плей-офф турнира. К ранее вышедшим Team Yandex и Liquid присоединились NAVI, 1win, Xtreme, Spirit,…"
   },
   {
    "title": "Режиссёр «Чипа и Дейла» рассказал, как в фильм попал «Уродливый Соник»",
@@ -938,14 +1090,6 @@
    "text": "Stormind Games анонсировала Darkshaper: Caesar, одиночный стелс-экшен от третьего лица в тёмной фэнтезийной версии Древнего Рима. Игрок получит роль Артемия, убийцы на службе у…"
   },
   {
-   "title": "Заметки разработчиков к обновлению 12.2 на PTR – 7 декабря",
-   "url": "https://www.noob-club.ru/index.php?topic=112793.0",
-   "source": "Noob Club",
-   "time": 1796674233,
-   "image": "https://images.noob-club.ru/news/2026/09/615/h29y7vliz9.jpg",
-   "text": "Разработчики современного World of Warcraft опубликовали новые заметки к тестовой версии обновления 12.2 на PTR. Они касаются не новой сборки, которая выйдет позднее, а…"
-  },
-  {
    "title": "Overwatch намекнула на коллаборацию с Fallout — в трейлере 6 сезона появился Vault Boy",
    "url": "https://vgtimes.ru/video/177099-overwatch-nameknula-na-kollaboraciyu-s-fallout-v-treylere-6-sezona-poyavilsya-vault-boy.html",
    "source": "VGTimes",
@@ -994,14 +1138,6 @@
    "text": "Актёр Стивен Рут, обладатель премии \"Эмми\", известный по сериалам \"Барри\" и \"Бухта Вдов\", рассказал об объёме работы над GTA 6. В игре он сыграл Брайана Хедера, босса и…"
   },
   {
-   "title": "Финал The Worldsoul Saga знаменует конец известного нам World of Warcraft?",
-   "url": "https://www.noob-club.ru/index.php?topic=112792.0",
-   "source": "Noob Club",
-   "time": 1796672205,
-   "image": "https://images.noob-club.ru/news/2026/12/615/nw3w8iqmg6.jpg",
-   "text": "В момент своего анонса в 2023 году The Worldsoul Saga вызвала немало энтузиазма, зародив у игроков надежду, что развитие вселенной в надёжных руках. По мере выход дополнений саги…"
-  },
-  {
    "title": "Итоги запуска Dawn of War IV – истинная третья часть для всех поколений доверастов",
    "url": "https://coop-land.ru/news/37398-itogi-zapuska-dawn-of-war-iv-istinnaya-tretya-chast-dlya-vseh-pokoleniy-doverastov.html",
    "source": "Coop-Land",
@@ -1016,14 +1152,6 @@
    "time": 1796671860,
    "image": "https://newcdn.igromania.ru//r/b1a841c03384ca022a9df1ec56cce892/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/7/8a793aaa-b287-4b38-9936-44a7a1120790.jpg",
    "text": "Blizzard выпустила релизный трейлер шестого сезона Overwatch (2023) — он начнётся уже завтра, 8 декабря."
-  },
-  {
-   "title": "Malady про двух соседей из Италии, которые мешали Team Yandex играть с Liquid: «Они кричали и стучали в дверь и по стенам. Менеджер разобрался»",
-   "url": "https://cyber.sports.ru/dota2/1117461450-malady-pro-dvux-sosedej-iz-italii-kotorye-meshali-im-igrat-s-liquid-on.html",
-   "source": "Sports Кибер",
-   "time": 1796671800,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/746/145/0/share/521e23_no_text_300x300.jpg",
-   "text": "🐔А говорили курицы не летают... Игрокам Team Yandex в начале матча с Liquid на DreamLeague 30 мешали соседи из Италии. «Да, было очень громко. Внезапно оказалось, что рядом с нами…"
   },
   {
    "title": "Вышла полная фанатская русская озвучка S.T.A.L.K.E.R. 2 от Voice of Folk — её делали почти два года без нейросетей",
@@ -1072,134 +1200,6 @@
    "time": 1796670165,
    "image": "https://files.vgtimes.ru/posts/2026-12/ea-ubrala-preduprezhdenie-ob-ii-so-stranicy-marvels-iron-man-posle-kritiki-igrokov-177089.webp",
    "text": "Со страницы Marvel's Iron Man в Steam исчезло предупреждение о возможном использовании генеративного ИИ — это произошло на фоне критики со стороны игроков. В Electronic Arts не…"
-  },
-  {
-   "title": "Тим Суини продолжает поддерживать использование ИИ в разработке игр",
-   "url": "https://stopgame.ru/newsdata/73786/tim_suini_prodolzhaet_podderzhivat_ispolzovanie_ii_v_razrabotke_igr",
-   "source": "StopGame",
-   "time": 1796670083,
-   "image": "https://images.stopgame.ru/news/2026/12/07/IyNS4twMp.jpg",
-   "text": "Фанаты королевской битвы от Epic Games заподозрили компанию в использовании искусственного интеллекта при создании ассетов для Fortnite Infinite. Геймеры такому раскладу не…"
-  },
-  {
-   "title": "В Valor Mortis скоро введут «Новую игру +»",
-   "url": "https://stopgame.ru/newsdata/73785/v_valor_mortis_skoro_vvedut_novuyu_igru",
-   "source": "StopGame",
-   "time": 1796670041,
-   "image": "https://images.stopgame.ru/news/2026/12/07/29qg8fMaa.jpg",
-   "text": "Ещё до релиза Valor Mortis компании One More Level и Lyrical Games объявили, что соулслайк будет получать обновления. Как сообщают разработчики, первая крупная добавка увидит свет…"
-  },
-  {
-   "title": "Bethesda пригласила тяжелобольного фаната сыграть в раннюю версию The Elder Scrolls 6",
-   "url": "https://www.goha.ru/bethesda-priglasila-tyazhelobolnogo-fanata-sygrat-v-rannyuyu-versiyu-the-elder-scrolls-6-dZ1nNm",
-   "source": "GoHa",
-   "time": 1796670000,
-   "image": "https://images.goha.ru/E:Mq/MH/X5nXMTQhOa.jpg",
-   "text": "Bethesda исполнила мечту поклонника The Elder Scrolls, который опасался, что не доживёт до выхода шестой части. Студия пригласила его вместе с женой в свой офис, познакомила с…"
-  },
-  {
-   "title": "Расписание DreamLeague 30. 7 декабря. Группа. PARIVISION – LGD",
-   "url": "https://cyber.sports.ru/dota2/1117455054-raspisanie-dreamleague-30.html",
-   "source": "Sports Кибер",
-   "time": 1796670000,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/745/505/4/share/e25aff_no_text_300x300.jpg",
-   "text": "2 декабря начался онлайн-турнир DreamLeague 30 по Dota 2. Дата проведения турнира – со 2 по 13 декабря. Призовой фонд соревнования составит 750 тысяч долларов."
-  },
-  {
-   "title": "Апгрейд с RTX 2070 Super в 2026 году даст прирост только в 20% производительности за те же деньги",
-   "url": "https://shazoo.ru/2026/12/07/195218/apgreid-s-rtx-2070-super-v-2026-godu-dast-prirost-tolko-v-20-proizvoditelnosti-za-te-ze-dengi",
-   "source": "Shazoo",
-   "time": 1796670000,
-   "image": "https://cdn.shazoo.ru/894297_U9Xpnng_2070.jpg",
-   "text": "RTX 2070 Super вышла летом 2019 года за £499, и в 2026-м её владельцы обнаружили неприятную вещь. За сопоставимые деньги магазин предлагает RTX 5060 Ti с теми же 8 ГБ видеопамяти.…"
-  },
-  {
-   "title": "Основной сюжет Fable займёт 15–20 часов, ещё столько же — на побочный контент",
-   "url": "https://vgtimes.ru/gaming-news/177086-osnovnoy-syuzhet-fable-zaymet-1520-chasov-esche-stolko-zhe-na-pobochnyy-kontent.html",
-   "source": "VGTimes",
-   "time": 1796669011,
-   "image": "https://files.vgtimes.ru/posts/2026-12/osnovnoy-syuzhet-fable-zaymet-1520-chasov-esche-stolko-zhe-na-pobochnyy-kontent-177086.webp",
-   "text": "Официальный аккаунт Fable раскрыл, сколько времени займёт прохождение игры: на основной сюжет уйдёт примерно 15–20 часов, а ещё столько же — на дополнительные задания и побочный…"
-  },
-  {
-   "title": "Галлюцинации, веселая медуза и акулы в трейлере одиночного приключения Breathless про выживание на дне океана",
-   "url": "https://shazoo.ru/2026/12/07/195217/galliucinacii-veselaia-meduza-i-akuly-v-treilere-odinocnogo-prikliuceniia-breathless-pro-vyzivanie-na-dne-okeana",
-   "source": "Shazoo",
-   "time": 1796668800,
-   "image": "https://cdn.shazoo.ru/894295_gZ05emA_breathless.jpg",
-   "text": "SHHHH Studio представила Breathless, сюжетный хоррор-триллер от первого лица о выживании внутри перевёрнутого затонувшего судна. Сюжет строится вокруг обещания, которое главный…"
-  },
-  {
-   "title": "Power Rangers: Battle for the Grid будет снят с продажи и закрыт",
-   "url": "https://coop-land.ru/news/37397-power-rangers-battle-for-the-grid-budet-snyat-s-prodazhi-i-zakryt.html",
-   "source": "Coop-Land",
-   "time": 1796668724,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1796668756_1b_1200x1200.jpg",
-   "text": "Очередной файтинг будет закрыт. Но его владельцы сохранят доступ к офлайн-боям."
-  },
-  {
-   "title": "В финал «Голоса игроков» на TGA 2026 вышли GTA 6, Pragmata, RE Requiem, Ocarina of Time и Wuthering Waves",
-   "url": "https://vgtimes.ru/news/177083-v-final-golosa-igrokov-na-tga-2026-vyshli-gta-6-pragmata-re-requiem-ocarina-of-time-i-wuthering-waves.html",
-   "source": "VGTimes",
-   "time": 1796668028,
-   "image": "https://files.vgtimes.ru/posts/2026-12/wuthering-waves-operedila-genshin-impact-i-vyshla-v-final-tga-2026-177083.webp",
-   "text": "На финальном этапе Player's Voice на The Game Awards 2026 за победу борются Grand Theft Auto 6, Pragmata, Resident Evil Requiem, The Legend of Zelda: Ocarina of Time и Wuthering…"
-  },
-  {
-   "title": "Superiot – трешовый китайский экшен в духе Palworld и The Boys",
-   "url": "https://coop-land.ru/helpguides/new/37396-superiot-treshovyy-kitayskiy-ekshen-v-duhe-palworld-i-the-boys.html",
-   "source": "Coop-Land",
-   "time": 1796667939,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1796667155_ab821bad0b483e692cad82f2c28d48a2264bd749.png",
-   "text": "Создатели кооперативного хита Apocalypse Party придумали игру, где нужно заниматься селекцией супергероев ради зачистки зомби-апокалипсиса."
-  },
-  {
-   "title": "Для Battlefield 6 выйдет обновление 2.1.3.0 с этапом Frozen Aces, новым режимом, оружием и бесплатными выходными",
-   "url": "https://vgtimes.ru/gaming-news/177082-v-battlefield-6-dobavili-zasnezhennyy-vegas-strip-i-rezhim-operaciya-krupnaya-stavka.html",
-   "source": "VGTimes",
-   "time": 1796667859,
-   "image": "https://files.vgtimes.ru/posts/2026-12/v-battlefield-6-dobavili-zasnezhennyy-vegas-strip-i-rezhim-operaciya-krupnaya-stavka-177082.webp",
-   "text": "EA выпустит обновление 2.1.3.0 для Battlefield 6 8 декабря на всех платформах. Патч откроет декабрьский этап пятого сезона — Frozen Aces — и принесёт в шутер новые режимы, свежее…"
-  },
-  {
-   "title": "Ролевая игра Starfinder: Afterlight выйдет в раннем доступе 21 января — вышел новый трейлер",
-   "url": "https://www.igromania.ru/news/170496/rolevaya-igra-starfinder-afterlight-vyijdet-v-rannem-dostupe-21-yanvarya-vyishel-novyij-trejler/",
-   "source": "Игромания",
-   "time": 1796667840,
-   "image": "https://newcdn.igromania.ru//r/4d07c2ee0f346170799664426352c462/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/7/b6cd8f9e-1e75-48a6-b074-3700e4c456cd.jpg",
-   "text": "Создатели Starfinder: Afterlight представили новый стильный трейлер с фрагментами геймплея и объявили, что ролевая игра выйдет в раннем доступе 21 января 2027 года."
-  },
-  {
-   "title": "BlizzCon не состоится в 2027 году — следующая выставка пройдёт в ноябре 2028-го",
-   "url": "https://vgtimes.ru/gaming-news/177080-blizzcon-ne-sostoitsya-v-2027-godu-sleduyuschaya-vystavka-proydet-v-noyabre-2028-go.html",
-   "source": "VGTimes",
-   "time": 1796667679,
-   "image": "https://files.vgtimes.ru/posts/2026-12/blizzcon-ne-sostoitsya-v-2027-godu-sleduyuschaya-vystavka-proydet-v-noyabre-2028-go-177080.webp",
-   "text": "Blizzard объявила, что в 2027 году BlizzCon не состоится: вместо неё в первой половине года компания проведёт виртуальную презентацию Blizzard Showcase: игровые команды расскажут…"
-  },
-  {
-   "title": "Игроки даже спустя 19 лет с релиза Mass Effect продолжают шутить про ксенофобию Эшли Уильямс",
-   "url": "https://shazoo.ru/2026/12/07/195215/igroki-daze-spustia-19-let-s-reliza-mass-effect-prodolzaiut-sutit-pro-ksenofobiiu-esli-uiliams",
-   "source": "Shazoo",
-   "time": 1796667600,
-   "image": "https://cdn.shazoo.ru/894293_wL5NWVG_ashley.jpg",
-   "text": "Эшли Уильямс почти двадцать лет носит в фандоме Mass Effect клеймо главной ксенофобки \"Нормандии\", хотя Гаррус и Грант при ней говорят вещи заметно жёстче. Свежим поводом стала…"
-  },
-  {
-   "title": "Для Skyrim вышло неофициальное сюжетное дополнение Sjolthryn в духе Morrowind",
-   "url": "https://vgtimes.ru/gaming-news/177067-v-mode-sjolthryn-dlya-skyrim-igroki-rassleduyut-sudbu-propavshey-ekspedicii-doma-redoran-na-novom-ostrove.html",
-   "source": "VGTimes",
-   "time": 1796667081,
-   "image": "https://files.vgtimes.ru/posts/2026-12/v-mode-sjolthryn-dlya-skyrim-igroki-rassleduyut-sudbu-propavshey-ekspedicii-doma-redoran-na-novom-ostrove-177067.webp",
-   "text": "Моддер Renacles выпустил для The Elder Scrolls 5: Skyrim модификацию Sjolthryn — масштабное дополнение в духе The Elder Scrolls 3: Morrowind"
-  },
-  {
-   "title": "«Клан Сопрано» вышел в 4K: на HBO Max обновили все 86 эпизодов шести сезонов",
-   "url": "https://vgtimes.ru/movies-and-tv-series/177078-klan-soprano-vyshel-v-4k-na-hbo-max-obnovili-vse-86-epizodov.html",
-   "source": "VGTimes",
-   "time": 1796667037,
-   "image": "https://files.vgtimes.ru/posts/2026-12/klan-soprano-v-4k-hbo-max-177078-177078.webp",
-   "text": "7 декабря 2026 года на HBO Max в 4K Ultra HD вышли все шесть сезонов «Клана Сопрано» — обновили все 86 эпизодов. Ремастер доступен почти во всём мире — на поддерживаемых…"
   }
  ]
 }
