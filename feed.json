@@ -1,6 +1,22 @@
 {
- "updated": 1796770356,
+ "updated": 1796774137,
  "items": [
+  {
+   "title": "В GTA 6 исправили баг, из-за которого Лусия оставалась без штанов",
+   "url": "https://vgtimes.ru/gaming-news/177263-v-gta-6-ispravili-bag-iz-za-kotorogo-lyusiya-mogla-ostatsya-bez-odezhdy.html",
+   "source": "VGTimes",
+   "time": 1796772804,
+   "image": "https://files.vgtimes.ru/posts/2026-12/gta-6-bag-lusiya-ispravlen-177263.webp",
+   "text": "Rockstar Games исправила в Grand Theft Auto 6 баг, из-за которого Лусия могла остаться без штанов: исправление вошло в патч 1.003.001 от 8 декабря, который заодно чинит три…"
+  },
+  {
+   "title": "Обновление Luminance для RuneScape Dragonwilds вышло: лесной регион Disgleiried, навык Prayer до 99 уровня и лира",
+   "url": "https://www.goha.ru/obnovlenie-luminance-dlya-runescape-dragonwilds-vyshlo-lesnoj-region-disgleiried-navyk-prayer-do-99-urovnya-i-lira-xgo9B1",
+   "source": "GoHa",
+   "time": 1796770800,
+   "image": "https://images.goha.ru/E:Mn/UR/ETewN65xO0.jpg",
+   "text": "Для MMORPG RuneScape: Dragonwilds вышло бесплатное обновление 1.1 под названием Luminance, которое открыло доступ к лесному региону Disgleiried за болотами Brynmoor. Читать дальше…"
+  },
   {
    "title": "Император благословил! Продажи WH40K: Dawn of War 4 превысили полмиллиона и принесли $25 млн за неделю",
    "url": "https://www.goha.ru/imperator-blagoslovil-prodazhi-wh40k-dawn-of-war-4-prevysili-polmilliona-i-prinesli-25-mln-za-nedelyu-dQYP19",
@@ -8,6 +24,14 @@
    "time": 1796769947,
    "image": "https://images.goha.ru/E:N4/ke/rJMqox7Mjb.jpg",
    "text": "Аналитики подсчитали, что стратегия в реальном времени Warhammer 40,000: Dawn Of War 4 за первую неделю с момента старта раннего доступа 30 ноября 2026 года и полноценного релиза…"
+  },
+  {
+   "title": "Попросили поднять до 9,5, а когда отказался — поставили 10: главред иранского издания обвинил директора в подмене оценки GTA 6",
+   "url": "https://vgtimes.ru/news/177261-iranskoe-izdanie-gamefa-bez-soglasiya-glavreda-povysilo-ocenku-gta-6-s-8-do-10-ballov.html",
+   "source": "VGTimes",
+   "time": 1796769850,
+   "image": "https://files.vgtimes.ru/posts/2026-12/iranskoe-izdanie-gamefa-bez-soglasiya-glavreda-povysilo-ocenku-gta-6-s-8-do-10-ballov-177261.webp",
+   "text": "Восьмёрка не устроила руководство: главного редактора попросили исправить рецензию, а после отказа директор сайта выпустил собственный обзор с высшим баллом и официальное…"
   },
   {
    "title": "Сразу после GIMZZY LARP создатель CNF LARP переписал порт GTA 6 с Rust на C++ с нуля ради 60 FPS без генерации",
@@ -1176,30 +1200,6 @@
    "time": 1796738400,
    "image": "https://cdn.shazoo.ru/894390_uIyjFtv_gta-6-rdr-2.jpg",
    "text": "Загадка паучьих снов из Red Dead Redemption 2, одна из самых запутанных тайн Rockstar Games, похоже, получила продолжение в GTA 6. Охотники за пасхалками нашли в новой игре…"
-  },
-  {
-   "title": "Превью shatAAAAp! Забавный рогалик-выживалка с зайцами",
-   "url": "https://vgtimes.ru/video-game-previews/177168-prevyu-shataaaap.html",
-   "source": "VGTimes",
-   "time": 1796738400,
-   "image": "https://files.vgtimes.ru/posts/2026-12/prevyu-shataaaap-177168.webp",
-   "text": "Сидишь посреди леса со сломанной ногой, встать не можешь, а к тебе со всех сторон бегут зверушки. Хотят помочь. Каждая волна вдвое больше предыдущей, так что очень скоро вокруг…"
-  },
-  {
-   "title": "Расстрел светофоров в GTA 6 нарушил движение: машины столкнулись на перекрёстке и устроили затор",
-   "url": "https://vgtimes.ru/gaming-news/177182-rasstrel-svetoforov-v-gta-6-narushil-dvizhenie-mashiny-stolknulis-na-perekrestke-i-ustroili-zator.html",
-   "source": "VGTimes",
-   "time": 1796738071,
-   "image": "https://files.vgtimes.ru/posts/2026-12/rasstrel-svetoforov-v-gta-6-narushil-dvizhenie-mashiny-stolknulis-na-perekrestke-i-ustroili-zator-177182.webp",
-   "text": "В GTA 6 хватило одного эксперимента с красными светофорами, чтобы машины одновременно рванули на перекрёсток со всех сторон, столкнулись и устроили затор. Это показывает, что…"
-  },
-  {
-   "title": "Фанатский эмулятор ctr64 запускает 283 из 304 игр для N64 на полной скорости на New 3DS",
-   "url": "https://vgtimes.ru/gaming-news/177178-emulyator-ctr64-zapuskaet-283-iz-304-igr-dlya-n64-na-polnoy-skorosti-na-new-3ds.html",
-   "source": "VGTimes",
-   "time": 1796737335,
-   "image": "https://files.vgtimes.ru/posts/2026-12/emulyator-ctr64-zapuskaet-283-iz-304-igr-dlya-n64-na-polnoy-skorosti-na-new-3ds-177178.webp",
-   "text": "Создатель gl91306 опубликовал эмулятор ctr64 и файлы для его установки, чтобы запускать игры Nintendo 64 на Nintendo 3DS. Чтобы воспользоваться программой, понадобится консоль с…"
   }
  ]
 }
