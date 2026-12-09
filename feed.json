@@ -1,6 +1,350 @@
 {
- "updated": 1796796348,
+ "updated": 1796805035,
  "items": [
+  {
+   "title": "Новым бесплатным героем DragonSword: Awakening станет Логан",
+   "url": "https://www.goha.ru/novym-besplatnym-geroem-dragonsword-awakening-stanet-logan-lED5e3",
+   "source": "GoHa",
+   "time": 1796804760,
+   "image": "https://images.goha.ru/E:BB/tz/bfjnkOYN9X.jpg",
+   "text": "Студия HOUND13 представила трейлер нового персонажа своей экшен-RPG DragonSword: Awakening. В видеоролике показан Логан — герой, который станет доступен для игры в рамках…"
+  },
+  {
+   "title": "Моддер выпустил 4K-текстуры для Phantom Blade Zero на 32 ГБ — и почти сразу скрыл их",
+   "url": "https://vgtimes.ru/news/177280-mod-na-4k-tekstury-dlya-phantom-blade-zero-zanimaet-3222-gb-vmesto-zayavlennyh-21-gb.html",
+   "source": "VGTimes",
+   "time": 1796804416,
+   "image": "https://files.vgtimes.ru/posts/2026-12/mod-na-4k-tekstury-dlya-phantom-blade-zero-zanimaet-3222-gb-vmesto-zayavlennyh-21-gb-177280.webp",
+   "text": "Моддер zaOraz выпустил для Phantom Blade Zero модификацию «Grand Visuals 4K — мир и окружение». Она улучшает 1795 текстурных ресурсов, повышая их разрешение до 4K и добавляя…"
+  },
+  {
+   "title": "OLED-панель Samsung с 10 000 нит яркости дебютировала в китайском флагмане iQOO 16",
+   "url": "https://www.goha.ru/oled-panel-samsung-s-10-000-nit-yarkosti-debyutirovala-v-kitajskom-flagmane-iqoo-16-xgo9k1",
+   "source": "GoHa",
+   "time": 1796804055,
+   "image": "https://images.goha.ru/E:CA/BI/jPeppwbWDs.jpg",
+   "text": "Флагманский смартфон iQOO 16 стал первым коммерческим устройством на рынке, получившим новейшую OLED-матрицу Samsung Display поколения M16 с локальной пиковой яркостью до 10 000…"
+  },
+  {
+   "title": "Неофициальный ПК-порт GTA 6 запустили на портативных ПК вопреки давлению Take-Two",
+   "url": "https://vgtimes.ru/gaming-news/177281-neoficialnye-pk-porty-gta-6-zapustili-na-portativnyh-ustroystvah-nesmotrya-na-mery-take-two.html",
+   "source": "VGTimes",
+   "time": 1796803933,
+   "image": "https://files.vgtimes.ru/posts/2026-12/neoficialnye-pk-porty-gta-6-zapustili-na-portativnyh-ustroystvah-nesmotrya-na-mery-take-two-177281.webp",
+   "text": "Не прошло и трёх недель с релиза на консолях, а GTA 6 уже бегает на Legion Go и ROG Ally X — правда, через неофициальные сборки. До стабильных 30 кадров ещё далеко, но сам факт…"
+  },
+  {
+   "title": "Срочные исправления World of Warcraft: Forever – 8 декабря 2026 г.",
+   "url": "https://www.noob-club.ru/index.php?topic=112829.0",
+   "source": "Noob Club",
+   "time": 1796803329,
+   "image": "https://images.noob-club.ru/news/2026/11/y8nrctbkfv.jpg",
+   "text": "Опубликован список срочных исправлений для Forever. Разработчики классического World of Warcraft внесли ряд корректировок для охотников, паладинов и чернокнижников, внесли…"
+  },
+  {
+   "title": "Вышло обновление 14 для Starship Troopers: Extermination: потолок уровней классов вырос до 20, добавлено новое средство геноцида жуков и событие Death From Above",
+   "url": "https://www.goha.ru/vyshlo-obnovlenie-14-dlya-starship-troopers-extermination-potolok-urovnej-klassov-vyros-do-20-dobavleno-novoe-sredstvo-genocida-zhukov-i-sobytie-death-from-above-lb2Xzv",
+   "source": "GoHa",
+   "time": 1796803200,
+   "image": "https://images.goha.ru/E:DK/6v/Age0unSQ4s.jpg",
+   "text": "Для шутера Starship Troopers: Extermination вышло обновление 14 с улучшением производительности клиента и сервера, исправлением ошибок и крупными изменениями прогрессии. Читать…"
+  },
+  {
+   "title": "Разработчик скачал 3 миллиона фотографий закатов и обучил ИИ предсказывать, будет ли сегодня красивый закат",
+   "url": "https://shazoo.ru/2026/12/09/195305/razrabotcik-skacal-3-milliona-fotografii-zakatov-i-obucil-ii-predskazyvat-budet-li-segodnia-krasivyi-zakat",
+   "source": "Shazoo",
+   "time": 1796803200,
+   "image": "https://cdn.shazoo.ru/894510_ggi1sV3_sunet.jpg",
+   "text": "Разработчик и блогер показал необычную модель машинного обучения, которая пытается предсказать, будет ли вечерний закат красивым. Идея проста. Собрать множество снимков закатов с…"
+  },
+  {
+   "title": "В Steam новый хит — продажи Pukey Goddess Shot Trick о пьянке с демоницей превысили полмиллиона",
+   "url": "https://www.igromania.ru/news/170561/v-steam-novyij-hit-prodazhi-pukey-goddess-shot-trick-o-pyanke-s-demonitsej-prevyisili-polmilliona/",
+   "source": "Игромания",
+   "time": 1796803132,
+   "image": "https://newcdn.igromania.ru//r/6d12816626d24e8ed698cb0e9ffc9948/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/01ae117d-fee0-438a-b7fc-c9486e592ff8.jpg",
+   "text": "Alliance Arts объявила, что продажи Pukey Goddess Shot Trick превысили 500 000 копий — на это достижение ушло менее 24 часов Игра заняла 1-е место в глобальном чарте продаж Steam…"
+  },
+  {
+   "title": "На яхте Гейба Ньюэлла оборудовали больницу, кинотеатр и игровую комнату для экипажа",
+   "url": "https://vgtimes.ru/news/177278-na-yahte-geyba-nyuella-oborudovali-bolnicu-kinoteatr-i-igrovuyu-komnatu-dlya-ekipazha.html",
+   "source": "VGTimes",
+   "time": 1796802599,
+   "image": "https://files.vgtimes.ru/posts/2026-12/na-yahte-geyba-nyuella-oborudovali-bolnicu-kinoteatr-i-igrovuyu-komnatu-dlya-ekipazha-177278.webp",
+   "text": "Верфь Oceanco модернизировала 72-метровую яхту Indratus из флота Inkfish, принадлежащего Гейбу Ньюэллу (Gabe Newell). Проект длился восемь месяцев, а главным результатом стали…"
+  },
+  {
+   "title": "В титрах Cyberpunk 2077 увековечили имена фанатов, которые помогали с адаптацией модов",
+   "url": "https://www.igromania.ru/news/170560/v-titrah-cyberpunk-2077-uvekovechili-imena-fanatov-kotoryie-pomogali-s-adaptatsiej-modov/",
+   "source": "Игромания",
+   "time": 1796802540,
+   "image": "https://newcdn.igromania.ru//r/08acc74a8fc17c646a3485b2fc32c8d7/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/e6663d10-9663-438f-b5bd-c139abe90b66.jpg",
+   "text": "Разработчики Cyberpunk 2077 почтили фанатов, которые помогали с адаптацией модов для игры. Их имена и ники теперь указаны в титрах."
+  },
+  {
+   "title": "«Это просто сногсшибательно»: ведущий дизайнер Kingdom Come: Deliverance 2 восхитился миром GTA 6",
+   "url": "https://vgtimes.ru/gaming-news/177277-v-gta-6-lyusiya-i-dzheyson-budut-derzhatsya-za-ruki-i-obschatsya-posle-ogrableniy.html",
+   "source": "VGTimes",
+   "time": 1796802242,
+   "image": "https://files.vgtimes.ru/posts/2026-12/kcd2-dizayner-gta-6-v2-177277.webp",
+   "text": "Человек, который сам годами строил одну из самых детализированных средневековых песочниц, признался, что мир GTA 6 его поразил. Дело, по его словам, не в масштабе и не в графике,…"
+  },
+  {
+   "title": "UNFIT – многопользовательский набор смертельных испытаний, где друзья всегда превращаются во врагов",
+   "url": "https://coop-land.ru/helpguides/new/37419-unfit-mnogopolzovatelskiy-nabor-smertelnyh-ispytaniy-gde-druzya-vsegda-prevraschayutsya-vo-vragov.html",
+   "source": "Coop-Land",
+   "time": 1796802231,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1796801115_1.jpg",
+   "text": "Здесь придется отбирать у друзей респиратор во время газовых атак, уклоняться от грузовиков на узких дорогах и даже устраивать смертельные гонки на городских улицах."
+  },
+  {
+   "title": "Начинающий разработчик делает экшен с видом сверху о криминальных 90-х в России, и ролик с игрой набрал 260 тысяч просмотров за пять дней",
+   "url": "https://shazoo.ru/2026/12/09/195337/nacinaiushhii-razrabotcik-delaet-eksen-s-vidom-sverxu-o-kriminalnyx-90-x-v-rossii-i-rolik-s-igroi-nabral-260-tysiac-prosmotrov-za-piat-dnei",
+   "source": "Shazoo",
+   "time": 1796802000,
+   "image": "https://cdn.shazoo.ru/894591_xlWJ85E_90s-russia-game.jpg",
+   "text": "Независимый разработчик рассказывает о своей первой игре – мрачной криминальной истории из 90-х в вымышленном российском городе. Это экшен с видом сверху, а из ориентиров автор…"
+  },
+  {
+   "title": "В магазине XBOX появилась страница The Witcher IV",
+   "url": "https://stopgame.ru/newsdata/73815/v_magazine_xbox_poyavilas_stranica_the_witcher_iv",
+   "source": "StopGame",
+   "time": 1796801597,
+   "image": "https://images.stopgame.ru/news/2026/12/09/1zGPZX-.jpg",
+   "text": "Уже известно, что CD Projekt RED заявится на The Game Awards с новостями по  […]"
+  },
+  {
+   "title": "Новый флагман Intel, 28-ядерный Core Ultra 9 4950K, протестировали в Geekbench",
+   "url": "https://www.goha.ru/novyj-flagman-intel-28-yadernyj-core-ultra-9-4950k-protestirovali-v-geekbench-lPvqze",
+   "source": "GoHa",
+   "time": 1796801460,
+   "image": "https://images.goha.ru/E:NG/jF/ElOPaSVnXm.jpg",
+   "text": "В базе данных бенчмарка Geekbench засветился грядущий настольный процессор Intel Core Ultra 9 4950K из семейства Nova Lake-S, дебют которого ожидается в начале 2027 года на…"
+  },
+  {
+   "title": "Google выпустила Nano Banana 3, и теперь объект на снимке можно просто взять и перетащить вместе с тенью",
+   "url": "https://shazoo.ru/2026/12/09/195331/google-vypustila-nano-banana-3-i-teper-obieekt-na-snimke-mozno-prosto-vziat-i-peretashhit-vmeste-s-teniu",
+   "source": "Shazoo",
+   "time": 1796801400,
+   "image": "https://cdn.shazoo.ru/894588_RzrD27U_nano-banana-3.jpg",
+   "text": "Google представила Nano Banana 3 и назвала её своей лучшей и самой точной моделью для изображений. Главная фишка – можно выбрать любой объект на картинке и отредактировать только…"
+  },
+  {
+   "title": "Sony подгоняет издателей с заявками на выпуск дисков из-за отказа от физических носителей",
+   "url": "https://www.igromania.ru/news/170559/sony-podgonyaet-izdatelej-s-zayavkami-na-vyipusk-diskov-iz-za-otkaza-ot-fizicheskih-nositelej/",
+   "source": "Игромания",
+   "time": 1796801160,
+   "image": "https://newcdn.igromania.ru//r/627371e94733689572b8402d385aefa3/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/52d39f2e-2656-4183-b796-6440d20c0c04.jpg",
+   "text": "Sony Interactive Entertainment объявила издателям, что они должны подать заявки на производство физических копий своих игр до 1 декабря 2027. Об этом сообщил журналист Стивен…"
+  },
+  {
+   "title": "Неофициальный ПК-порт GTA 6 запустили на портативках вопреки давлению Take-Two",
+   "url": "https://shazoo.ru/2026/12/09/195316/neoficialnyi-pk-port-gta-6-zapustili-na-portativkax-vopreki-davleniiu-take-two",
+   "source": "Shazoo",
+   "time": 1796800800,
+   "image": "https://cdn.shazoo.ru/894576_YPwRwzY_gta-6.jpg",
+   "text": "Энтузиасты запустили неофициальные ПК-порты GTA 6 на портативных девайсах со SteamOS и Windows. Take-Two уже начала бороться с такими сборками. Rockstar Games выпустила игру…"
+  },
+  {
+   "title": "Сбой интернета в России 9.12.2026: что известно о причинах и когда починят?",
+   "url": "https://vgtimes.ru/tech-and-hardware/152373-sboy-interneta-v-rossii-segodnya-chto-izvestno-o-prichinah-i-kogda-pochinyat.html",
+   "source": "VGTimes",
+   "time": 1796800619,
+   "image": "https://files.vgtimes.ru/posts/2026-09/sboy-interneta-v-rossii-segodnya-chto-izvestno-o-prichinah-i-kogda-pochinyat-152373.webp",
+   "text": "Массовые перебои в работе интернета в России затронули сразу несколько регионов и популярных сервисов. Пользователи жалуются на нестабильное соединение, проблемы с мессенджерами и…"
+  },
+  {
+   "title": "Сначала бета, теперь официальные каналы: Kuro Games открыла русскоязычные сообщества по популярной гаче Wuthering Waves",
+   "url": "https://vgtimes.ru/gaming-news/177275-snachala-beta-teper-oficialnye-kanaly-kuro-games-otkryla-russkoyazychnye-soobschestva-po-populyarnoy-gache-wuthering-waves.html",
+   "source": "VGTimes",
+   "time": 1796800370,
+   "image": "https://files.vgtimes.ru/posts/2026-12/snachala-beta-teper-oficialnye-kanaly-kuro-games-otkryla-russkoyazychnye-soobschestva-po-populyarnoy-gache-wuthering-waves-177275.webp",
+   "text": "Несколько дней назад в бета-версии обновления 4.0 нашли русский язык, а теперь у игры появились официальные Telegram-канал и группа ВКонтакте на русском. Прямо о локализации Kuro…"
+  },
+  {
+   "title": "GTA 6 лидирует по числу номинаций в лонг-листе BAFTA Games Awards — премия говорит «ок» играм с ИИ",
+   "url": "https://www.igromania.ru/news/170558/gta-6-lidiruet-po-chislu-nominatsij-v-long-liste-bafta-games-awards-premiya-govorit-ok-igram-s-ii/",
+   "source": "Игромания",
+   "time": 1796800260,
+   "image": "https://newcdn.igromania.ru//r/d61c90421bb74895301ba16f77d87668/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/4b2abbb7-cd84-4100-bc69-2d61fbaaaae3.jpg",
+   "text": "Опубликованы предварительные списки номинантов, так называемый лонг-лист, на престижную премию BAFTA Games Awards 2027."
+  },
+  {
+   "title": "Разработчики «Ведьмака 4» и Cyberpunk 2 планируют расширять команду и покупать другие игры",
+   "url": "https://www.igromania.ru/news/170557/razrabotchiki-vedmaka-4-i-cyberpunk-2-planiruyut-rasshiryat-komandu-i-pokupat-drugie-igryi/",
+   "source": "Игромания",
+   "time": 1796800254,
+   "image": "https://newcdn.igromania.ru//r/28dde5c522349e621d8f2f217c614c20/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/614d07ca-7dbc-4125-97d0-8605146f7489.jpg",
+   "text": "Финансовый директор CD Projekt Red Пётр Нелюбович рассказал о планах студии по созданию игры «Ведьмак 4» и не только."
+  },
+  {
+   "title": "Русскоязычные разработчики запустили ранний доступ мрачного тактического рогалика PUTRID – способности в нём собирают по принципу тетриса",
+   "url": "https://shazoo.ru/2026/12/09/195339/russkoiazycnye-razrabotciki-zapustili-rannii-dostup-mracnogo-takticeskogo-rogalika-putrid-sposobnosti-v-nem-sobiraiut-po-principu-tetrisa",
+   "source": "Shazoo",
+   "time": 1796800200,
+   "image": "https://cdn.shazoo.ru/894594_1OqiiZh_putrid.jpg",
+   "text": "Небольшая русскоязычная инди-студия Iron Finch выложила раннюю версию PUTRID на itch.io и запустила открытый плейтест. Это мрачный тактический рогалик, где подземелья нужно…"
+  },
+  {
+   "title": "Наградой мета-достижения Свода мантии станет ездовой Охотник кровавого камня",
+   "url": "https://www.noob-club.ru/index.php?topic=112834.0",
+   "source": "Noob Club",
+   "time": 1796800064,
+   "image": "https://images.noob-club.ru/news/2026/09/615/d4pq22rc0l.jpg",
+   "text": "В обновлении 12.2 искателей приключений ждет новая локация – Свод мантии со своими заданиями, занятиями, редкими монстрами, сокровищами и фракцией. Как следует поучаствовав в…"
+  },
+  {
+   "title": "BAFTA объявила лонг-лист премии BAFTA Games Awards 2027: в список вошли 60 игр из 252 претендентов",
+   "url": "https://www.goha.ru/bafta-obyavila-long-list-premii-bafta-games-awards-2027-v-spisok-voshli-60-igr-iz-252-pretendentov-lMoPgL",
+   "source": "GoHa",
+   "time": 1796799900,
+   "image": "https://images.goha.ru/E:Bv/jy/D1EdtYTVkm.jpg",
+   "text": "Организаторы премии BAFTA Games Awards опубликовали лонг-лист на 2027 год, куда вошли 60 видеоигр, отобранных более чем 1700 членами академии из числа опытных представителей…"
+  },
+  {
+   "title": "«Прайм 3.0» уже в Valorant — что вошло в новую коллекцию?",
+   "url": "https://www.igromania.ru/news/170556/prajm-30-uzhe-v-valorant-chto-voshlo-v-novuyu-kollektsiyu/",
+   "source": "Игромания",
+   "time": 1796799897,
+   "image": "https://newcdn.igromania.ru//r/26fb53630fee6d888d167482b95b495f/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/9349b887-a3c1-4238-bc96-ad502294713d.jpg",
+   "text": "В магазине Valorant появилась третья часть серии «Прайм». На этот раз скины получили Warden, Outlaw, Bulldog и Ghost, а оружием ближнего боя стал кунай."
+  },
+  {
+   "title": "Drunken Goddess Reflux в первый же день разошлась тиражом более 500 000 копий",
+   "url": "https://www.goha.ru/drunken-goddess-reflux-v-pervyj-zhe-den-razoshlas-tirazhom-bolee-500-000-kopij-lKL3DN",
+   "source": "GoHa",
+   "time": 1796799782,
+   "image": "https://images.goha.ru/E:Mq/Pk/pVrxcBGyqz.jpg",
+   "text": "Игра Drunken Goddess Reflux, проект от издателя Alliance Arts и студии WHO YOU, представляющий собой «алкогольную русскую рулетку», день после выхода в Steam возглавила глобальный…"
+  },
+  {
+   "title": "Инженер с помощью Claude и микроконтроллера за 10 часов сделал старый телевизор \"умным\"",
+   "url": "https://shazoo.ru/2026/12/09/195301/inzener-s-pomoshhiu-claude-i-mikrokontrollera-za-10-casov-sdelal-staryi-televizor-umnym",
+   "source": "Shazoo",
+   "time": 1796799600,
+   "image": "https://cdn.shazoo.ru/894501_1DVdIB1_tv.jpg",
+   "text": "Проще всего сделать из обычного телевизора умный – купить ТВ-приставку или стик, благо выбор таких гаджетов огромен. Программист Квентин Сантос пошёл другим путём. Он собрал…"
+  },
+  {
+   "title": "Фанаты Mass Effect призывают создателей «Ведьмака» и Cyberpunk 2077 купить франшизу",
+   "url": "https://www.igromania.ru/news/170555/fanatyi-mass-effect-prizyivayut-sozdatelej-vedmaka-i-cyberpunk-2077-kupit-franshizu/",
+   "source": "Игромания",
+   "time": 1796799540,
+   "image": "https://newcdn.igromania.ru//r/87a3238ba5eaf0ec165258df940b2bf8/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/14e5144e-29e7-4e7b-b8f1-34608d66fc9c.jpg",
+   "text": "Поклонники Mass Effect предлагают разработчикам «Ведьмака» и Cyberpunk 2077 спасти франшизу."
+  },
+  {
+   "title": "«Такого не бывает»: глава Rockstar North опроверг миф о безлимитном бюджете GTA 6",
+   "url": "https://vgtimes.ru/gaming-news/177273-u-rockstar-ne-bylo-bezlimitnogo-byudzheta-na-gta-6-glava-studii-sravnil-ee-s-odisseey-nolana.html",
+   "source": "VGTimes",
+   "time": 1796799406,
+   "image": "https://files.vgtimes.ru/posts/2026-12/u-rockstar-ne-bylo-bezlimitnogo-byudzheta-na-gta-6-glava-studii-sravnil-ee-s-odisseey-nolana-177273.webp",
+   "text": "Игру делали восемь лет, над ней работали тысячи людей, а её бюджет давно оценивают в миллиард долларов. Но один из руководителей Rockstar North уверяет, что денег «без счёта» у…"
+  },
+  {
+   "title": "Моддеры возрождают закрытую Anthem с помощью приватных серверов",
+   "url": "https://www.goha.ru/moddery-vozrozhdayut-zakrytuyu-anthem-s-pomoshhyu-privatnyh-serverov-xqZj8K",
+   "source": "GoHa",
+   "time": 1796799362,
+   "image": "https://images.goha.ru/E:C7/eP/2wZMilJ0tO.jpg",
+   "text": "Группа энтузиастов под названием Team Krome представила первый геймплейный ролик фанатского проекта reANTHEM, призванного вернуть к жизни многопользовательский ролевой экшен…"
+  },
+  {
+   "title": "Warhammer 40,000: Dawn of War 4 заработала 25 млн долларов, заявили аналитики",
+   "url": "https://www.igromania.ru/news/170554/warhammer-40000-dawn-of-war-4-zarabotala-25-mln-dollarov-zayavili-analitiki/",
+   "source": "Игромания",
+   "time": 1796798891,
+   "image": "https://newcdn.igromania.ru//r/aa9756f74fa898975d2c1b55545f5d9f/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/9c6f419b-21b2-4b95-9519-4d14fd2f0611.jpg",
+   "text": "Меньше чем за неделю с момента релиза тираж Warhammer 40,000: Dawn of War 4 превысил отметку в 519 тысяч копий, заявили эксперты Alinea Analytics."
+  },
+  {
+   "title": "Многопользовательская аркада HYPERyuki: Snowboard Syndicate получила первый геймплейный ролик и демоверсию",
+   "url": "https://coop-land.ru/news/37418-mnogopolzovatelskaya-arkada-hyperyuki-snowboard-syndicate-poluchila-pervyy-geympleynyy-rolik-i-demoversiyu.html",
+   "source": "Coop-Land",
+   "time": 1796798684,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1796798313_1.jpg",
+   "text": "Представлены три новых сноубордиста, рассекающие по зимней сказке в рождественском стиле."
+  },
+  {
+   "title": "Утечка: в сети показали предполагаемые скриншоты и постер Injustice 3",
+   "url": "https://vgtimes.ru/gaming-news/177272-injustice-3-pokazali-na-utekshih-skrinshotah-bitva-betmena-i-supermena-betvumen-i-boevoy-meh.html",
+   "source": "VGTimes",
+   "time": 1796798538,
+   "image": "https://files.vgtimes.ru/posts/2026-12/injustice-3-pokazali-na-utekshih-skrinshotah-bitva-betmena-i-supermena-betvumen-i-boevoy-meh-177272.webp",
+   "text": "В сети появились изображения, которые инсайдер Intercelluar приписывает Injustice 3 от NetherRealm Studios. Среди них — ключевой арт с Бэтменом и Суперменом, а также скриншоты с…"
+  },
+  {
+   "title": "Миллиардер и глава Vakve Гейб Ньюэлл перестроил 72-метровую яхту поддержки для своего флота – теперь у экипажа есть кинотеатр, игровая комната и больница",
+   "url": "https://shazoo.ru/2026/12/09/195304/milliarder-i-glava-vakve-geib-niuell-perestroil-72-metrovuiu-iaxtu-podderzki-dlia-svoego-flota-teper-u-ekipaza-est-kinoteatr-igrovaia-komnata-i-bolnica",
+   "source": "Shazoo",
+   "time": 1796798400,
+   "image": "https://cdn.shazoo.ru/894491_7cM8xKT_gabe-newell.jpg",
+   "text": "Нидерландская верфь Oceanco закончила восьмимесячную модернизацию яхты Indratus из флота Inkfish, которым владеет глава Valve Гейб Ньюэлл. Это 72-метровое судно поддержки…"
+  },
+  {
+   "title": "Разработчики снизили затраты реагентов на создание более 170 ремесленных предметов в Forever",
+   "url": "https://www.noob-club.ru/index.php?topic=112833.0",
+   "source": "Noob Club",
+   "time": 1796798058,
+   "image": "https://images.noob-club.ru/news/2026/12/615/un9i9m59be.jpg",
+   "text": "Сегодня ночью разработчики Forever выпустили большую порцию срочных исправлений, ощутимо снизив затраты реагентов на создание более чем 170 ремесленных предметов. В основном…"
+  },
+  {
+   "title": "Фанаты завалили Crusader Kings 3 и другие стратегии Paradox негативными отзывами из-за использования ИИ",
+   "url": "https://www.igromania.ru/news/170553/fanatyi-zavalili-crusader-kings-3-negativnyimi-otzyivami-iz-za-ispolzovaniya-ii/",
+   "source": "Игромания",
+   "time": 1796798040,
+   "image": "https://newcdn.igromania.ru//r/59e779f3f0fddb0b8890a26d4e6b82c5/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/63dc7116-53a6-4eed-8bf0-658c6da73cc9.jpg",
+   "text": "Компания Paradox Interactive столкнулась с критикой сообщества из-за признания геймдиректора Crusader Kings 3 в использовании генеративного ИИ."
+  },
+  {
+   "title": "Зомби-экшен с местом действия в Сеуле Nakwon: Last Paradise покажут на The Game Awards 2026",
+   "url": "https://www.goha.ru/zombi-ekshen-s-mestom-dejstviya-v-seule-nakwon-last-paradise-pokazhut-na-the-game-awards-2026-la5Lq7",
+   "source": "GoHa",
+   "time": 1796797860,
+   "image": "https://images.goha.ru/E:BC/52/Nmo6eTlr8r.jpg",
+   "text": "Издательство Nexon опубликовало свежий тизер-трейлер многопользовательского PvPvE-шутера с эвакуацией Nakwon: Last Paradise, подтвердив участие проекта в основной программе…"
+  },
+  {
+   "title": "Игрок World of Warcraft Forever научился общаться в подземельях без клавиатуры и завёл отдельную кнопку для охотников",
+   "url": "https://shazoo.ru/2026/12/09/195306/igrok-world-of-warcraft-forever-naucilsia-obshhatsia-v-podzemeliax-bez-klaviatury-i-zavel-otdelnuiu-knopku-dlia-oxotnikov",
+   "source": "Shazoo",
+   "time": 1796797800,
+   "image": "https://cdn.shazoo.ru/894498_Fwd16ct_wow-forever.jpg",
+   "text": "Игрок World of Warcraft Forever поделился своим способом не печатать в чате посреди подземелья. Раньше стоило ему остановиться и написать что-то группе, как, подняв глаза, он…"
+  },
+  {
+   "title": "Ремастер GTA 4 или GTA 6 на ПК? В Steam появились тестовые приложения Rockstar с логотипом четвёртой части",
+   "url": "https://vgtimes.ru/gaming-news/177270-v-steam-nashli-zaglushki-s-logotipom-gta-4-vozmozhen-remaster.html",
+   "source": "VGTimes",
+   "time": 1796797793,
+   "image": "https://files.vgtimes.ru/posts/2026-12/v-steam-nashli-zaglushki-s-logotipom-gta-4-vozmozhen-remaster-177270.webp",
+   "text": "За пару дней до The Game Awards в служебной базе Steam заметили новые записи, связанные с Rockstar North, и у одной из них — обложка Grand Theft Auto 4. Фанаты тут же заговорили о…"
+  },
+  {
+   "title": "Блогер считает, что Волдеморта в \"Гарри Поттере\" сыграет звезда \"Наследников\"",
+   "url": "https://shazoo.ru/2026/12/09/195291/bloger-scitaet-cto-voldemorta-v-garri-pottere-sygraet-zvezda-naslednikov",
+   "source": "Shazoo",
+   "time": 1796797200,
+   "image": "https://cdn.shazoo.ru/894452_82ioZni_matthew-macfadyen-globes-2024-getty.jpeg",
+   "text": "Шоураннер и сценарист сериала \"Гарри Поттер\" Франческа Гардинер в рамках медиадней пообщалась с блогером Good Nerd. В диалоге она подтвердила, что внешность Волдеморта будет…"
+  },
+  {
+   "title": "Новая утечка по неанонсированной Injustice 3 — опубликованы возможные арт и скриншоты",
+   "url": "https://www.igromania.ru/news/170552/novaya-utechka-po-neanonsirovannoj-injustice-3-opublikovanyi-vozmozhnyie-art-i-skrinshotyi/",
+   "source": "Игромания",
+   "time": 1796796850,
+   "image": "https://newcdn.igromania.ru//r/a3e70445a9e3dad6b76f7f5e51e75b76/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/0a1dceab-c740-4bbf-8a28-233b23e53085.jpg",
+   "text": "В сеть слили возможные изображения неанонсированной Injustice 3."
+  },
+  {
+   "title": "Охота на жуков: Онлайн Marathon подскочил в 10 раз после выхода PvE-режима",
+   "url": "https://gamemag.ru/news/202475/ohota-na-jukov-onlayn-marathon-podskochil-v-10-raz-posle-vyhoda-pve-rejima",
+   "source": "GameMag",
+   "time": 1796796790,
+   "image": "https://gamemag.ru/images/cache/News/News202475/54e7372e28-1_450x350.webp",
+   "text": "Обновление под названием Symbiosis.уже доступно всем игрокам на ПК, PlayStation 5 и Xbox Series X|S."
+  },
   {
    "title": "Обладатели PlayStation VR2 получат ещё одну игру в начале 2027 года — экшен Payday: Aces High",
    "url": "https://www.igromania.ru/news/170551/obladateli-playstation-vr2-poluchat-eschyo-odnu-igru-v-nachale-2027-goda-ekshen-payday-aces-high/",
@@ -26,12 +370,28 @@
    "text": "Разработчики Tom Clancy’s Rainbow Six Siege прислушались к жалобам игроков и внесли изменения в рейтинговый режим. Главное: дуэты будут реже переводиться в режим Flex;"
   },
   {
+   "title": "Психологи проверили, помогают ли Dark Souls и Elden Ring смириться со смертью",
+   "url": "https://shazoo.ru/2026/12/09/195289/psixologi-proverili-pomogaiut-li-dark-souls-i-elden-ring-smiritsia-so-smertiu",
+   "source": "Shazoo",
+   "time": 1796796000,
+   "image": "https://cdn.shazoo.ru/894485_qCPcZom_elden-ring.jpg",
+   "text": "Журнал Frontiers in Psychology опубликовал статью о том, как серия Souls от FromSoftware обращается с темой смерти. Пятеро исследователей, среди них Ци Цао из южнокорейского…"
+  },
+  {
    "title": "«Ведьмак 4» получил страницу в Microsoft Store перед The Game Awards: русский язык заявлен только в субтитрах",
    "url": "https://vgtimes.ru/gaming-news/177269-v-vedmake-4-igroki-vozmut-na-sebya-rol-ciri-reliz-ozhidaetsya-v-2028-godu.html",
    "source": "VGTimes",
    "time": 1796795739,
-   "image": "https://files.vgtimes.ru/posts/2026-12/v-vedmake-4-igroki-vozmut-na-sebya-rol-ciri-reliz-ozhidaetsya-v-2028-godu-177269.webp",
+   "image": "https://files.vgtimes.ru/posts/2026-12/vedmak-4-microsoft-store-ciri-v2-177269.webp",
    "text": "За два дня до шоу Джеффа Кили CD Projekt RED открыла страницу новой игры про Цири. Её уже можно добавить в список желаемого, а список языков успел обрадовать корейских фанатов и…"
+  },
+  {
+   "title": "В обновлении 12.2 будет увеличено количество добывающихся на полях боя и аренах очков Завоевания",
+   "url": "https://www.noob-club.ru/index.php?topic=112832.0",
+   "source": "Noob Club",
+   "time": 1796795339,
+   "image": "https://images.noob-club.ru/news/2026/12/615/w6a4r89100.jpg",
+   "text": "Наряду с добавлением PvP-пути в 3 сезоне Midnight разработчики решили персмотреть и некоторые другие аспекты этого режима. В частности, авторы игры внесли корректировки в работу…"
   },
   {
    "title": "Вайбкодеры в NVIDIA ужасают — драйвер 621.47 не только забагован, но и замедляет видеокарты в играх",
@@ -90,20 +450,20 @@
    "text": "Энтузиасты из сообщества LessWrong провели эксперимент – передовые ИИ-модели управляли роботом-курьером, у которого был доступ к огнестрельному оружию. Результаты получились…"
   },
   {
-   "title": "South of Midnight получит экранизацию, созданную компанией Барака Обамы",
-   "url": "https://www.igromania.ru/news/170546/south-of-midnight-poluchit-ekranizatsiyu-sozdannuyu-kompaniej-baraka-obamyi/",
-   "source": "Игромания",
-   "time": 1796793877,
-   "image": "https://newcdn.igromania.ru//r/2a8bb04dc6a6d59a23676ad3d1bf480d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/8bfd886f-e8bd-4333-a2bc-d3987209e2e4.jpg",
-   "text": "Студия Compulsion Games объявила о создании экранизации South of Midnight. Производством займётся компания Higher Ground Productions бывшего президента США Барака Обамы."
-  },
-  {
    "title": "Следы ПК-версии в консольной GTA 6: на взломанной PS5 открыли скрытое меню графики с выбором видеокарты",
    "url": "https://vgtimes.ru/gaming-news/177266-v-gta-6-na-vzlomannoy-ps5-nashli-76-nastroek-grafiki-vklyuchaya-vybor-videokarty-i-monitora-vozmozhnyy-priznak-pk-versii.html",
    "source": "VGTimes",
    "time": 1796793862,
    "image": "https://files.vgtimes.ru/posts/2026-12/v-gta-6-na-vzlomannoy-ps5-nashli-76-nastroek-grafiki-vklyuchaya-vybor-videokarty-i-monitora-vozmozhnyy-priznak-pk-versii-177266.webp",
    "text": "В PS5-версии GTA 6 есть целые вкладки с настройками, которые Rockstar так и не показала игрокам. Энтузиасты открыли их модом для взломанной консоли и нашли строки, которые на PS5…"
+  },
+  {
+   "title": "South of Midnight получит сериал, созданный компанией Барака Обамы",
+   "url": "https://www.igromania.ru/news/170546/south-of-midnight-poluchit-ekranizatsiyu-sozdannuyu-kompaniej-baraka-obamyi/",
+   "source": "Игромания",
+   "time": 1796793840,
+   "image": "https://newcdn.igromania.ru//r/2a8bb04dc6a6d59a23676ad3d1bf480d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/8bfd886f-e8bd-4333-a2bc-d3987209e2e4.jpg",
+   "text": "Студия Compulsion Games объявила о создании сериала по South of Midnight. Производством займётся компания Higher Ground Productions бывшего президента США Барака Обамы."
   },
   {
    "title": "Мешочек фиолетовой пыли удален из коллекций игроков в Forever",
@@ -245,7 +605,7 @@
    "title": "В Minecraft пришла зима — вышло обновление Deep Freeze с ледяными пещерами, Мерзляками и не только",
    "url": "https://www.igromania.ru/news/170539/v-minecraft-prishla-zima-vyishlo-obnovlenie-deep-freeze-s-ledyanyimi-pescherami-merzlyakami-i-ne-tolko/",
    "source": "Игромания",
-   "time": 1796785132,
+   "time": 1796785080,
    "image": "https://newcdn.igromania.ru//r/b2b83d3411ec5dca2c60488a3fec8d3b/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/9/0ee09082-256e-4f14-a01b-04395bea3498.jpg",
    "text": "Mojang Studios выпустила для Minecraft тематическое обновление Deep Freeze («Глубокая заморозка»)."
   },
@@ -626,14 +986,6 @@
    "text": "Новая фанатская версия знаменитой стратегии обзавелась сетевым модулем."
   },
   {
-   "title": "Официальный обзор «Испытаний Асталора» из обновления 12.2",
-   "url": "https://www.noob-club.ru/index.php?topic=112824.0",
-   "source": "Noob Club",
-   "time": 1796759460,
-   "image": "https://images.noob-club.ru/news/2026/09/615/h29y7vliz9.jpg",
-   "text": "Разработчики современного World of Warcraft продолжают рассказывать об особенностях грядущего обновления 12.2 и в свежей заметке поведали об \"Испытаниях Асталора\", которые…"
-  },
-  {
    "title": "World of Warcraft: Forever — пять классов получили правки баланса перед первыми рейдами",
    "url": "https://www.goha.ru/world-of-warcraft-forever-pyat-klassov-poluchili-pravki-balansa-pered-pervymi-rejdami-dm7ejB",
    "source": "GoHa",
@@ -658,14 +1010,6 @@
    "text": "Инициативная группа во главе с сооснователями BioWare пытается спасти свои классические франшизы."
   },
   {
-   "title": "Видеообзор группового прохождения подземелий в Forever",
-   "url": "https://www.noob-club.ru/index.php?topic=112823.0",
-   "source": "Noob Club",
-   "time": 1796759084,
-   "image": "https://images.noob-club.ru/news/2026/12/615/ls57x8w6vh.jpg",
-   "text": "Разработчики классического World of Warcraft продолжают в видеоформате рассказывать о различных особенностях уже вышедшего Forever и в свежем ролике поведали о различных…"
-  },
-  {
    "title": "Аниме Ghost of Tsushima: Legends получило первый трейлер",
    "url": "https://coop-land.ru/news/37416-anime-ghost-of-tsushima-legends-poluchilo-pervyy-treyler.html",
    "source": "Coop-Land",
@@ -688,14 +1032,6 @@
    "time": 1796758800,
    "image": "https://cdn.shazoo.ru/894447_BPTWQGW_heries.jpg",
    "text": "Ubisoft опубликовала трейлер, посвящённый фракции Замок в Heroes of Might and Magic III Remake. В описании Ubisoft сформулировала девиз фракции: Там, где другие бегут, они стоят.…"
-  },
-  {
-   "title": "Новые товары в магазине Overwatch – 8 декабря 2026 г.",
-   "url": "https://www.noob-club.ru/index.php?topic=112822.0",
-   "source": "Noob Club",
-   "time": 1796758580,
-   "image": "https://images.noob-club.ru/news/2026/02/615/4kh08d8ph3.jpg",
-   "text": "Ассортимент магазина Overwatch обновился, и в ближайшие недели игрокам доступны для покупки новые косметические товары. На этот раз в продаже появились различные предметы в честь…"
   },
   {
    "title": "Turtle Rock тайно тестирует Back 4 Blood 2",
@@ -744,14 +1080,6 @@
    "time": 1796757469,
    "image": "https://coop-land.ru/uploads/posts/2026-12/1796757453_bez-nazvaniya-3.jpg",
    "text": "Автоматоны обрушили на мегаполисы Супер-Земли с новым оружием."
-  },
-  {
-   "title": "Описание обновления Overwatch – 8 декабря 2026 г.",
-   "url": "https://www.noob-club.ru/index.php?topic=112821.0",
-   "source": "Noob Club",
-   "time": 1796757462,
-   "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/6i/6I7PFFK9E8LF1796067772989.png?imwidth=600",
-   "text": "Для Overwatch вышло крупное обновление 2.26. В нем разработчики запустили 6 сезон \"В погоне за тенями\", дали старт новогоднему событию \"Зимняя сказка\" и другим мероприятиям,…"
   },
   {
    "title": "Разработчики шутера Gunfire Reborn открыли 5 акт и добавили 2 новых героев",
@@ -872,334 +1200,6 @@
    "time": 1796754374,
    "image": "https://coop-land.ru/uploads/posts/2026-12/1796754427_bez-imeni-4.jpg",
    "text": "Разработчики добавили в песочницу подземный морозный биом, нового противника, строительные блоки и прочие зимние радости."
-  },
-  {
-   "title": "Valve без объяснений отключила поиск напарника в Portal 2",
-   "url": "https://shazoo.ru/2026/12/08/195260/valve-bez-obieiasnenii-otkliucila-poisk-naparnika-v-portal-2",
-   "source": "Shazoo",
-   "time": 1796754000,
-   "image": "https://cdn.shazoo.ru/894474_wub5lh5_portal-2.jpg",
-   "text": "Valve выпустила обновление для Portal 2 и отключила в нём функцию поиска напарника (\"Find a Partner\"). В одиночку через Steam в кооперативную кампанию больше не попасть –…"
-  },
-  {
-   "title": "В Epic Store стартовала раздача Julai и Zi",
-   "url": "https://coop-land.ru/37409-v-epic-store-startovala-razdacha-julai-i-zi.html",
-   "source": "Coop-Land",
-   "time": 1796753738,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1796753533_zi-nu789.jpg",
-   "text": "Забираем полет в неизведанные глубины космоса и танковый экшен с редактором карт."
-  },
-  {
-   "title": "В GTA 6 тихо закрыли баг с сумкой, который приносил миллионы",
-   "url": "https://vgtimes.ru/gaming-news/177219-denezhnyy-eksployt-s-sumkoy-v-gta-6-ispravili-spustya-19-dney.html",
-   "source": "VGTimes",
-   "time": 1796753464,
-   "image": "https://files.vgtimes.ru/posts/2026-12/denezhnyy-eksployt-s-sumkoy-v-gta-6-ispravili-spustya-19-dney-177219.webp",
-   "text": "Спустя 19 дней после релиза Rockstar Games устранила баг с сумкой для добычи в Grand Theft Auto 6. После выхода патча от 8 декабря этот способ заработка перестал работать, хотя…"
-  },
-  {
-   "title": "Явление КосмоГодзиллы: Первый тизер фильма «Годзилла и Конг: Сверхновая»",
-   "url": "https://gamemag.ru/news/202467/yavlenie-kosmogodzilly-pervyy-tizer-filma-godzilla-i-kong-sverhnovaya",
-   "source": "GameMag",
-   "time": 1796753111,
-   "image": "https://gamemag.ru/images/cache/News/News202467/85f0f583db-1_450x350.webp",
-   "text": "Фильм «Годзилла и Конг: Сверхновая» выходит в марте 2027 года, представлен новый трейлер."
-  },
-  {
-   "title": "Отцы, дети и мать-война — первый трейлер «Оружейного барона 2»",
-   "url": "https://www.goha.ru/otcy-deti-i-mat-vojna-pervyj-trejler-oruzhejnogo-barona-2-lOmPwy",
-   "source": "GoHa",
-   "time": 1796752870,
-   "image": "https://images.goha.ru/E:C7/UY/ZwAn8faX8e.jpg",
-   "text": "После пары тизеров наконец вышел и дебютный трейлер фильма «Оружейный барон 2» — он попадет в кинотеатры 22 января 2027 года, спустя два с лишним десятилетия после премьеры…"
-  },
-  {
-   "title": "Divinity не будет ограничена при выборе, как была BG3: Larian обещает куда большую свободу в новой игре",
-   "url": "https://www.goha.ru/divinity-ne-budet-ogranichena-pri-vybore-kak-byla-bg3-larian-obeshhaet-kuda-bolshuyu-svobodu-v-novoj-igre-xLovZE",
-   "source": "GoHa",
-   "time": 1796752800,
-   "image": "https://images.goha.ru/E:Be/gt/Muj77XAwOB.jpg",
-   "text": "Во время показа на PC Gaming Show глава дизайна Larian Studios Ник Печенин рассказал об акценте на стихии и интерактивность окружения в новой игре Divinity. Читать дальше →"
-  },
-  {
-   "title": "Ранний доступ Starfinder: Afterlight стартует в Steam 21 января 2027 года",
-   "url": "https://shazoo.ru/2026/12/08/195259/rannii-dostup-starfinder-afterlight-startuet-v-steam-21-ianvaria-2027-goda",
-   "source": "Shazoo",
-   "time": 1796752800,
-   "image": "https://cdn.shazoo.ru/894358_JTnvuLt_hy8-myxuaair8a.jpg",
-   "text": "Студия Epictellers Entertainment объявила дату выхода Starfinder: Afterlight в раннем доступе. Пошаговая ролевая игра , основанная на настольной вселенной Starfinder, появится в…"
-  },
-  {
-   "title": "BAFTA не будет запрещать играм с использованием ИИ претендовать на награды",
-   "url": "https://stopgame.ru/newsdata/73812/bafta_ne_budet_zapreschat_igram_s_ispolzovaniem_ii_pretendovat_na_nagrady",
-   "source": "StopGame",
-   "time": 1796752544,
-   "image": "https://images.stopgame.ru/news/2026/12/08/auy_ecz9-.jpg",
-   "text": "Британская академия кино и телевизионных искусств (BAFTA) не станет автоматически исключать игры, которые создавались с применением искусственного интеллекта, из списков…"
-  },
-  {
-   "title": "В первом трейлере фильма «Годзилла и Конг: Сверхновая» засветился Космогодзилла",
-   "url": "https://vgtimes.ru/movies-and-tv-series/177224-kristallicheskie-meteority-predveschayut-kosmicheskuyu-ugrozu-v-treylere-godzilly-i-konga-sverhnovaya.html",
-   "source": "VGTimes",
-   "time": 1796752013,
-   "image": "https://files.vgtimes.ru/posts/2026-12/godzilla-x-kong-supernova-kong-177224.webp",
-   "text": "Студия Warner Bros. представила первый трейлер фантастического боевика «Годзилла и Конг: Сверхновая» (Godzilla x Kong: Supernova), который продолжит киновселенную Monsterverse"
-  },
-  {
-   "title": "Аниме по Ghost of Tsushima: Legends покажет вторжение монголов и появление Призрака",
-   "url": "https://vgtimes.ru/movies-and-tv-series/177220-anime-po-ghost-of-tsushima-legends-pokazhet-vtorzhenie-mongolov-i-poyavlenie-prizraka.html",
-   "source": "VGTimes",
-   "time": 1796751884,
-   "image": "https://files.vgtimes.ru/posts/2026-12/ghost-of-tsushima-legends-anime-v3-177220.webp",
-   "text": "Aniplex и Crunchyroll показали первый трейлер аниме «Призрак Цусимы: Легенды», экранизации Ghost of Tsushima: Legends от Sucker Punch Productions. Премьера сериала состоится в…"
-  },
-  {
-   "title": "Титаны-дружбаны против Космического Годзиллы: дебютный трейлер «Годзиллы и Конга: Сверхновая»",
-   "url": "https://www.goha.ru/titany-druzhbany-protiv-kosmicheskogo-godzilly-debyutnyj-trejler-godzilly-i-konga-sverhnovaya-lPvqme",
-   "source": "GoHa",
-   "time": 1796751681,
-   "image": "https://images.goha.ru/E:N1/zw/A30U50U9LE.jpg",
-   "text": "Legendary и Warner Bros. выпустили первый трейлер фильма «Годзилла и Конг: Сверхновая», премьера которого запланирована на 26 марта 2027 года. И у двух здоровяков появится общий…"
-  },
-  {
-   "title": "Аниме-девочки, фэнтези и открытый мир в трейлере RPG Rewinding Cadence с временными петлями",
-   "url": "https://shazoo.ru/2026/12/08/195277/anime-devocki-fentezi-i-otkrytyi-mir-v-treilere-rpg-rewinding-cadence-s-vremennymi-petliami",
-   "source": "Shazoo",
-   "time": 1796751600,
-   "image": "https://cdn.shazoo.ru/894441_u6gAlOZ_cadence.jpg",
-   "text": "Saroasis Studios анонсировала Rewinding Cadence, нарративную ролевую игру с открытым миром и временной петлёй, в которой каждая смерть переписывает произошедшее. Вместе с анонсом…"
-  },
-  {
-   "title": "Превью Metroid Ravenous появилось раньше времени и раскрыло некоторые подробности",
-   "url": "https://vgtimes.ru/gaming-news/177221-reyting-metroid-ravenous-raskryl-detali-syuzheta-samus-poterpit-krushenie-posle-napadeniya-ubiyc.html",
-   "source": "VGTimes",
-   "time": 1796751330,
-   "image": "https://files.vgtimes.ru/posts/2026-12/reyting-metroid-ravenous-raskryl-detali-syuzheta-samus-poterpit-krushenie-posle-napadeniya-ubiyc-177221.webp",
-   "text": "Согласно превью Metroid Ravenous, которое ненадолго появилось на сайте IGN Germany, а затем было удалено, Самус сможет высасывать жизненную энергию из оглушённых противников,…"
-  },
-  {
-   "title": "Аниме «Призрак Цусимы: Легенды» по Ghost of Tsushima получил трейлер с вторжением монголов",
-   "url": "https://www.igromania.ru/news/170535/anime-prizrak-tsusimyi-legendyi-po-ghost-of-tsushima-poluchil-trejler-s-vtorzheniem-mongolov/",
-   "source": "Игромания",
-   "time": 1796751180,
-   "image": "https://newcdn.igromania.ru//r/e2ca277d4e87ae8b7a7201728abbf1ba/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/8/a4466c89-4284-4c68-80b6-aef82b70b103.jpg",
-   "text": "Авторы анима «Призрак Цусимы: Легенды», основанного на видеоигра Ghost of Tsushima, получил полутораминутный трейлер."
-  },
-  {
-   "title": "Итоги года на PS4 и PS5: Sony открыла PlayStation Wrap-Up 2026 — статистика доступна до 8 января",
-   "url": "https://vgtimes.ru/gaming-news/177223-playstation-wrap-up-2026-pokazyvaet-tvoi-igry-zhanry-i-dostizheniya-statistika-dostupna-do-8-yanvarya.html",
-   "source": "VGTimes",
-   "time": 1796751125,
-   "image": "https://files.vgtimes.ru/posts/2026-12/playstation-wrap-up-2026-pokazyvaet-tvoi-igry-zhanry-i-dostizheniya-statistika-dostupna-do-8-yanvarya-177223.webp",
-   "text": "Sony открыла PlayStation Wrap-Up 2026 — ежегодную страницу с итогами игрового года для владельцев PS4 и PS5. Доступ к ней открывают поэтапно: первыми статистику увидят игроки из…"
-  },
-  {
-   "title": "Альпинистское приключение Cairn весной выйдет на Xbox Series",
-   "url": "https://stopgame.ru/newsdata/73811/alpinistskoe_priklyuchenie_cairn_vesnoy_vyydet_na_xbox_series",
-   "source": "StopGame",
-   "time": 1796751114,
-   "image": "https://images.stopgame.ru/news/2026/12/08/Zcv11ikh.jpg",
-   "text": "Разработчики из The Game Bakers анонсировали версию Cairn для Xbox Series. Симулятор скалолазания доберётся до платформы Microsoft весной 2027 года.… […]"
-  },
-  {
-   "title": "Барак Обама займется экранизацией провальной игры South of Midnight",
-   "url": "https://gamemag.ru/news/202465/barak-obama-zaymetsya-ekranizaciey-provalnoy-igry-south-of-midnight",
-   "source": "GameMag",
-   "time": 1796750756,
-   "image": "https://gamemag.ru/images/cache/News/News202465/d3b054162d-1_450x350.webp",
-   "text": "Компания Higher Ground Productions Барака Обамы займется экранизацией провальной игры South of Midnight"
-  },
-  {
-   "title": "Анонс Nickelodeon Cozy Adventures — симулятора лагеря с героями мультиков Nickelodeon",
-   "url": "https://stopgame.ru/newsdata/73810/anons_nickelodeon_cozy_adventures_simulyatora_lagerya_s_geroyami_multikov_nickelodeon",
-   "source": "StopGame",
-   "time": 1796750645,
-   "image": "https://images.stopgame.ru/news/2026/12/08/V4-FQpePd.jpg",
-   "text": "Анонсирующий трейлер Nickelodeon Cozy Adventures.… […]"
-  },
-  {
-   "title": "Helldivers II: апдейт с нападением автоматонов и коллаборация с «Дюной»",
-   "url": "https://stopgame.ru/newsdata/73809/helldivers_ii_apdeyt_s_napadeniem_avtomatonov_i_kollaboraciya_s_dyunoy",
-   "source": "StopGame",
-   "time": 1796750478,
-   "image": "https://images.stopgame.ru/news/2026/12/08/sWf80bLKD.jpg",
-   "text": "Для Helldivers II вышло большое обновление «Крылья истребления», в котором автоматоны совершили «беспрецедентное и ничем не оправданное вторжение» на несколько планет вдоль новой…"
-  },
-  {
-   "title": "Новый трейлер Marvel Rivals посвятили Дракуле — герой появится в игре 11 декабря",
-   "url": "https://www.igromania.ru/news/170534/novyij-trejler-marvel-rivals-posvyatili-drakule/",
-   "source": "Игромания",
-   "time": 1796750460,
-   "image": "https://newcdn.igromania.ru//r/4437f1bf177885c7538017c1e64a828b/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/8/24e1a9ef-f0a9-453f-b2f6-b0205ea52333.jpg",
-   "text": "Создатели Marvel Rivals представили трейлер нового персонажа — это всемирно известный вампир Дракула, который пополнит ростер Авангарда."
-  },
-  {
-   "title": "Разрешение 1080p впервые опустилось ниже 50% в опросе Steam",
-   "url": "https://shazoo.ru/2026/12/08/195276/razresenie-1080p-vpervye-opustilos-nize-50-v-oprose-steam",
-   "source": "Shazoo",
-   "time": 1796750400,
-   "image": "https://cdn.shazoo.ru/894439_42heYrL_gamingpc.jpg",
-   "text": "Разрешение 1920×1080 в свежем опросе Valve о железе пользователей Steam набрало 49,92%. Формально это всё та же \"половина Steam\", но фактически Full HD впервые потерял абсолютное…"
-  },
-  {
-   "title": "Marvel Rivals, сезон 11.5: защитник Дракула, режим по «Мстителям: Судный день» и переработка рейтинга",
-   "url": "https://www.goha.ru/marvel-rivals-sezon-115-zashhitnik-drakula-la5LX7",
-   "source": "GoHa",
-   "time": 1796750346,
-   "image": "https://images.goha.ru/E:Be/Zy/RSX3Wqex91.jpg",
-   "text": "Сезон «Судный день» в геройском шутере Marvel Rivals от NetEase перейдет во вторую фазу 11 декабря, и его разработчики по традиции рассказали, чего ждать от обновления.Читать…"
-  },
-  {
-   "title": "Анонсирован сериал по мрачному фэнтези-экшену South of Midnight",
-   "url": "https://vgtimes.ru/movies-and-tv-series/177217-obamy-i-dzhina-prins-baytvud-vypustyat-serial-po-south-of-midnight-o-heyzel-i-magicheskom-yuge.html",
-   "source": "VGTimes",
-   "time": 1796750346,
-   "image": "https://files.vgtimes.ru/posts/2026-12/south-of-midnight-serial-v2-177217.webp",
-   "text": "По South of Midnight снимут сериал — экранизацией займётся продюсерская компания Higher Ground, основанная Бараком и Мишель Обамой (Barack and Michelle Obama). В центре сюжета…"
-  },
-  {
-   "title": "Слух: Sony предупредила партнёров о крайнем сроке подачи заявок на выпуск новых игр для PlayStation 5 на дисках",
-   "url": "https://gamemag.ru/news/202464/rumour-sony-sets-final-deadline-for-physical-ps5-game-production",
-   "source": "GameMag",
-   "time": 1796749860,
-   "image": "https://gamemag.ru/images/cache/News/News202464/edc9541f3a-1_450x350.webp",
-   "text": "Утверждается, что соответствующее уведомление Sony разослала своим партнёрам сегодня, 8 декабря."
-  },
-  {
-   "title": "Path to Nowhere: история нового ивента раскроет тайну гончара",
-   "url": "https://www.goha.ru/path-to-nowhere-istoriya-novogo-iventa-raskroet-tajnu-gonchara-dXRPz5",
-   "source": "GoHa",
-   "time": 1796749800,
-   "image": "https://images.goha.ru/E:Bh/Ds/xrY5S7Dlqu.jpg",
-   "text": "За прохождение ивента можно будет получить фарфоровые осколки и обменять их на награды. Несколько персонажей получат повышенный шанс появления в отслеживании.Читать дальше →"
-  },
-  {
-   "title": "В Steam сразу три игры стали навсегда бесплатными — есть проект с рейтингом 93%",
-   "url": "https://vgtimes.ru/gaming-news/177208-v-steam-srazu-tri-igry-stali-navsegda-besplatnymi.html",
-   "source": "VGTimes",
-   "time": 1796749604,
-   "image": "https://files.vgtimes.ru/posts/2026-12/v-steam-srazu-tri-igry-stali-navsegda-besplatnymi-177208.webp",
-   "text": "Сразу три платные игры стали навсегда бесплатными в Steam, забрать их можно и в России. В подборку попали Back Then, Echoes of the Deep: Incremental Endless Miner и BEYOND XII"
-  },
-  {
-   "title": "Патч 2.51 для Cyberpunk 2077 улучшает поддержку модификаций и не только",
-   "url": "https://stopgame.ru/newsdata/73808/patch_251_dlya_cyberpunk_2077_uluchshaet_podderzhku_modifikaciy_i_ne_tolko",
-   "source": "StopGame",
-   "time": 1796749517,
-   "image": "https://images.stopgame.ru/news/2026/12/08/02jgAX7I.jpg",
-   "text": "Сотрудники CD Projekt RED выпустили ещё одно обновление для Cyberpunk 2077. Патч под номером 2.51 уже доступен для скачивания на всех целевых платформах, а именно ПК, Mac,…"
-  },
-  {
-   "title": "Wolfenstein 2, Doom и Metro Exodus получили скидки — игры можно купить от 39 рублей",
-   "url": "https://vgtimes.ru/gaming-news/177214-wolfenstein-2-doom-i-metro-exodus-poluchili-skidki-igry-mozhno-kupit-ot-39-rubley.html",
-   "source": "VGTimes",
-   "time": 1796749427,
-   "image": "https://files.vgtimes.ru/posts/2026-12/wolfenstein-2-doom-i-metro-exodus-poluchili-skidki-igry-mozhno-kupit-ot-39-rubley-177214.webp",
-   "text": "В нашем агрегаторе скидок обнаружили выгодные предложения на несколько известных шутеров. Среди них — Wolfenstein 2: The New Colossus, Doom Eternal, другие части Doom и Metro…"
-  },
-  {
-   "title": "Mass Effect 3 и привязанность к героям: создатели не ждали такой любви фанатов к дополнению Citadel",
-   "url": "https://www.goha.ru/mass-effect-3-i-privyazannost-k-geroyam-sozdateli-ne-zhdali-takoj-lyubvi-fanatov-k-dopolneniyu-citadel-dJ0Pnr",
-   "source": "GoHa",
-   "time": 1796749200,
-   "image": "https://images.goha.ru/E:CL/lV/kqNpxQC6DP.jpg",
-   "text": "Создатели Mass Effect 3 признали в старом интервью журналу OXM, что недооценили глубину привязанности игроков к героям трилогии. Читать дальше →"
-  },
-  {
-   "title": "Преступная жизнь и музыка в трейлере четвертого и пятого актов Stranger Than Heaven",
-   "url": "https://shazoo.ru/2026/12/08/195273/prestupnaia-zizn-i-muzyka-v-treilere-cetvertogo-i-piatogo-aktov-stranger-than-heaven",
-   "source": "Shazoo",
-   "time": 1796749200,
-   "image": "https://cdn.shazoo.ru/894434_9pkVdLu_heavencat45.jpg",
-   "text": "Sega и RGG Studio выпустили новый трейлер Stranger Than Heaven, посвящённый четвёртому и пятому актам игры. Действие четвёртого акта разворачивается в 1951 году в Атами,…"
-  },
-  {
-   "title": "RPG про управление рок-группой ROCKBEASTS выйдет на сцену 27 января 2027-го",
-   "url": "https://stopgame.ru/newsdata/73807/rpg_pro_upravlenie_rok_gruppoy_rockbeasts_vyydet_na_scenu_27_yanvarya_2027_go",
-   "source": "StopGame",
-   "time": 1796749103,
-   "image": "https://images.stopgame.ru/news/2026/12/08/uPAO2MI.jpg",
-   "text": "Critical Role и студия Lichthund объявили дату выхода ROCKBEASTS — ролевого симулятора управления рок-группой в альтернативной Америке 1990-х годов. Игра появится на ПК (Steam) и…"
-  },
-  {
-   "title": "Пивз, Пушок, тролль, квиддич и Рождество в финальном трейлере «Гарри Поттера и философского камня»",
-   "url": "https://www.goha.ru/pivz-pushok-troll-kviddich-i-rozhdestvo-v-finalnom-trejlere-garri-pottera-i-filosofskogo-kamnya-ljjr57",
-   "source": "GoHa",
-   "time": 1796749036,
-   "image": "https://images.goha.ru/E:N2/Ay/u7NslSmvut.jpg",
-   "text": "HBO готова к одной из самых громких своих премьер и выпустила финальный трейлер сериала «Гарри Поттер и философский камень», первые два эпизода которого покажет уже 25…"
-  },
-  {
-   "title": "Helldivers 2: в обновлении Wings of Annihilation появились воздушные силы автоматонов",
-   "url": "https://www.goha.ru/helldivers-2-v-obnovlenii-wings-of-annihilation-poyavilis-vozdushnye-sily-avtomatonov-4Aw9rq",
-   "source": "GoHa",
-   "time": 1796748600,
-   "image": "https://images.goha.ru/E:Cr/CL/1aipAAH4Ff.jpg",
-   "text": "Игроков ждут задания на уничтожение флота автоматонов, переработанные городские локации и возвращение кибернетических псов.Читать дальше →"
-  },
-  {
-   "title": "Фрэнк Миллер умер в 69 лет, работая над новым комиксом «Город грехов»",
-   "url": "https://vgtimes.ru/movies-and-tv-series/177205-frenk-miller-umer-v-69-let-rabotaya-nad-novym-komiksom-gorod-grehov.html",
-   "source": "VGTimes",
-   "time": 1796748193,
-   "image": "https://files.vgtimes.ru/posts/2026-12/frenk-miller-umer-v-69-let-rabotaya-nad-novym-komiksom-gorod-grehov-177205.webp",
-   "text": "Умер Фрэнк Миллер (Frank Miller) — знаменитый американский автор комиксов «Город грехов» (Sin City), «300» (300) и «Бэтмен: Возвращение Тёмного рыцаря» (Batman: The Dark Knight…"
-  },
-  {
-   "title": "ATMOSFAR: игра о выживании среди парящих островов получила обновление с новым контентом на Tycos",
-   "url": "https://www.goha.ru/atmosfar-igra-o-vyzhivanii-sredi-paryashhih-ostrovov-poluchila-obnovlenie-s-novym-kontentom-na-tycos-lGZNPw",
-   "source": "GoHa",
-   "time": 1796748000,
-   "image": "https://images.goha.ru/E:MZ/H1/ltKsjRD766.jpg",
-   "text": "Взрывчатка поможет временно остановить появление противников, а модули Cloud Cruiser теперь можно размещать без привязки к сетке.Читать дальше →"
-  },
-  {
-   "title": "Часть игроков не понимает – зачем им миллионы на счету в GTA 6",
-   "url": "https://shazoo.ru/2026/12/08/195274/cast-igrokov-ne-ponimaet-zacem-im-milliony-na-scetu-v-gta-6",
-   "source": "Shazoo",
-   "time": 1796748000,
-   "image": "https://cdn.shazoo.ru/894436_YE2poI3_spendgta6.jpg",
-   "text": "В GTA 6 одна татуировка может стоить три тысячи долларов, а вот купить лодку нельзя вовсе, и это в игре про Вайс-Сити с его каналами и островами-кис. Жалоба \"в игре не на что…"
-  },
-  {
-   "title": "В 69 лет умер Фрэнк Миллер — автор «Возвращения Темного Рыцаря», «Рожденного заново» и «300 спартанцев»",
-   "url": "https://www.goha.ru/v-69-let-umer-frenk-miller-avtor-vozvrashheniya-temnogo-rycarya-rozhdennogo-zanovo-i-300-spartancev-dQYPv9",
-   "source": "GoHa",
-   "time": 1796747850,
-   "image": "https://images.goha.ru/E:D5/pP/Z9oTQckXOQ.jpg",
-   "text": "Фрэнк Миллер больше не с нами: удостоенный престижных наград и включенный в зал славы премии Айснера художник и автор комиксов скончался в возрасте 69 лет. Об этом сообщил его…"
-  },
-  {
-   "title": "Пивз, трёхголовый пёс и таинственная рука — вышел финальный трейлер «Гарри Поттера»",
-   "url": "https://vgtimes.ru/gaming-news/177206-pivz-trehgolovyy-pes-i-tainstvennaya-ruka-vyshel-finalnyy-treyler-garri-pottera.html",
-   "source": "VGTimes",
-   "time": 1796747811,
-   "image": "https://files.vgtimes.ru/posts/2026-12/pivz-trehgolovyy-pes-i-tainstvennaya-ruka-vyshel-finalnyy-treyler-garri-pottera-177206.webp",
-   "text": "HBO Max представила финальный трейлер сериала «Гарри Поттер». В ролике показали новые сцены из первого учебного года Гарри в Хогвартсе, трёхголового пса Пушка и Пивза — персонажа,…"
-  },
-  {
-   "title": "Рекламные щиты в GTA 6 могли бы стать ценным рекламным местом, но Rockstar не продаёт их",
-   "url": "https://vgtimes.ru/gaming-news/177203-reklamnye-schity-v-gta-6-mogli-by-stat-cennym-reklamnym-mestom-no-rockstar-ne-prodaet-ih.html",
-   "source": "VGTimes",
-   "time": 1796747457,
-   "image": "https://files.vgtimes.ru/posts/2026-12/reklamnye-schity-v-gta-6-mogli-by-stat-cennym-reklamnym-mestom-no-rockstar-ne-prodaet-ih-177203.webp",
-   "text": "Эксперт по брендингу Камилла Мур (Camille Moore) раскритиковала Rockstar Games за решение не размещать рекламу реальных компаний в GTA 6. По словам Мур, директора по маркетингу…"
-  },
-  {
-   "title": "В ARC Raiders вышла вторая часть события Flickering Flames",
-   "url": "https://www.goha.ru/v-arc-raiders-vyshla-vtoraya-chast-sobytiya-flickering-flames-xzBMDj",
-   "source": "GoHa",
-   "time": 1796747400,
-   "image": "https://images.goha.ru/E:Bt/1t/JyLVFKd1c8.jpg",
-   "text": "Представители четырех контрад Толедо прибывают в Сперанцу, чтобы обсудить сотрудничество.Читать дальше →"
-  },
-  {
-   "title": "Вышла новая версия неофициального ремастера Fallout: New Vegas с улучшенной графикой",
-   "url": "https://vgtimes.ru/gaming-news/177204-v-fallout-new-vegas-rtx-uskorili-trassirovku-putey-vyshel-patch-1.3.0-s-optimizaciey-i-ispravleniyami.html",
-   "source": "VGTimes",
-   "time": 1796747371,
-   "image": "https://files.vgtimes.ru/posts/2026-12/v-fallout-new-vegas-rtx-uskorili-trassirovku-putey-vyshel-patch-1.3.0-s-optimizaciey-i-ispravleniyami-177204.webp",
-   "text": "Моддер Sparkles выпустил обновление 1.3.0 для Fallout: New Vegas RTX. Патч оптимизирует трассировку путей на ряде пресетов и исправляет несколько критических ошибок"
   }
  ]
 }
