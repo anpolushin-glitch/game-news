@@ -20,7 +20,6 @@ FEEDS = [
     ("Coop-Land",  "https://coop-land.ru/rss.xml"),
     ("Glass Cannon", "https://glasscannon.ru/feed"),
     ("Shazoo",     "https://shazoo.ru/feed/rss"),
-    ("VGTimes",    "https://vgtimes.ru/rss.xml"),
 ]
 
 def find_image(entry):
