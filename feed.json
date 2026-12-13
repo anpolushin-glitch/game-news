@@ -1,11 +1,147 @@
 {
- "updated": 1797157605,
+ "updated": 1797162353,
  "items": [
+  {
+   "title": "Моддер объединил NVIDIA Reflex 2 и генерацию 6X кадров в Cyberpunk 2077, добившись 360 FPS",
+   "url": "https://www.goha.ru/modder-obedinil-nvidia-reflex-2-i-generaciyu-6x-kadrov-v-cyberpunk-2077-dobivshis-360-fps-dZ1paR",
+   "source": "GoHa",
+   "time": 1797161827,
+   "image": "https://images.goha.ru/E:MZ/H0/w9c4YhrlDY.jpg",
+   "text": "Моддер под ником chasmlol перенёс технологию NVIDIA Reflex 2 Frame Warp в Cyberpunk 2077 и заставил её работать вместе с DLSS Frame Generation. Необычная комбинация позволила…"
+  },
+  {
+   "title": "Разработчики «Ведьмака 4» рассказали об отношениях Цири и Зейна из Школы Грифона",
+   "url": "https://www.igromania.ru/news/170674/razrabotchiki-vedmaka-4-rasskazali-ob-otnosheniyah-tsiri-i-zejna-iz-shkolyi-grifona/",
+   "source": "Игромания",
+   "time": 1797161691,
+   "image": "https://newcdn.igromania.ru//r/215c576402af374903863f52a06d26e9/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/13/9ba13bb3-ed18-44a8-9d78-97b6c03fbdda.jpeg",
+   "text": "В трейлере игры «Ведьмак 4» с The Game Awards 2026 появился новый персонаж — ведьмак Школы Грифона по имени Зейн. Разработчики рассказали, какую роль он будет играть в судьбе Цири."
+  },
+  {
+   "title": "Диспетчер задач Windows 11 неправильно показывает частоту процессора, заставляя пользователей думать, что ПК тормозит",
+   "url": "https://www.goha.ru/dispetcher-zadach-windows-11-nepravilno-pokazyvaet-chastotu-processora-zastavlyaya-polzovatelej-dumat-chto-pk-tormozit-4808yz",
+   "source": "GoHa",
+   "time": 1797161578,
+   "image": "https://images.goha.ru/E:CM/2w/Uhrq20m31n.jpg",
+   "text": "В Windows 11 обнаружили неприятную ошибку: Диспетчер задач может отображать сильно заниженную частоту процессора, хотя компьютер работает в штатном режиме. Проблема затрагивает…"
+  },
+  {
+   "title": "Lords of the Fallen 2 выйдет на дисках – несмотря на то, что физические издания приносят вдвое меньше денег, чем цифровые",
+   "url": "https://shazoo.ru/2026/12/13/195543/lords-of-the-fallen-2-vyidet-na-diskax-nesmotria-na-to-cto-fiziceskie-izdaniia-prinosiat-vdvoe-mense-deneg-cem-cifrovye",
+   "source": "Shazoo",
+   "time": 1797161400,
+   "image": "https://cdn.shazoo.ru/895036_Q3kKwzc_ss-99933823fb7642ccbc6fa1a0ff5fe954dc5e7b701920x1080.jpg",
+   "text": "Глава CI Games Марек Тыминьский в Twitter поделился подробностями о финансовой стороне релиза игры на дисках. По его словам, коробочная версия приносит студии примерно вдвое…"
+  },
+  {
+   "title": "GPT-6.3 Astra помогла создать город в духе Cyberpunk 2077 на Unreal Engine 5 всего за 12 часов",
+   "url": "https://www.goha.ru/gpt-63-astra-pomogla-sozdat-gorod-v-duhe-cyberpunk-2077-na-unreal-engine-5-vsego-za-12-chasov-ln7YK0",
+   "source": "GoHa",
+   "time": 1797161341,
+   "image": "https://images.goha.ru/E:Be/nx/b49o6Heu2m.jpg",
+   "text": "Нейросети продолжают осваивать геймдев: разработчик Шикхар показал впечатляющую футуристическую сцену, созданную при помощи GPT-6.3 Astra примерно за полдня. Демонстрация на…"
+  },
+  {
+   "title": "Baidu случайно засветила следы кластера из 6144 видеокарт NVIDIA B300 в публичном GitHub-репозитории",
+   "url": "https://www.goha.ru/baidu-sluchajno-zasvetila-sledy-klastera-iz-6144-videokart-nvidia-b300-v-publichnom-github-repozitorii-lWowkY",
+   "source": "GoHa",
+   "time": 1797161049,
+   "image": "https://images.goha.ru/E:DH/LW/G9yWw78n99.jpg",
+   "text": "Обычная попытка исправить сбой при обучении нейросети неожиданно раскрыла масштаб вычислительной инфраструктуры Baidu. В публичных журналах GitHub обнаружили упоминания кластера…"
+  },
+  {
+   "title": "Мод для GTA 6 превратил внутриигровой смартфон в настоящий iPhone — теперь на нём можно играть в Minecraft",
+   "url": "https://www.goha.ru/mod-dlya-gta-6-prevratil-vnutriigrovoj-smartfon-v-nastoyashhij-iphone-teper-na-nyom-mozhno-igrat-v-minecraft-dvLVM8",
+   "source": "GoHa",
+   "time": 1797160962,
+   "image": "https://images.goha.ru/E:MZ/Jt/5tjr7dkvG3.jpg",
+   "text": "Пока Rockstar углубляет виртуальную жизнь GTA 6, моддер BunnyRabbit решил добавить в неё ещё один уровень реализма. Его проект Pocket-iOS запускает полноценную виртуализированную…"
+  },
+  {
+   "title": "В Path of Exile 2 запустили реферальную кампанию с косметическими наградами за приглашение друзей, но есть условие",
+   "url": "https://www.goha.ru/v-path-of-exile-2-zapustili-referalnuyu-kampaniyu-s-kosmeticheskimi-nagradami-za-priglashenie-druzej-no-est-uslovie-lMo3rK",
+   "source": "GoHa",
+   "time": 1797160553,
+   "image": "https://images.goha.ru/E:Bv/fr/D7TvRwF5Oj.jpg",
+   "text": "Grinding Gear Games предлагает отметить полноценный релиз Path of Exile 2 в компании друзей. С 11 декабря по тихоокеанскому времени в игре действует реферальная кампания:…"
+  },
+  {
+   "title": "Разработчик переписал Counter-Strike 2 с нуля и добился 945 тысяч FPS на одной видеокарте NVIDIA",
+   "url": "https://www.goha.ru/razrabotchik-perepisal-counter-strike-2-s-nulya-i-dobilsya-945-tysyach-fps-na-odnoj-videokarte-nvidia-lb2Vr3",
+   "source": "GoHa",
+   "time": 1797160196,
+   "image": "https://images.goha.ru/E:Mn/wL/J5esnxKq9i.jpg",
+   "text": "Почти миллион кадров в секунду в Counter-Strike 2 звучит как мечта любого владельца игрового ПК. Разработчик Эллиот Арледж приблизился к этой цифре, но есть нюанс: его проект…"
+  },
+  {
+   "title": "В World of Warcraft: Forever устроили новую «Порченую кровь» — рейдовый эффект начали разносить по столицам Азерота",
+   "url": "https://www.goha.ru/v-world-of-warcraft-forever-ustroili-novuyu-porchenuyu-krov-rejdovyj-effekt-nachali-raznosit-po-stolicam-azerota-deoJYJ",
+   "source": "GoHa",
+   "time": 1797160021,
+   "image": "https://images.goha.ru/E:Nj/MT/gn5oo4giDD.jpg",
+   "text": "В World of Warcraft: Forever игрок нашёл способ вынести смертоносное усиление из нового рейда и устроить настоящую эпидемию в столицах. Ситуация напоминает знаменитый инцидент с…"
+  },
+  {
+   "title": "Хакер Natsue взломал Denuvo в актуальной 64-битной версии Persona 4 Golden спустя 6,5 года после релиза на ПК",
+   "url": "https://www.goha.ru/haker-natsue-vzlomal-denuvo-v-aktualnoj-64-bitnoj-versii-persona-4-golden-spustya-65-goda-posle-reliza-na-pk-lKLpr1",
+   "source": "GoHa",
+   "time": 1797159600,
+   "image": "https://images.goha.ru/E:BE/fQ/3WbiqmZ0N2.jpg",
+   "text": "Новый взломщик под псевдонимом Natsue опубликовал рабочий обход защиты Denuvo для актуальной 64-битной сборки японской ролевой игры Persona 4 Golden с поддержкой пользовательских…"
+  },
+  {
+   "title": "В Tomb Raider: Legacy of Atlantis будут две временные линии",
+   "url": "https://shazoo.ru/2026/12/13/195541/glavnyi-geroi-dlc-k-resident-evil-requiem-okazalsia-podozritelno-poxoz-na-leona-kennedi",
+   "source": "Shazoo",
+   "time": 1797159600,
+   "image": "https://cdn.shazoo.ru/895072_YsXoGs4_ss-b9154d52d41a8676bab28f8e74a459532990734b1920x1080.jpg",
+   "text": "Студии Crystal Dynamics и Flying Wild Hog раскрыли нвоые детали переосмысления самой первой части приключений Лары Крофт. Вместо простого переноса оригинала разработчики разделили…"
+  },
+  {
+   "title": "Создатели «Ведьмака 4» до сих пор черпают вдохновение из книг Сапковского",
+   "url": "https://www.igromania.ru/news/170673/sozdateli-vedmaka-4-do-sih-por-cherpayut-vdohnovenie-iz-knig-sapkovskogo/",
+   "source": "Игромания",
+   "time": 1797159428,
+   "image": "https://newcdn.igromania.ru//r/391b17f78f5b4fb603340473347cfedc/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/13/b28fe153-2fde-4917-bc3f-3b867fec7333.jpeg",
+   "text": "Несмотря на то что похождения Цири в игре «Ведьмак 4» не основаны на книжном первоисточнике, творчество Анджея Сапковского до сих пор сильно влияет на игру. Об этом рассказал…"
+  },
+  {
+   "title": "Path of Exile 2 стала бесплатной и побила рекорд онлайна",
+   "url": "https://coop-land.ru/news/37467-path-of-exile-2-stala-besplatnoy-i-pobila-rekord-onlayna.html",
+   "source": "Coop-Land",
+   "time": 1797158511,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797158426_bez-nazvaniya.jpg",
+   "text": "На этот раз студия Grinding Gear Games подготовилась и игровые серверы выдержали как полноценный релиз, так и связанный с ним наплыв игроков."
+  },
+  {
+   "title": "Кооператив для Hitman World of Assassination перенесли на 2028 год",
+   "url": "https://shazoo.ru/2026/12/13/195539/agent-47-eshhe-kak-minimum-god-porabotaet-v-odinocku-ved-kooperativ-hitman-perenesli-na-2028",
+   "source": "Shazoo",
+   "time": 1797157800,
+   "image": "https://cdn.shazoo.ru/895074_GGYlhwl_imagessteamusercontent-1.jpg",
+   "text": "IO Interactive перенесла выход кооперативного режима для Hitman World of Assassination на 2028 год. Студия сообщила об этом в официальном заявлении и поблагодарила фанатов за…"
+  },
+  {
+   "title": "Halo: Campaign Evolved получит бесплатное обновление Firefight",
+   "url": "https://www.goha.ru/halo-campaign-evolved-poluchit-besplatnoe-obnovlenie-firefight-ljjGg6",
+   "source": "GoHa",
+   "time": 1797157677,
+   "image": "https://images.goha.ru/E:Nj/BQ/ttOiQoGEUb.jpg",
+   "text": "В классическом варианте предстоит отбить 15 волн противников, а в другом арсенал будет постоянно меняться.Читать дальше →"
+  },
+  {
+   "title": "Digimon Story Time Stranger: вышел трейлер сюжетного дополнения «Последняя воля героя»",
+   "url": "https://www.goha.ru/digimon-story-time-stranger-vyshel-trejler-syuzhetnogo-dopolneniya-poslednyaya-volya-geroya-dQYpMA",
+   "source": "GoHa",
+   "time": 1797157642,
+   "image": "https://images.goha.ru/E:Bt/5T/MMyPlZGozr.jpg",
+   "text": "В ролике показали часть сюжета и представили персонажей и актеров озвучивания. Также доступна бесплатная демоверсия игры с переносом сохранений.Читать дальше →"
+  },
   {
    "title": "Разработчики State of Decay 3 до последнего верили, что в истории с Xbox всё закончится хорошо",
    "url": "https://www.igromania.ru/news/170672/razrabotchiki-state-of-decay-3-do-poslednego-verili-chto-v-istorii-s-xbox-vsyo-zakonchitsya-horosho/",
    "source": "Игромания",
-   "time": 1797157298,
+   "time": 1797157260,
    "image": "https://newcdn.igromania.ru//r/f18b1b7ec1267810630413844b328132/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/13/5ab991c3-1460-45d5-86ae-4961aaa5e5a4.jpg",
    "text": "Создатели State of Decay 3 до последнего верили, что смогут остаться с Xbox. Об этом рассказал глава Undead Labs Филипп Холт."
   },
@@ -42,7 +178,7 @@
    "text": "В раннем доступе Steam появилась условно-бесплатная пиксельная игра Task Bar Deads от разработчика-одиночки R-G (Royue Games), превращающая нижнюю панель задач Windows в поле боя…"
   },
   {
-   "title": "Тираж Pukey Goddess Shot Trick достиг двух миллионов копий за пять дней",
+   "title": "Тираж Pukey Goddess Shot Trick о пьяной демонице достиг двух миллионов копий за четыре дня",
    "url": "https://www.igromania.ru/news/170671/tirazh-drunken-goddess-reflux-dostig-dvuh-millionov-kopij-za-pyat-dnej/",
    "source": "Игромания",
    "time": 1797155220,
@@ -786,46 +922,6 @@
    "text": "Forza Horizon 6 получит крупнейшее дополнение в истории серии: Racer’s Paradise перенесёт игроков на тропические острова Окинавы, где их ждут уличные гонки, четыре автомобильных…"
   },
   {
-   "title": "Intel заявила о рекордно быстром снижении дефектности техпроцесса 14A со времён перехода на 22 нм",
-   "url": "https://www.goha.ru/intel-zayavila-o-rekordno-bystrom-snizhenii-defektnosti-tehprocessa-14a-so-vremyon-perehoda-na-22-nm-40L9q7",
-   "source": "GoHa",
-   "time": 1797076485,
-   "image": "https://images.goha.ru/E:CO/PI/pfcUgKkUZu.jpg",
-   "text": "Intel продолжает демонстрировать уверенность в перспективном техпроцессе 14A. Финансовый директор компании Дэвид Зинснер сообщил, что плотность дефектов при его освоении снижается…"
-  },
-  {
-   "title": "Стример xQc пытался создать игру в Roblox с помощью Claude, но ИИ-агенты начали увиливать и жаловаться на работу",
-   "url": "https://www.goha.ru/strimer-xqc-pytalsya-sozdat-igru-v-roblox-s-pomoshhyu-claude-no-ii-agenty-nachali-uvilivat-i-zhalovatsya-na-rabotu-l6VWmK",
-   "source": "GoHa",
-   "time": 1797076428,
-   "image": "https://images.goha.ru/E:NG/Rt/XU64wnOSoy.jpg",
-   "text": "Стример xQc взялся за создание собственной игры в Roblox прямо во время трансляций, поручив основную работу ИИ-агентам Claude. Однако больше самого проекта зрителей заинтересовало…"
-  },
-  {
-   "title": "Embers of the Uncrowned завершила плейтест в Steam с пиковым онлайном более 9 тысяч игроков",
-   "url": "https://www.goha.ru/embers-of-the-uncrowned-zavershila-plejtest-v-steam-s-pikovym-onlajnom-bolee-9-tysyach-igrokov-dyYJ1g",
-   "source": "GoHa",
-   "time": 1797075727,
-   "image": "https://images.goha.ru/E:CL/lT/ECl265ASA6.jpg",
-   "text": "Разработчики Embers of the Uncrowned объявили об окончании открытого тестирования в Steam. За время испытаний игра привлекла более 9 тысяч одновременных пользователей, однако к…"
-  },
-  {
-   "title": "Intel Core Ultra 9 4970K BFC показал в Geekbench до 58% преимущества над конкурентами в многопоточных тестах",
-   "url": "https://www.goha.ru/intel-core-ultra-9-4970k-bfc-pokazal-v-geekbench-do-58-preimushhestva-nad-konkurentami-v-mnogopotochnyh-testah-430rno",
-   "source": "GoHa",
-   "time": 1797075406,
-   "image": "https://images.goha.ru/E:Mn/sq/STuQAZ3vFu.jpg",
-   "text": "Новый флагман Intel из семейства Nova Lake-S засветился в Geekbench 7 и продемонстрировал внушительные результаты. 28-ядерный Core Ultra 9 4970K BFC заметно опередил…"
-  },
-  {
-   "title": "Hollow Knight: Silksong привлекла более 250 тысяч игроков после выхода бесплатного дополнения Sea of Sorrow",
-   "url": "https://www.goha.ru/hollow-knight-silksong-privlekla-bolee-250-tysyach-igrokov-posle-vyhoda-besplatnogo-dopolneniya-sea-of-sorrow-d72nr7",
-   "source": "GoHa",
-   "time": 1797075182,
-   "image": "https://images.goha.ru/E:MZ/YS/MnDXjr2NNN.jpg",
-   "text": "Выход первого крупного дополнения Sea of Sorrow вызвал новую волну интереса к Hollow Knight: Silksong. В Steam одновременно находились более 250 тысяч игроков — внушительный…"
-  },
-  {
    "title": "Blizzard срочно ослабила первые рейды World of Warcraft Forever и снизила урон боссов на 25%",
    "url": "https://shazoo.ru/2026/12/12/195520/blizzard-srocno-oslabila-pervye-reidy-world-of-warcraft-forever-i-snizila-uron-bossov-na-25",
    "source": "Shazoo",
@@ -840,30 +936,6 @@
    "time": 1797074983,
    "image": "https://coop-land.ru/uploads/posts/2026-12/1797074968_ss_ec3c8c2cca9c85974ec8fb21984df3dd13108d3d.1920x1080.jpg",
    "text": "Забираем мощный подгон контента от поляков для Dying Light."
-  },
-  {
-   "title": "Path of Exile 2 получила Mystery Box с 60 косметическими предметами в духе чудовищ Рэкласта",
-   "url": "https://www.goha.ru/path-of-exile-2-poluchila-mystery-box-s-60-kosmeticheskimi-predmetami-v-duhe-chudovishh-reklasta-xkJAbZ",
-   "source": "GoHa",
-   "time": 1797074932,
-   "image": "https://images.goha.ru/E:Ca/Nv/jYjXsKcxcZ.jpg",
-   "text": "Grinding Gear Games представила новый набор случайных наград Conquerors of Wraeclast Mystery Box для Path of Exile 2. В него вошли 60 косметических микротранзакций, вдохновлённых…"
-  },
-  {
-   "title": "Новая Света, Миша и Первопроходец — анонсированы новые персонажи Honkai: Star Rail версии 5.0",
-   "url": "https://www.goha.ru/novaya-sveta-misha-i-pervoprohodec-anonsirovany-novye-personazhi-honkai-star-rail-versii-50-dm7BO8",
-   "source": "GoHa",
-   "time": 1797073635,
-   "image": "https://images.goha.ru/E:NX/NF/cIs1r3J49m.jpg",
-   "text": "Разработчики Honkai: Star Rail анонсировали сразу трех новых персонажей, которые появятся в версии 5.0.Читать дальше →"
-  },
-  {
-   "title": "Анонсировано приключение It Takes Another Two с релизом на 2028 год",
-   "url": "https://www.goha.ru/anonsirovano-priklyuchenie-it-takes-another-two-s-relizom-na-2028-god-dJ0p07",
-   "source": "GoHa",
-   "time": 1797073200,
-   "image": "https://images.goha.ru/E:NU/xx/v74m1WoyIg.jpg",
-   "text": "На церемонии награждения The Game Awards 2026 основатель студии Hazelight Юсеф Фарес совместно с издательством Electronic Arts официально представил кооперативное приключение It…"
   },
   {
    "title": "Официальный аккаунт The Witcher 4 посоветовал новичкам сначала пройти The Witcher 3",
@@ -888,14 +960,6 @@
    "time": 1797070800,
    "image": "https://cdn.shazoo.ru/895004_UrkH3ck_image.jpg",
    "text": "Студия Crystal Dynamics, известная по серии Tomb Raider, анонсировала The Lord of the Rings: Legolas на TGA 2026, а сейчас поделилась первыми деталями. Это будет приключенческий…"
-  },
-  {
-   "title": "Слухи подтвердились: студия Beenox и Activision выпустят ремастер культового экшена The Simpsons: Hit and Run летом 2027 года",
-   "url": "https://www.goha.ru/sluhi-podtverdilis-studiya-beenox-i-activision-vypustyat-remaster-kultovogo-ekshena-the-simpsons-hit-and-run-letom-2027-goda-xRryrA",
-   "source": "GoHa",
-   "time": 1797069600,
-   "image": "https://images.goha.ru/E:Bh/Dn/5I86Cxl266.jpg",
-   "text": "На церемонии награждения The Game Awards 2026 издательство Activision и студия Beenox официально подтвердили многочисленные слухи и анонсировали ремастер культового…"
   },
   {
    "title": "Леди Гага снимала захват движений для The Witcher 4, а не только озвучивала",
@@ -930,28 +994,12 @@
    "text": "Бэтменом в Injustice 3﻿ стал Роджер Крэйг Смит, озвучивший Эцио Аудиторе в Assassinʼs Creed, Криса Редфилда в Resident Evil 5, Соника в различных проектах франшизы и не только."
   },
   {
-   "title": "Огромный искусственный остров киностудий Синекадия, сорванная церемония награждения и толпы зомби: Фрэнк Уэст возвращается в Dead Rising Wreckoning",
-   "url": "https://www.goha.ru/ogromnyj-iskusstvennyj-ostrov-kinostudij-sinekadiya-sorvannaya-ceremoniya-nagrazhdeniya-i-tolpy-zombi-frenk-uest-vozvrashhaetsya-v-dead-rising-wreckoning-dDm9mP",
-   "source": "GoHa",
-   "time": 1797066000,
-   "image": "https://images.goha.ru/E:Ca/RO/2iLllkMklw.jpg",
-   "text": "На церемонии награждения The Game Awards 2026 японское издательство Capcom официально представило зомби-экшен Dead Rising Wreckoning, который станет первой совершенно новой частью…"
-  },
-  {
    "title": "В Injustice 3 будет минимум 11 персонажей и еще 12 появились в утечке",
    "url": "https://shazoo.ru/2026/12/12/195529/injustice-3",
    "source": "Shazoo",
    "time": 1797066000,
    "image": "https://cdn.shazoo.ru/895007_Ah0SQqF_hzouqxnwuaaqg9v.jpg",
    "text": "В файтингах состав персонажей влияет на восприятие игры не меньше, чем боевая система. Удачный ростер способен привлечь аудиторию ещё до релиза, а неудачный быстро вызывает споры.…"
-  },
-  {
-   "title": "Новый класс Brawler с кастетами и режимом Rampage, экспедиция Cradle of Nihility и дорожная карта до февраля 2027 года: детали 2 сезона AION 2",
-   "url": "https://www.goha.ru/novyj-klass-brawler-s-kastetami-i-rezhimom-rampage-ekspediciya-cradle-of-nihility-i-dorozhnaya-karta-do-fevralya-2027-goda-detali-2-sezona-aion-2-4w3DXy",
-   "source": "GoHa",
-   "time": 1797064916,
-   "image": "https://images.goha.ru/E:CM/2q/aG76nc3xF3.jpg",
-   "text": "На официальном портале AION 2 вышло превью 2 сезона, старт которого в глобальной версии игры запланирован на 16 декабря 2026 года. Читать дальше →"
   },
   {
    "title": "Дом из мультфильма \"Вверх\" поднялся в небо Калифорнии на 609 воздушных шарах – полёт продлился 8 часов, рекорд побить не удалось",
@@ -1032,14 +1080,6 @@
    "time": 1797058239,
    "image": "https://coop-land.ru/uploads/posts/2026-12/1797058156_2.jpg",
    "text": "Также появились первые подробности проекта."
-  },
-  {
-   "title": "Заложники метала. Появились первые подробности Armored Core: Prisoner's Vigil",
-   "url": "https://coop-land.ru/news/37454-zalozhniki-metala-poyavilis-pervye-podrobnosti-armored-core-prisoners-vigil.html",
-   "source": "Coop-Land",
-   "time": 1797058098,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1797058014_1.jpg",
-   "text": "Проект станет самой масштабной игрой FromSoftware."
   },
   {
    "title": "Создатели Atomic Heart: The Cube﻿ приглашают на плейтест — запись уже открыта, но попадут не все",
@@ -1160,46 +1200,6 @@
    "time": 1797018161,
    "image": "https://glasscannon.ru/wp-content/uploads/2026/12/blizzard-battle-net-the-witcher-4-thumb.jpg",
    "text": "Одиночная ролевая игра в жанре «экшн» с открытым миром «Ведьмак 4», разработанная компанией CD Projekt Red, была добавлена в список игр сетевой платформы Blizzard Battle.net.…"
-  },
-  {
-   "title": "Крис Редфилд и Восточная Европа в трейлере дополнения для Resident Evil Requiem",
-   "url": "https://shazoo.ru/2026/12/11/195501/kris-redfild-i-vostocnaia-evropa-v-treilere-dopolneniia-dlia-resident-evil-requiem",
-   "source": "Shazoo",
-   "time": 1797015600,
-   "image": "https://cdn.shazoo.ru/894920_Cylwfn8_residentevil.jpg",
-   "text": "Capcom официально анонсировала дополнение для Resident Evil Requiem. Оно получило название \"Эхо Спенсера\" (Echoes of Spencer) и выйдет 19 марта на всех платформах, где доступна…"
-  },
-  {
-   "title": "Diablo II Resurrected: «22 ночи ужаса» возвращаются 15 декабря",
-   "url": "https://glasscannon.ru/2026/12/diablo-2-resurrected-event-22-nights-of-terror-2026/",
-   "source": "Glass Cannon",
-   "time": 1797014490,
-   "image": "https://glasscannon.ru/wp-content/uploads/2022/12/diablo-2-resurrected-holiday-event-22-nights-of-terror-thumb.jpg",
-   "text": "С 15 декабря по 6 января в Diablo II: Resurrected пройдет традиционное праздничное событие «22 ночи ужаса». На все время события игроки получат доступ к 19 зонам ужаса, а также…"
-  },
-  {
-   "title": "Diablo IV: список изменений обновления 3.3",
-   "url": "https://glasscannon.ru/2026/12/diablo-4-patch-notes-3-3/",
-   "source": "Glass Cannon",
-   "time": 1797013840,
-   "image": "https://glasscannon.ru/wp-content/uploads/2026/03/diablo-4-patch-notes-placeholder-thumb3.jpg",
-   "text": "[Обновлено] Добавлено обновление 3.3.1.\nКоманда разработчиков Diablo IV выпускает регулярные обновления, которые повышают качество игрового процесса, улучшают механики игры,…"
-  },
-  {
-   "title": "Witchfire от создателей Painkiller и Bulletstorm выйдет из раннего доступа 16 февраля 2027 года",
-   "url": "https://shazoo.ru/2026/12/11/195487/witchfire-ot-sozdatelei-painkiller-i-bulletstorm-vyidet-iz-rannego-dostupa-16-fevralia-2027-goda",
-   "source": "Shazoo",
-   "time": 1797013800,
-   "image": "https://cdn.shazoo.ru/894957_B0EipC3_withcfire.jpg",
-   "text": "Польская студия The Astronauts показала на The Game Awards 2026 трейлер с датой релиза полной версии Witchfire. Тёмно-фэнтезийный шутер от первого лица с элементами RPG,…"
-  },
-  {
-   "title": "Самая масштабная игра в истории серии: FromSoftware раскрыла подробности Armored Core: Prisoner's Vigil",
-   "url": "https://gamemag.ru/news/202535/armored-core-prisoners-vigil-new-from-software-details",
-   "source": "GameMag",
-   "time": 1797012840,
-   "image": "https://gamemag.ru/images/cache/News/News202535/5a702391f6-1_450x350.webp",
-   "text": "Armored Core: Prisoner's Vigil развивает боевую систему предшественницы, но предлагает совершенно новую вселенную с другими персонажами."
   }
  ]
 }
