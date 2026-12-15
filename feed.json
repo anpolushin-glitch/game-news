@@ -1,6 +1,174 @@
 {
- "updated": 1797350488,
+ "updated": 1797357281,
  "items": [
+  {
+   "title": "AMD рассказала о 38 уязвимостях VBIOS RDNA 3, но оставила видеокарты RDNA 1 и RDNA 2 без исправлений",
+   "url": "https://www.goha.ru/amd-rasskazala-o-38-uyazvimostyah-vbios-rdna-3-no-ostavila-videokarty-rdna-1-i-rdna-2-bez-ispravlenij-dm7BM5",
+   "source": "GoHa",
+   "time": 1797357228,
+   "image": "https://images.goha.ru/E:Cc/no/aMluM0xzZw.jpg",
+   "text": "Компания AMD опубликовала два новых бюллетеня безопасности. Там подробно описаны 38 уязвимостей в прошивках для видеокарт серий Radeon RX Vega, RX 5000, RX 6000 и RX 7000, а также…"
+  },
+  {
+   "title": "Microsoft переписала Xbox App для ПК на Rust — приложение запускается за 1,7 секунды и требует на 70% меньше ОЗУ",
+   "url": "https://www.goha.ru/microsoft-perepisala-xbox-app-dlya-pk-na-rust-prilozhenie-zapuskaetsya-za-17-sekundy-i-trebuet-na-70-menshe-ozu-4w3Drm",
+   "source": "GoHa",
+   "time": 1797356861,
+   "image": "https://images.goha.ru/E:NG/Du/YBFm7lRZBv.jpg",
+   "text": "Команда экспериментального подразделения Xbox Labs выпустила превью-сборку приложения Xbox для Windows PC, полностью переписанную на языке Rust.Читать дальше →"
+  },
+  {
+   "title": "Кооперативный шутер Gang of Frogs открыл плейтест в Steam",
+   "url": "https://coop-land.ru/news/37492-kooperativnyy-shuter-gang-of-frogs-poluchil-geympleynyy-treyler-i-pleytest-v-steam.html",
+   "source": "Coop-Land",
+   "time": 1797356640,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797356583_gang20of20frogs_cover_770x440.jpg",
+   "text": "Война лягушек против жуков. Ничего не напоминает?"
+  },
+  {
+   "title": "NVIDIA готовит SHIELD 2 — устройство с 4 ГБ ОЗУ и Android 16 засветилось в коде YouTube",
+   "url": "https://www.goha.ru/nvidia-gotovit-shield-2-ustrojstvo-s-4-gb-ozu-i-android-16-zasvetilos-v-kode-youtube-lEDB8J",
+   "source": "GoHa",
+   "time": 1797356406,
+   "image": "https://images.goha.ru/E:MZ/5y/s2fura3bbv.jpg",
+   "text": "В открытых репозиториях YouTube и Android Open Source Project обнаружились прямые упоминания неанонсированной ТВ-приставки NVIDIA следующего поколения. Читать дальше →"
+  },
+  {
+   "title": "\"Толкин\" без католичества – почему байопик с Николасом Холтом вспоминают с оговорками",
+   "url": "https://shazoo.ru/2026/12/15/195653/tolkin-bez-katolicestva-pocemu-baiopik-s-nikolasom-xoltom-vspominaiut-s-ogovorkami",
+   "source": "Shazoo",
+   "time": 1797356400,
+   "image": "https://cdn.shazoo.ru/895295_6J7owTi_tolkien.jpg",
+   "text": "Байопик \"Толкин\" с Николасом Холтом вышел в 2019 году, но многие поклонники \"Властелина колец\" до сих пор узнают о нём случайно, наткнувшись на постер. Самая точная характеристика…"
+  },
+  {
+   "title": "Vampire Survivors получит дополнение Final Update в честь Terraria",
+   "url": "https://coop-land.ru/news/37491-vampire-survivors-poluchit-final-update-po-v-chest-terraria.html",
+   "source": "Coop-Land",
+   "time": 1797356248,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797356219_vampire-survivors_-final-update-a-terraria-expansion-_-coming-february-2027-0-51-screenshot.jpg",
+   "text": "Студия poncle решила подколоть Re-Logic и выпустит в честь этого дополнение, геймплейно вдохновленное великой песочницей."
+  },
+  {
+   "title": "Евросоюз ударил санкциями по российской игровой студии Cats Who Play",
+   "url": "https://coop-land.ru/news/37490-evrosoyuz-udaril-sankciyami-po-rossiyskoy-igrovoy-studii-cats-who-play.html",
+   "source": "Coop-Land",
+   "time": 1797355517,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797355434_ojlervq8f_kmbgqonh08fwyqzyggqtfhi55vuayjkj8a2w9sat6iidzaaryhk9-vpximyo2rxzy_gbs8ljelupiaawmzuw.jpg",
+   "text": "Власти Евросоюза впервые применили санкции против российского геймдева и внесли зеленоградскую студию «Играющие кошки» в черный список из-за разработки военных стратегий."
+  },
+  {
+   "title": "В феврале Vampire Survivors получит DLC-кроссовер с Terraria, а после 2027 года нового контента не будет",
+   "url": "https://www.igromania.ru/news/170725/v-fevrale-vampire-survivors-poluchit-dlc-krossover-s-terraria-a-posle-2027-goda-novogo-kontenta-ne-budet/",
+   "source": "Игромания",
+   "time": 1797355329,
+   "image": "https://newcdn.igromania.ru//r/43c139b8281ddaa9499c8f910ae0d566/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/c1573247-6264-4309-af4f-397cb0553085.jpg",
+   "text": "Создатели Vampire Survivors рассказали о предстоящих обновлениях рогалика. Так, уже в феврале игру ждёт кроссовер с Terraria — дополнение под названием Final Update."
+  },
+  {
+   "title": "Месяц в World of Warcraft Forever показал, чего не хватает современной WoW",
+   "url": "https://shazoo.ru/2026/12/15/195648/mesiac-v-world-of-warcraft-forever-pokazal-cego-ne-xvataet-sovremennoi-wow",
+   "source": "Shazoo",
+   "time": 1797355200,
+   "image": "https://cdn.shazoo.ru/895289_bXTjNCj_wow.jpg",
+   "text": "World of Warcraft Forever вышла всего около месяца назад, но игроки, которые уже добрались до 60 уровня и прошли первые рейды, сделали неожиданный вывод. Им не нужна ни классика,…"
+  },
+  {
+   "title": "Blizzard завалила World of Warcraft багами и теперь решила отказаться от быстрых патчей",
+   "url": "https://coop-land.ru/news/37489-blizzard-zavalila-world-of-warcraft-bagami-i-reshili-otkazatsya-ot-bystryh-patchey.html",
+   "source": "Coop-Land",
+   "time": 1797354600,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797354641_eclipse-reveal-trailer-_-threshold-_-world-of-warcraft_-midnight-1-23-screenshot.jpg",
+   "text": "Blizzard отложила выход Eclipse, обновления 12.2, сняла исполнительного продюсера World of Warcraft с должности и пообещала разобраться с багами."
+  },
+  {
+   "title": "Меньше повестки, больше драмы? Новая эпоха «Звездного пути» начнется на HBO",
+   "url": "https://www.goha.ru/menshe-povestki-bolshe-dramy-novaya-epoha-zvezdnogo-puti-nachnetsya-na-hbo-dXRpXJ",
+   "source": "GoHa",
+   "time": 1797354420,
+   "image": "https://images.goha.ru/E:NG/jL/ywd2dpVK8N.jpg",
+   "text": "«Странные новые миры» и «Академия Звездного флота» вскоре завершатся, и «Звездный путь» окажется на распутье: за программную политику Paramount+ теперь отвечает команда Кейси…"
+  },
+  {
+   "title": "В ремейке Knights of the Old Republic откажутся от правил Dungeons & Dragons",
+   "url": "https://shazoo.ru/2026/12/15/195621/knights-of-the-old-republic-remake-otkazetsia-ot-pravil-dungeons-dragons",
+   "source": "Shazoo",
+   "time": 1797354000,
+   "image": "https://cdn.shazoo.ru/895251_oVfq2uY_x0xmxjrrsq.jpg",
+   "text": "Ремейк Star Wars: Knights of the Old Republic не будет использовать правила Dungeons &amp; Dragons в качестве основы. При этом разработчики сохранят партийную структуру и…"
+  },
+  {
+   "title": "30 уровень в WoW Forever? Вы прошли даже не четверть пути до 60",
+   "url": "https://www.noob-club.ru/index.php?topic=112974.0",
+   "source": "Noob Club",
+   "time": 1797353911,
+   "image": "https://images.noob-club.ru/news/2026/12/615/h0icb661yd.jpg",
+   "text": "На первый взгляд при ограничении развития персонажа 60 уровнями достижение 30 уровня выглядит как экватор. Однако если оценивать прогресс с точки зрения затрат времени,…"
+  },
+  {
+   "title": "Песочница s&box от разработчиков Garry's Mod навсегда стала бесплатной в Steam",
+   "url": "https://coop-land.ru/news/37488-pesochnica-sbox-ot-razrabotchikov-garrys-mod-navsegda-stala-besplatnoy-v-steam.html",
+   "source": "Coop-Land",
+   "time": 1797353779,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797353730_s26box_cover_770x440.jpg",
+   "text": "Студия Facepunch убрала платность, вернулась ко формуле Garry’s Mod с поддержкой Steam Workshop и заменила сосисочных челов на обычные модели людей."
+  },
+  {
+   "title": "Последнее дополнение для Vampire Survivors предложит контент из Terraria",
+   "url": "https://stopgame.ru/newsdata/73908/poslednee_dopolnenie_dlya_vampire_survivors_predlozhit_kontent_iz_terraria",
+   "source": "StopGame",
+   "time": 1797353215,
+   "image": "https://images.stopgame.ru/news/2026/12/15/wvVxM7MAU.jpg",
+   "text": "Независимая команда poncle объявила об очередной коллаборации со сторонней франшизой. В честь надвигающейся пятой годовщины Vampire Survivors авторы готовят последнее DLC на…"
+  },
+  {
+   "title": "Спутники в Judas не будут похожи на Элизабет из BioShock Infinite и запомнят каждое ваше предательство",
+   "url": "https://shazoo.ru/2026/12/15/195657/sputniki-v-judas-ne-budut-poxozi-na-elizabet-iz-bioshock-infinite-i-zapomniat-kazdoe-vase-predatelstvo",
+   "source": "Shazoo",
+   "time": 1797352800,
+   "image": "https://cdn.shazoo.ru/895299_v54FCU6_ss-3b1d679ce17edf765c7a3b871d6073c822bb56e31920x1080.jpg",
+   "text": "Ghost Story Games опубликовала дневник разработчиков Judas, новой игры легендарного геймдизайнера Кена Левина. Анонс состоялся ещё в 2022 году, а релиз запланирован на 2027 год.…"
+  },
+  {
+   "title": "Создатели Tainted Grail: The Fall of Avalon﻿ анонсировали A King Foretold — «последнее приключение в мире Tainted Grail»",
+   "url": "https://www.igromania.ru/news/170724/sozdateli-tainted-grail-the-fall-of-avalon-anonsirovali-a-king-foretold-poslednee-priklyuchenie-v-mire-tainted-grai/",
+   "source": "Игромания",
+   "time": 1797352500,
+   "image": "https://newcdn.igromania.ru//r/d5c125b7f68f40e419abd53b865f9a1c/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/a2e8132d-771c-4d4e-891c-8226269a881b.jpg",
+   "text": "Создатели Tainted Grail: The Fall of Avalon анонсировали Tainted Grail: A King Foretold — «самостоятельное приключение в мире Tainted Grail». Причём разработчики называют это…"
+  },
+  {
+   "title": "«Мне не нравится это сообщество» — актёр из Saros устал от негатива вокруг игр",
+   "url": "https://stopgame.ru/newsdata/73907/mne_ne_nravitsya_eto_soobschestvo_akter_iz_saros_ustal_ot_negativa_vokrug_igr",
+   "source": "StopGame",
+   "time": 1797351824,
+   "image": "https://images.stopgame.ru/news/2026/12/15/r110W7v.jpg",
+   "text": "Накануне церемонии The Game Awards 2026 журналист Polygon пообщался с актёрами Рахулом Коли (Rahul Kohli) и Троем Бейкером (Troy Baker). В ходе беседы Коли, исполнивший роль…"
+  },
+  {
+   "title": "Asus пообещала показать видеокарты нового поколения на CES 2027, и это может быть RDNA 5",
+   "url": "https://shazoo.ru/2026/12/15/195620/asus-poobeshhala-pokazat-videokarty-novogo-pokoleniia-na-ces-2027-i-eto-mozet-byt-rdna-5",
+   "source": "Shazoo",
+   "time": 1797351600,
+   "image": "https://cdn.shazoo.ru/895247_2J5VXi8_asus.jpg",
+   "text": "Asus анонсировала виртуальную презентацию ROG Lab, приуроченную к выставке CES 2027. В пресс-релизе тайваньский производитель упомянул \"видеокарты нового поколения\". Формулировка…"
+  },
+  {
+   "title": "Новые карты из обновления 12.2",
+   "url": "https://www.noob-club.ru/index.php?topic=112975.0",
+   "source": "Noob Club",
+   "time": 1797351569,
+   "image": "https://images.noob-club.ru/news/2026/12/615/bm9f2dhg4c.jpg",
+   "text": "В файлах первой публичной сборки обновления 12.2 на PTR датамайнеры отыскали несколько готовых карт для ряда новых локаций игры, включая рейд Ядро Мира, подземелье Оплот…"
+  },
+  {
+   "title": "В Epic Games считают, что ИИ уже в 2027 году позволит создавать игры уровня GTA VI за считанные месяцы",
+   "url": "https://gamemag.ru/news/202570/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+   "source": "GameMag",
+   "time": 1797351540,
+   "image": "https://gamemag.ru/images/cache/News/News202570/31df93a6c8-1_450x350.webp",
+   "text": "Начать работу над таким проектом можно было бы уже в феврале или марте 2027 года, а выпустить его — спустя несколько месяцев."
+  },
   {
    "title": "Кооперативный научно-фантастический «буллет-хевен» V.O.L.T. Survivors выйдет в Steam в 2027 году, а открытое тестирование уже доступно",
    "url": "https://www.goha.ru/kooperativnyj-nauchno-fantasticheskij-bullet-heven-volt-survivors-vyjdet-v-steam-v-2027-godu-a-otkrytoe-testirovanie-uzhe-dostupno-4808Yj",
@@ -10,12 +178,36 @@
    "text": "Бельгийская инди-студия MeepMeep Games (в ряде источников также упоминается как MipMip Games), известная по дебютной игре Galactic Vault, представила свой второй релиз —…"
   },
   {
+   "title": "Как Microsoft связана с Палестиной и зачем нужно было бойкотировать Xbox со сцены The Game Awards 2026",
+   "url": "https://shazoo.ru/2026/12/15/195646/kak-microsoft-sviazana-s-palestinoi-i-zacem-nuzno-bylo-boikotirovat-xbox-so-sceny-the-game-awards-2026",
+   "source": "Shazoo",
+   "time": 1797350400,
+   "image": "https://cdn.shazoo.ru/895282_3BYzst6_israel.jpg",
+   "text": "House House, студия, придумавшая хулиганского гуся из Untitled Goose Game, использовала минуты на сцене The Game Awards 2026, чтобы призвать зрителей бойкотировать Xbox. Камера…"
+  },
+  {
    "title": "Nintendo анонсировала презентацию Metroid Ravenous — это первый эксклюзив Switch 2 в 2027 году",
    "url": "https://gamemag.ru/news/202569/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month",
    "source": "GameMag",
    "time": 1797349920,
    "image": "https://gamemag.ru/images/cache/News/News202569/3692e5c07c-1_450x350.webp",
    "text": "Специальный выпуск программы Nintendo Direct пройдёт 7 января."
+  },
+  {
+   "title": "Авторы REANIMAL объявили о релизе дополнения Red Flags",
+   "url": "https://stopgame.ru/newsdata/73906/avtory_reanimal_obyavili_o_relize_dopolneniya_red_flags",
+   "source": "StopGame",
+   "time": 1797349644,
+   "image": "https://images.stopgame.ru/news/2026/12/15/sIKrE3Zw2.jpg",
+   "text": "Создатели оригинальной дилогии Little Nightmares из Tarsier Studios при поддержке издателя THQ Nordic объявили о релизе Red Flags — второго DLC для кооперативного…"
+  },
+  {
+   "title": "Path of Exile 2 и Drunken Goddess Reflux — лидеры еженедельного чарта Steam",
+   "url": "https://stopgame.ru/newsdata/73905/path_of_exile_2_i_drunken_goddess_reflux_lidery_ezhenedelnogo_charta_steam",
+   "source": "StopGame",
+   "time": 1797349428,
+   "image": "https://images.stopgame.ru/news/2026/12/15/nLFuvMb9O.jpg",
+   "text": "Недолго у Warhammer 40,000: Dawn of War IV получилось побыть лидером еженедельного чарта Steam. В промежутке с 8-го по 15 декабря в общем перечне первое место заняла уже Path of…"
   },
   {
    "title": "Что вам нужно знать про последнее обновление Deadlock?",
@@ -581,7 +773,7 @@
    "title": "Capcom добавила в Onimusha: Way of the Sword бесплатные предметы для всех игроков",
    "url": "https://www.igromania.ru/news/170713/capcom-dobavila-v-onimusha-way-of-the-sword-besplatnyie-predmetyi-dlya-vseh-igrokov/",
    "source": "Игромания",
-   "time": 1797325199,
+   "time": 1797325140,
    "image": "https://newcdn.igromania.ru//r/9a0f3582375d43d42bdbbfeda5372397/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/922d961f-b7d0-4a16-9263-9a16cac10044.jpg",
    "text": "Capcom дарит подарки игрокам Onimusha: Way of the Sword в знак благодарности за отличные продажи. Тираж экшена, напомним, преодолел отметку в 2 млн копий на прошлой неделе."
   },
@@ -890,14 +1082,6 @@
    "text": "Игровые серверы тактического шутера Escape from Tarkov вновь стали доступны утром 15 декабря после затяжного внепланового отключения, начавшегося еще 13 декабря.Читать дальше →"
   },
   {
-   "title": "Blizzard перенесла крупное обновление 12.2 «Eclipse» для World of Warcraft: Midnight с конца января на середину февраля 2027 года",
-   "url": "https://www.goha.ru/blizzard-perenesla-krupnoe-obnovlenie-122-eclipse-dlya-world-of-warcraft-midnight-s-konca-yanvarya-na-seredinu-fevralya-2027-goda-d72nmX",
-   "source": "GoHa",
-   "time": 1797318234,
-   "image": "https://images.goha.ru/E:D2/x0/f7HUxt4V13.jpg",
-   "text": "Blizzard Entertainment перенесла выход крупного обновления 12.2 «Eclipse» для дополнения World of Warcraft: Midnight с конца января 2027 года на середину февраля 2027 года —…"
-  },
-  {
    "title": "Звезда «Гарри Поттера» был готов на любую роль в «Ведьмаке 4», а ещё он выбрал: Трисс или Йеннифэр",
    "url": "https://www.igromania.ru/news/170706/zvezda-garri-pottera-byil-gotov-na-lyubuyu-rol-v-vedmake-4-a-eschyo-on-vyibral-triss-ili-jennifer/",
    "source": "Игромания",
@@ -978,52 +1162,12 @@
    "text": "Сегодня днем в современном World of Warcraft начнется празднование одного из самых ярких и радостных сезонных событий Азерота – Зимнего Покрова, который в этом году получил…"
   },
   {
-   "title": "«Не соответствуют современным взглядам» — из Tales of the Abyss Reprise вырежут эпизод с купальниками",
-   "url": "https://www.goha.ru/ne-sootvetstvuyut-sovremennym-vzglyadam-iz-tales-of-the-abyss-reprise-vyrezhut-epizod-s-kupalnikami-xkJAOE",
-   "source": "GoHa",
-   "time": 1797314400,
-   "image": "https://images.goha.ru/E:Mc/1o/X5acoQDenz.jpg",
-   "text": "Продюсер игры Юки Ишикава поделился подробностями о повествовании в ремейке. По его словам, хотя основной сюжет и ключевые темы останутся неизменными, некоторые побочные сюжетные…"
-  },
-  {
-   "title": "Valve вернет культовую книгу о Half-Life 2 с предисловием Гейба Ньюэлла и материалами о неизданном Episode 3",
-   "url": "https://shazoo.ru/2026/12/15/195628/valve-vernet-kultovuiu-knigu-o-half-life-2-s-predisloviem-geiba-niuella-i-materialami-o-neizdannom-episode-3",
-   "source": "Shazoo",
-   "time": 1797314400,
-   "image": "https://cdn.shazoo.ru/895252_WtaYZSV_half-life-2.jpg",
-   "text": "Valve анонсировала переиздание книги Half-Life 2: Raising the Bar (\"Поднимая планку\"), которая больше 20 лет не выходила в печати. В обновленной версии появится предисловие от…"
-  },
-  {
    "title": "Тираж Saros составляет 556 тысяч копий, аналитики советуют выпустить игру на PC",
    "url": "https://www.igromania.ru/news/170702/tirazh-saros-sostavlyaet-556-tyisyach-kopij-analitiki-sovetuyut-vyipustit-igru-na-pc/",
    "source": "Игромания",
    "time": 1797313500,
    "image": "https://newcdn.igromania.ru//r/270f223e734492a95572dfb6bf760316/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/d30e4fd9-9949-4666-8369-a09c5fcb27da.jpg",
    "text": "Продажи Saros составляют всего 556 тысяч копий, рассказали эксперты Alinea Analytics. Игра заработала лишь 42,4 миллиона долларов."
-  },
-  {
-   "title": "Бывший советник президента оценил лимит зарубежного трафика в 50 ГБ как эквивалент 30 фильмов",
-   "url": "https://www.goha.ru/byvshij-sovetnik-prezidenta-ocenil-limit-zarubezhnogo-trafika-v-50-gb-kak-ekvivalent-30-filmov-dm7BK9",
-   "source": "GoHa",
-   "time": 1797313494,
-   "image": "https://images.goha.ru/E:D3/7N/2gwVlb7vJP.jpg",
-   "text": "Одно крупное обновление современной видеоигры может весить больше обсуждаемого месячного лимита. Окончательные параметры инициативы пока не утверждены.Читать дальше →"
-  },
-  {
-   "title": "Фанаты Fallout 4 недовольны тем, что в игре нельзя нарядить Нору, Пайпер или Кейт в костюм Таинственной Госпожи",
-   "url": "https://shazoo.ru/2026/12/15/195573/fanaty-fallout-4-nedovolny-tem-cto-v-igre-nelzia-nariadit-noru-paiper-ili-keit-v-kostium-tainstvennoi-gospozi",
-   "source": "Shazoo",
-   "time": 1797312600,
-   "image": "https://cdn.shazoo.ru/895110_OgFZolT_2989590-1548200187.jpg",
-   "text": "Ролевые игры любят обещать полную свободу самовыражения. На практике эта свобода нередко заканчивается там, где заканчивается фантазия дизайнеров, отвечавших за гардероб. Иногда…"
-  },
-  {
-   "title": "LOST ORDER сменила жанр с тактики на RPG спустя десять лет после анонса",
-   "url": "https://www.goha.ru/lost-order-smenila-zhanr-s-taktiki-na-rpg-spustya-desyat-let-posle-anonsa-lPvyoV",
-   "source": "GoHa",
-   "time": 1797312357,
-   "image": "https://images.goha.ru/E:Nl/pC/J2vYNlFuTT.jpg",
-   "text": "Действие разворачивается в многоярусном городе, где фэнтези соседствует с технологиями эпохи промышленной революции.Читать дальше →"
   },
   {
    "title": "Создатели ремейка Star Wars: Knights of the Old Republic обозначили свою позицию в отношении ИИ",
@@ -1042,14 +1186,6 @@
    "text": "Опубликован список срочных исправлений для Forever. Разработчики классического World of Warcraft внесли ряд исправлений для классов, рейдов, предметов, существ, заданий и…"
   },
   {
-   "title": "Ceasar 3, Black & White и RollerCoaster Tycoon – игры, вырастившие ПК-геймеров 90-х",
-   "url": "https://shazoo.ru/2026/12/15/195603/ceasar-3-black-white-i-rollercoaster-tycoon-igry-vyrastivsie-pk-geimerov-90-x",
-   "source": "Shazoo",
-   "time": 1797310800,
-   "image": "https://cdn.shazoo.ru/895192_qWNj5sI_ceasar3.jpg",
-   "text": "Обвешать машинку в Lego Island динамитом и смотреть, как кубики разлетаются по экрану, пока семейный компьютер задыхается от лагов, – для многих это первое воспоминание о…"
-  },
-  {
    "title": "Грядущие изменения PvP-экипировки в Forever – 14 декабря",
    "url": "https://www.noob-club.ru/index.php?topic=112963.0",
    "source": "Noob Club",
@@ -1064,142 +1200,6 @@
    "time": 1797309848,
    "image": "https://images.noob-club.ru/news/2026/12/615/v66be447z8.jpg",
    "text": "Разработчики классического World of Warcraft сообщили, что тестирование рейда Плато Солнечного Колодца на PTR обновления 2.5.6 для \"Годовщины\" The Burning Crusade Classic начнется…"
-  },
-  {
-   "title": "Рейтинги бойцов, танков и лекарей в подземельях 2 сезона Midnight на 17 неделе",
-   "url": "https://www.noob-club.ru/index.php?topic=112960.0",
-   "source": "Noob Club",
-   "time": 1797309515,
-   "image": "https://images.noob-club.ru/news/2026/06/615/j5mvrn9lm3.jpg",
-   "text": "Подходит к концу 17 неделя неделя 2 сезона Midnight, во время которой отважные бойцы, танки и лекари осваивали эпохальные+ подземелья. Игроки участвовали в скоростных забегах и…"
-  },
-  {
-   "title": "В WARDOGS добавят ночной режим, реактивные самолёты, вертолёты «Чинук» и многое другое в 2027 году",
-   "url": "https://www.igromania.ru/news/170700/v-wardogs-dobavyat-nochnoj-rezhim-reaktivnyie-samolyotyi-vertolyotyi-chinuk-i-mnogoe-drugoe-v-2027-godu/",
-   "source": "Игромания",
-   "time": 1797309503,
-   "image": "https://newcdn.igromania.ru//r/5942b83598df1898b4d69719f0586f43/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/7c0e1fbc-a669-4381-a0dd-bce61dccf8fa.jpg",
-   "text": "Bulkhead вовсю трудится над новинками для шутера WARDOGS, которые запланированы на 2027 год. Среди них: ночной режим с соответствующим вооружением и снаряжением;"
-  },
-  {
-   "title": "Рейтинги бойцов, танков и лекарей в Отравленной Бездне на 17 неделе сезона",
-   "url": "https://www.noob-club.ru/index.php?topic=112959.0",
-   "source": "Noob Club",
-   "time": 1797309318,
-   "image": "https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/SSA6NR4LD1VX1785170429186.png",
-   "text": "Подходит к концу 17 неделя неделя 2 сезона Midnight, во время которой игроки осваивали рейд Отравленная Бездна. Отважные рейдеры участвовали в напряженных сражениях с обитающими в…"
-  },
-  {
-   "title": "Спин-офф «Ходячих мертвецов» про Нигана и Мэгги в Нью-Йорке закрыли, но это не конец",
-   "url": "https://www.igromania.ru/news/170699/spin-off-hodyachih-mertvetsov-pro-nigana-i-meggi-v-nyu-jorke-zakryili-no-eto-ne-konets/",
-   "source": "Игромания",
-   "time": 1797307568,
-   "image": "https://newcdn.igromania.ru//r/1f03a2c9a53b99b512f3124a32a335c9/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/8590eafd-e45a-496f-a15b-1c19b5e64a08.jpg",
-   "text": "AMC подтвердил, что сериал «Ходячие мертвецы: Мёртвый город» закрывается. Планов на создание четвёртого сезона нет."
-  },
-  {
-   "title": "Эмма Уотсон стеснялась обнимать Дэниела Рэдклиффа, и сцену в \"Гарри Поттере\" пришлось замедлить",
-   "url": "https://shazoo.ru/2026/12/15/195626/emma-uotson-sliskom-stesnialas-obniat-redkliffa-i-scenu-v-garri-pottere-zamedlili",
-   "source": "Shazoo",
-   "time": 1797307200,
-   "image": "https://cdn.shazoo.ru/895263_pyPvzfQ_42f374236e2699d756e537734ccb6052.jpg",
-   "text": "Эмма Уотсон рассказала, что во время съёмок \"Гарри Поттера\" была \"слишком застенчивой\", чтобы долго обнимать Дэниела Рэдклиффа. Из-за этого съёмочной группе пришлось немного…"
-  },
-  {
-   "title": "Для Palworld выпустили обновление Side by Side с боссами-спутниками, таинственным яйцом и не только",
-   "url": "https://www.igromania.ru/news/170698/dlya-palworld-vyipustili-obnovlenie-side-by-side-s-bossami-sputnikami-tainstvennyim-yajtsom-i-ne-tolko/",
-   "source": "Игромания",
-   "time": 1797306120,
-   "image": "https://newcdn.igromania.ru//r/ecbd38e4290e6c659735556da632c195/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/b8f647e9-6c1f-451e-acc8-4eb47c9629fb.jpg",
-   "text": "Pocketpair выпустила для Palworld обновление под названием Side by Side — это первый крупный апдейт с момента полноценного релиза игры."
-  },
-  {
-   "title": "Создатели Forza Horizon 6 показали исследование Окинавы в геймплее расширения Racers Paradise",
-   "url": "https://www.igromania.ru/news/170697/sozdateli-forza-horizon-6-pokazali-issledovanie-okinavyi-v-gejmplee-rasshireniya-racers-paradise/",
-   "source": "Игромания",
-   "time": 1797304380,
-   "image": "https://newcdn.igromania.ru//r/7e4f268cb7563df3f6c18d127ab423ae/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/5295f0ce-6686-4eff-b5ce-99b993cdcc48.jpg",
-   "text": "Playground Games представила 15-минутный геймплейный ролик, посвящённый Racers Paradise — первому расширению для Forza Horizon 6. Его релиз ожидается 21 января 2027 года, в день…"
-  },
-  {
-   "title": "Justice написали для GTA 6 больше музыки, чем за 25 лет своей карьеры",
-   "url": "https://shazoo.ru/2026/12/15/195611/justice-napisali-dlia-gta-6-bolse-muzyki-cem-za-25-let-svoei-karery",
-   "source": "Shazoo",
-   "time": 1797303600,
-   "image": "https://cdn.shazoo.ru/895229_tli9LOP_hygkwevxcaacw1u.jpeg",
-   "text": "Французский дуэт Justice поделился подробностями работы над саундтреком к GTA 6. Электронный дуэт сказал BBC, что для игры написал больше музыки, чем за все 25 лет карьеры, а…"
-  },
-  {
-   "title": "Леди Гага рассказала о работе над «Ведьмаком 4»: творческая свобода и уважение к фанатам серии",
-   "url": "https://www.igromania.ru/news/170696/ledi-gaga-rasskazala-o-rabote-nad-vedmakom-4-tvorcheskaya-svoboda-i-uvazhenie-k-fanatam-serii/",
-   "source": "Игромания",
-   "time": 1797302820,
-   "image": "https://newcdn.igromania.ru//r/cf1202b9a75b49462648a5ebc511dcda/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/44b3fc68-dc9c-4747-8bce-12ae7748b138.jpg",
-   "text": "Портал IGN пообщался с Леди Гагой об игре «Ведьмак 4».Известная певица и актриса поделилась впечатлениями от работы над проектом и своими мыслями по поводу самой серии The Witcher."
-  },
-  {
-   "title": "Китайская ролевая игра Sword & Fairy: The Twin Blades выйдет в мае",
-   "url": "https://shazoo.ru/2026/12/15/195570/kitaiskaia-rolevaia-igra-sword-fairy-the-twin-blades-vyidet-v-mae",
-   "source": "Shazoo",
-   "time": 1797292800,
-   "image": "https://cdn.shazoo.ru/895105_4Zj1AMB_ss-fb57c34bb2bc3f4136184ab1f7241bc760d9ce171920x1080.jpg",
-   "text": "CubeGame назвала дату глобального релиза Sword &amp; Fairy: The Twin Blades. Игра выйдет 28 мая 2027 года. В честь анонса издатель опубликовал новый трейлер. Sword &amp; Fairy:…"
-  },
-  {
-   "title": "Официально: Геральт не будет играбельным персонажем в «Ведьмаке 4»",
-   "url": "https://gamemag.ru/news/202565/no-the-witcher-4-doesnt-let-you-play-as-geralt-because-cd-projekt-red-wanted-his-comeback-to-be-just",
-   "source": "GameMag",
-   "time": 1797281940,
-   "image": "https://gamemag.ru/images/cache/News/News202565/a14450d5fc-1_450x350.webp",
-   "text": "Новая часть саги The Witcher от CD Projekt RED полностью посвящена приключениям Цири."
-  },
-  {
-   "title": "Пережить лягух-миллениалов: Наши первые впечатления от Exodus",
-   "url": "https://gamemag.ru/specials/202564/perejit-lyaguh-millenialov-nashi-pervye-vpechatleniya-ot-exodus",
-   "source": "GameMag",
-   "time": 1797281400,
-   "image": "https://gamemag.ru/images/cache/News/News202564/120cbac01f-1_450x350.webp",
-   "text": "Делимся впечатлениями после прохождения демоверсии ролевой игры Exodus от создателей Mass Effect."
-  },
-  {
-   "title": "Открыт бесплатный доступ к Europa Universalis V",
-   "url": "https://coop-land.ru/news/37483-otkryt-besplatnyy-dostup-k-europa-universalis-v.html",
-   "source": "Coop-Land",
-   "time": 1797278484,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1797278421_europa20universalis20v_cover_770x440.jpg",
-   "text": "Пять веков мировой политики, кооператив за одну державу и свежие патчи – стратегию можно бесплатно проверить в деле прям в начале трудовой недели."
-  },
-  {
-   "title": "Alinea Analytics: PS5-эксклюзив Saros от Sony не взлетел — за семь месяцев продано 556 тысяч копий",
-   "url": "https://gamemag.ru/news/202561/saros-weak-sales-ps5-2026",
-   "source": "GameMag",
-   "time": 1797276600,
-   "image": "https://gamemag.ru/images/cache/News/News202561/6fc5758a1b-1_450x350.webp",
-   "text": "Игра показала себя хуже Returnal, несмотря на значительный рост пользовательской аудитории PlayStation 5 за последние пять лет."
-  },
-  {
-   "title": "Расставание с Microsoft стало серьёзным испытанием для разработчиков State of Decay 3",
-   "url": "https://gamemag.ru/news/202563/state-of-decay-3-studios-independence-was-like-catching-falling-knives-every-day-says-boss",
-   "source": "GameMag",
-   "time": 1797276540,
-   "image": "https://gamemag.ru/images/cache/News/News202563/18219a26c8-1_450x350.webp",
-   "text": "Перед Undead Labs стояла непростая задача — перестроиться и стать независимой компанией, не останавливая при этом производство State of Decay 3."
-  },
-  {
-   "title": "Подготовка к PlayStation 6: Sony хочет вывести освещение в играх на новый уровень с помощью ИИ",
-   "url": "https://gamemag.ru/news/202560/sony-patents-own-take-nvidia-dlss-ray-reconstruction-neural-rendering-playstation-6",
-   "source": "GameMag",
-   "time": 1797276480,
-   "image": "https://gamemag.ru/images/cache/News/News202560/3cfb86bdc8-1_450x350.webp",
-   "text": "Согласно предыдущим утечкам, одним из ориентиров Sony на следующее поколение является обеспечение комфортного гейминга в разрешении 4K при 120 FPS."
-  },
-  {
-   "title": "Разработчики ремейка STAR WARS: Knights of the Old Republic не используют ИИ",
-   "url": "https://stopgame.ru/newsdata/73896/razrabotchiki_remeyka_star_wars_knights_of_the_old_republic_ne_ispolzuyut_ii",
-   "source": "StopGame",
-   "time": 1797276378,
-   "image": "https://images.stopgame.ru/news/2026/12/14/gDNDl6i-Q.jpg",
-   "text": "Студия Saber Interactive не использует искусственный интеллект при создании ремейка STAR WARS: Knights of the Old Republic. Причём это касается не только игровых материалов, но и…"
   }
  ]
 }
