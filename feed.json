@@ -1,6 +1,30 @@
 {
- "updated": 1797372216,
+ "updated": 1797378304,
  "items": [
+  {
+   "title": "Заметки разработчиков к обновлению 12.2 на PTR – 15 декабря",
+   "url": "https://www.noob-club.ru/index.php?topic=112987.0",
+   "source": "Noob Club",
+   "time": 1797374462,
+   "image": "https://images.noob-club.ru/news/2026/12/615/ingpz5k61c.jpg",
+   "text": "На тестовые игровые миры установлена свежая сборка обновления 12.2. В ней разработчики современного World of Warcraft ввели множество улучшений для системы жилья и небольшое число…"
+  },
+  {
+   "title": "В Обители обнаружен секретный девятый босс – Мраконот",
+   "url": "https://www.noob-club.ru/index.php?topic=112986.0",
+   "source": "Noob Club",
+   "time": 1797373068,
+   "image": "https://images.noob-club.ru/news/2026/12/615/ps5b0cbee1.jpg",
+   "text": "Еще до открытия начальных рейдов Forever в датамайнеры нашли некоторые указания на то, что в Обители вместо заявленных в описании старинных наград восьми боссов присутствует еще…"
+  },
+  {
+   "title": "Ubisoft назначила выходца из Creative Assembly и DICE главным по Rayman, Beyond Good & Evil и Might & Magic",
+   "url": "https://stopgame.ru/newsdata/73912/ubisoft_naznachila_vyhodca_iz_creative_assembly_i_dice_glavnym_po_rayman_beyond_good_and_evil_i_might_and_magic",
+   "source": "StopGame",
+   "time": 1797372199,
+   "image": "https://images.stopgame.ru/news/2026/12/16/6-R-VFbQn.jpg",
+   "text": "Ubisoft нашла руководителя для Creative House 4 — одного из своих подразделений. Генеральным менеджером четвёртого «творческого дома» станет ветеран индустрии Роджер Коллум (Roger…"
+  },
   {
    "title": "Палеты RTX 5090 по 10 тысяч долларов – как запрещённые видеокарты Nvidia попадают в Китай",
    "url": "https://shazoo.ru/2026/12/16/195642/palety-rtx-5090-po-10-tysiac-dollarov-kak-zapreshhennye-videokarty-nvidia-popadaiut-v-kitai",
@@ -8,6 +32,14 @@
    "time": 1797368400,
    "image": "https://cdn.shazoo.ru/895277_eGVW9la_5090.jpg",
    "text": "Коробки с GeForce RTX 5090 на снимках из Китая сложены штабелями до потолка, как на обычной оптовой базе. Флагманская видеокарта Nvidia стоит в США в районе $6000, а на китайском…"
+  },
+  {
+   "title": "Разработчики «Ведьмака 4» продолжат приглашать звёзд первой величины в свои игры",
+   "url": "https://gamemag.ru/news/202577/the-witcher-4-studio-says-using-a-list-actors-is-extremely-valuable",
+   "source": "GameMag",
+   "time": 1797368280,
+   "image": "https://gamemag.ru/images/cache/News/News202577/1faf33787d-1_450x350.webp",
+   "text": "Ярким примером стал Киану Ривз, исполнивший роль Джонни Сильверхенда в Cyberpunk 2077."
   },
   {
    "title": "Царская дочь и падение Санкт-Петербурга в новом трейлере \"Война Миров: Сибирь\"",
@@ -218,14 +250,6 @@
    "text": "Студия Pixelian опубликовала трейлер плейтеста Chrono Seoul, карточного рогалика с боевой системой \"Таблица времени\" (Time Table). Записаться на тестирование можно на странице…"
   },
   {
-   "title": "Шаман выложил тотемы в банк и теперь получает новые при каждом входе в игру в Forever",
-   "url": "https://www.noob-club.ru/index.php?topic=112977.0",
-   "source": "Noob Club",
-   "time": 1797358308,
-   "image": "https://images.noob-club.ru/news/2026/12/615/6l0ejka116.jpg",
-   "text": "Если вы играете за шамана в Forever и вам нужно освободить место в сумках, не складывайте свои тотемы в банк. Именно так поступил игрок по имени Zazder на время развития своих…"
-  },
-  {
    "title": "Весной выйдет Tainted Grail: A King Foretold — «последнее приключение» в мире Tainted Grail",
    "url": "https://stopgame.ru/newsdata/73910/vesnoy_vyydet_tainted_grail_a_king_foretold_poslednee_priklyuchenie_v_mire_tainted_grail",
    "source": "StopGame",
@@ -360,14 +384,6 @@
    "time": 1797354000,
    "image": "https://cdn.shazoo.ru/895251_oVfq2uY_x0xmxjrrsq.jpg",
    "text": "Ремейк Star Wars: Knights of the Old Republic не будет использовать правила Dungeons &amp; Dragons в качестве основы. При этом разработчики сохранят партийную структуру и…"
-  },
-  {
-   "title": "30 уровень в WoW Forever? Вы прошли даже не четверть пути до 60",
-   "url": "https://www.noob-club.ru/index.php?topic=112974.0",
-   "source": "Noob Club",
-   "time": 1797353911,
-   "image": "https://images.noob-club.ru/news/2026/12/615/h0icb661yd.jpg",
-   "text": "На первый взгляд при ограничении развития персонажа 60 уровнями достижение 30 уровня выглядит как экватор. Однако если оценивать прогресс с точки зрения затрат времени,…"
   },
   {
    "title": "Песочница s&box от разработчиков Garry's Mod навсегда стала бесплатной в Steam",
@@ -1184,22 +1200,6 @@
    "time": 1797322146,
    "image": "https://images.goha.ru/E:CA/4v/jkKFx4BXzH.jpg",
    "text": "Генеральный директор студии Saber Interactive Мэтью Карч в публикации на LinkedIn разогрел интерес вокруг ремейка Star Wars: Knights of the Old Republic после его показа на…"
-  },
-  {
-   "title": "В Star Wars: Knights of the Old Republic Remake обновят путь тёмной стороны, но сохранят историю",
-   "url": "https://www.igromania.ru/news/170710/v-star-wars-knights-of-the-old-republic-remake-obnovyat-put-tyomnoj-storonyi-no-sohranyat-istoriyu/",
-   "source": "Игромания",
-   "time": 1797321932,
-   "image": "https://newcdn.igromania.ru//r/dbc72db88c11d88bfda2b365833cf5b1/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/15/32db1e10-96af-477d-808a-ec93e1fa7860.jpg",
-   "text": "Создатели Star Wars: Knights of the Old Republic Remake Иван Зоркич и Урош Банешевич поделились подробностями об игре. Главное: авторов оригинальной игры из BioWare в команде нет;"
-  },
-  {
-   "title": "Крис, успокой верующих! Сообщество Star Citizen опасается седьмого переноса Squadron 42 после отсутствия игры на The Game Awards 2026",
-   "url": "https://www.goha.ru/kris-uspokoj-veruyushhih-soobshhestvo-star-citizen-opasaetsya-sedmogo-perenosa-squadron-42-posle-otsutstviya-igry-na-the-game-awards-2026-dyYJrO",
-   "source": "GoHa",
-   "time": 1797321600,
-   "image": "https://images.goha.ru/E:Cc/nl/tXSwUNevpG.jpg",
-   "text": "Часть сообщества Star Citizen всерьез опасается очередного переноса сюжетной кампании Squadron 42, релиз которой после шести сдвигов сроков намечен на второй квартал 2027 года…"
   }
  ]
 }
