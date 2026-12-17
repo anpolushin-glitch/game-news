@@ -1,6 +1,62 @@
 {
- "updated": 1797497033,
+ "updated": 1797500405,
  "items": [
+  {
+   "title": "Период тестирования системы классов в No Rest for the Wicked продлили по просьбам игроков",
+   "url": "https://www.igromania.ru/news/170779/period-testirovaniya-sistemyi-klassov-v-no-rest-for-the-wicked-prodlili-po-prosbam-igrokov/",
+   "source": "Игромания",
+   "time": 1797499080,
+   "image": "https://newcdn.igromania.ru//r/b3236bf3d403bd0898aa6900d48727cc/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/17/0134f330-8d00-4d37-814e-77102bb02e47.jpg",
+   "text": "Moon Studios объявила, что грядущее открытое бета-тестирование системы классов в No Rest for the Wicked пройдёт до 11 января. Оно стартует сегодня в 20:00 МСК на PC (Steam)."
+  },
+  {
+   "title": "Nioh 3 получила последнее дополнение Bloody Insurrection",
+   "url": "https://www.igromania.ru/news/170778/nioh-3-poluchila-poslednee-dopolnenie-bloody-insurrection/",
+   "source": "Игромания",
+   "time": 1797498300,
+   "image": "https://newcdn.igromania.ru//r/81af6f9d23ed3941b8d62216abe5c620/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/17/424434e9-8473-4b0e-becd-a3607e33b08f.jpg",
+   "text": "Разработчики Nioh 3 выпустили последнее дополнение для игры под названием Bloody Insurrection («Кровавый мятеж»). Одной из главных особенностей дополнения стал регион Симабара…"
+  },
+  {
+   "title": "Странно, что так долго думали — из RTX 4090 сделали водонагреватель",
+   "url": "https://www.goha.ru/stranno-chto-tak-dolgo-dumali-iz-rtx-4090-sdelali-vodonagrevatel-l6VWEr",
+   "source": "GoHa",
+   "time": 1797498000,
+   "image": "https://images.goha.ru/E:BS/sn/8GjwTI63tO.jpg",
+   "text": "Компания Superheat, ранее уже экспериментировавшая с водонагревателями на базе майнинг-оборудования, представила новый прототип Superheat I2C. Читать дальше →"
+  },
+  {
+   "title": "Шоураннер Cyberpunk: Night City Stories хотел вернуть Джонни Сильверхенда, избежав дешевого фан-сервиса",
+   "url": "https://shazoo.ru/2026/12/17/195756/cyberpunk-night-city-stories",
+   "source": "Shazoo",
+   "time": 1797498000,
+   "image": "https://cdn.shazoo.ru/895520_V4moNEQ_3c7effb8-5e71-5729-8ec0-dc2ca04e7388.jpg",
+   "text": "Netflix представила на The Game Awards 2026 анимационную антологию Cyberpunk: Night City Stories. В одном из эпизодов зрители снова встретят Джонни Сильверхенда в исполнении Киану…"
+  },
+  {
+   "title": "ГЛАВНЫЕ ФИЛЬМЫ 2027 ГОДА. ЧАСТЬ I",
+   "url": "https://gamemag.ru/specials/202568/glavnye-filmy-2027-chast-1",
+   "source": "GameMag",
+   "time": 1797497790,
+   "image": "https://gamemag.ru/images/cache/News/News202568/176e71af25-1_450x350.webp",
+   "text": "Перед вами ежегодный зимний гид по самым ожидаемым фильмам 2027 года, включая отечественные и иностранные новинки."
+  },
+  {
+   "title": "Для Control Resonant﻿ могут тизерить дополнительный контент — с намёком на Alan Wake",
+   "url": "https://www.igromania.ru/news/170777/dlya-control-resonant-mogut-tizerit-dopolnitelnyij-kontent-s-namyokom-na-alan-wake/",
+   "source": "Игромания",
+   "time": 1797497220,
+   "image": "https://newcdn.igromania.ru//r/9f42c1330b4b0c655aa64b82006bc664/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/17/fefbf936-0faa-4a5e-8ddf-3201ccbe4fe5.jpg",
+   "text": "Remedy Entertainment может тизерить дополнительный контент для Control Resonant. К такому выводу пришли фанаты серии, обратив внимание на свежие посты в соцсетях."
+  },
+  {
+   "title": "Мэтью Льюис из \"Гарри Поттера\" рассказал о роли в The Witcher 4 и выборе для Геральта",
+   "url": "https://shazoo.ru/2026/12/17/195742/metiu-liuis-iz-garri-pottera-rasskazal-o-roli-v-the-witcher-4-i-vybral-iennifer",
+   "source": "Shazoo",
+   "time": 1797496800,
+   "image": "https://cdn.shazoo.ru/895490_L1vvrkF_the-witcher-4-matthew-lewis-kovirin-genc-krali-tankred-thyssen-1920-1080.jpg",
+   "text": "В трейлере The Witcher 4 показали Мэтью Льюиса, известного по роли в \"Гарри Поттере\". Для актёра это первая работа в видеоиграх – он исполняет роль короля Танкреда, при этом не…"
+  },
   {
    "title": "Разработчики «Ведьмака 4» заявили, что у них свой канон, в котором развиваются ведьмачьи школы",
    "url": "https://www.igromania.ru/news/170776/razrabotchiki-vedmaka-4-zayavili-chto-u-nih-svoj-kanon-v-kotorom-razvivayutsya-vedmachi-shkolyi/",
@@ -8,6 +64,22 @@
    "time": 1797496200,
    "image": "https://newcdn.igromania.ru//r/6e2e15ca56a00229575a07cdedc7c3f2/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/17/3c46cc56-7625-464a-b2e8-c03c8d2eb4ef.jpeg",
    "text": "Геймдиректор игры «Ведьмак 4» Себастьян Калемба рассказал, почему студия развивает концепцию ведьмачьих школ, хотя автор книг Анджей Сапковский отказался от этого."
+  },
+  {
+   "title": "Русскоязычный игрок Path of Exile 2 гриндил 92 часа и добровольно удалил персонажа 100 уровня ради буста всех игроков",
+   "url": "https://shazoo.ru/2026/12/17/195771/russkoiazycnyi-igrok-path-of-exile-2-grindil-92-casa-i-dobrovolno-udalil-personaza-100-urovnia-radi-busta-vsex-igrokov",
+   "source": "Shazoo",
+   "time": 1797496200,
+   "image": "https://cdn.shazoo.ru/895555_brx8QUB_resurrectwo.jpg",
+   "text": "На прошлой неделе вышла полноценная версия 1.0 Path of Exile 2, и самые упорные игроки тут же начали гонку до 100 уровня. Большинство спокойно проходило кампанию и изучало…"
+  },
+  {
+   "title": "Пользователь \"прочитал по губам\" разговор Си Цзиньпина и Ван И на G20 с помощью GPT-6.3 Astra – но в точности результата сомневаются даже энтузиасты",
+   "url": "https://shazoo.ru/2026/12/17/195727/polzovatel-procital-po-gubam-razgovor-si-czinpina-i-van-i-na-g20-s-pomoshhiu-gpt-63-astra-no-v-tocnosti-rezultata-somnevaiutsia-daze-entuziasty",
+   "source": "Shazoo",
+   "time": 1797495600,
+   "image": "https://cdn.shazoo.ru/895507_ND8h7fv_cyberpunk-ai.jpg",
+   "text": "Новую модель OpenAI втянули в политический эксперимент. Китайскоязычный пользователь соцсети X загрузил в GPT-6.3 Astra видео с саммита G20 – на нём Си Цзиньпин перед уходом из…"
   },
   {
    "title": "В Path of Exile 2 появилась сакральная жертва: первый игрок 100 уровня лишился своего персонажа ради прогресса сервера",
@@ -31,7 +103,7 @@
    "source": "Игромания",
    "time": 1797494460,
    "image": "https://newcdn.igromania.ru//r/40908b664fff74c5e49579b8df07bb51/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/17/c9098821-560a-4519-9ff3-9b52c1039d49.jpg",
-   "text": "IGGYMOB объявила, что GUNGRAVE G.O.R.E: BLOOD HEAT — переиздание Gungrave G.O.R.E — выйдет 25 марта 2027 года на PC, PS5 и Xbox Series. Анонс сопроводили свежим трейлером.…"
+   "text": "IGGYMOB объявила, что Gungrave GORE: Blood Heat — переиздание Gungrave G.O.R.E — выйдет 25 марта 2027 года на PC, PS5 и Xbox Series. Анонс сопроводили свежим трейлером."
   },
   {
    "title": "DLSS 5 завели на Snapdragon X2, причем нейрофильтр работает напрямую на NPU этого чипа",
@@ -237,7 +309,7 @@
    "title": "Halo Studios лишилась своего руководителя, а команда новой игры серии заполучила ветерана Bungie",
    "url": "https://www.igromania.ru/news/170767/halo-studios-lishilas-svoego-rukovoditelya-a-komanda-novoj-igryi-serii-zapoluchila-veterana-bungie/",
    "source": "Игромания",
-   "time": 1797486137,
+   "time": 1797486120,
    "image": "https://newcdn.igromania.ru//r/d3231678a8f9399433e5b2ead4c259c3/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/17/36d09d61-690e-48a5-a726-22685718c254.jpg",
    "text": "Halo Studios продолжает терять ветеранов: после ухода Стива Хейстера стало известно, что студию также покидает её руководитель Пьер Хинтце."
   },
@@ -1128,78 +1200,6 @@
    "time": 1797431280,
    "image": "https://newcdn.igromania.ru//r/2ca61350e84f1d134b8cfeb929536210/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/16/0d319de4-2ab5-4aa5-ad8a-e860aa672988.jpg",
    "text": "Суверенный фонд Саудовской Аравии решил объединить свои активы: американскую компанию Electronic Arts и основанную пять лет назад Savvy Games Group, которая располагается…"
-  },
-  {
-   "title": "Джеймс Кэмерон хочет снять продолжение \"Терминатора 2\" и проигнорировать остальные сиквелы",
-   "url": "https://shazoo.ru/2026/12/16/195687/dzeims-kemeron-mozet-sniat-prodolzenie-terminatora-2-i-proignorirovat-ostalnye-sikvely",
-   "source": "Shazoo",
-   "time": 1797430800,
-   "image": "https://cdn.shazoo.ru/895387_WD05myX_hycipgpwiaaetvj.jpg",
-   "text": "Как и в случае с \"Чужим\", поклонники \"Терминатора\" сходятся во мнении, что первые две части остались непревзойдёнными, а последующие фильмы получились неровными. За десятилетия…"
-  },
-  {
-   "title": "Lost Records: Bloom & Rage превратят в сериал",
-   "url": "https://stopgame.ru/newsdata/73916/lost_records_bloom_and_rage_prevratyat_v_serial",
-   "source": "StopGame",
-   "time": 1797429761,
-   "image": "https://images.stopgame.ru/news/2026/12/16/NQg1O7ebY.jpg",
-   "text": "Как докладывают в Variety, подростковая адвенчура Lost Records: Bloom & Rage от DON’T NOD получит сериальную адаптацию от Warner Bros. Пока проект находится на ранней стадии…"
-  },
-  {
-   "title": "«Я бы с радостью сыграл даже маленького гоблина в пещере»: Невилл Долгопупс очень рад стать частью «Ведьмака 4»",
-   "url": "https://www.goha.ru/ya-by-s-radostyu-sygral-dazhe-malenkogo-goblina-v-peshhere-nevill-dolgopups-ochen-rad-stat-chastyu-vedmaka-4-dJ0p9N",
-   "source": "GoHa",
-   "time": 1797429600,
-   "image": "https://images.goha.ru/E:Mc/1o/XtzxAKKGMh.jpg",
-   "text": "Британский актер Мэттью Льюис, прославившийся ролью Невилла Долгопупса в киносаге о Гарри Поттере, дебютирует в видеоиграх в образе короля Ковира Танкреда Тиссена в ролевой игре…"
-  },
-  {
-   "title": "Дэвид Боуи будет волшебником в сериале \"Гарри Поттер\" от HBO",
-   "url": "https://shazoo.ru/2026/12/16/195729/devid-boui-budet-volsebnikom-v-seriale-garri-potter-ot-hbo",
-   "source": "Shazoo",
-   "time": 1797429600,
-   "image": "https://cdn.shazoo.ru/895468_vVbUpdG_123.jpg",
-   "text": "Новые подробности о сериале \"Гарри Поттер\" от HBO раскрылись в большом интервью Кейси Блойса, где также высказались режиссёр Марк Майлод и шоураннер Франческа Гардинер. Они…"
-  },
-  {
-   "title": "Разработчики Albion Online подвели итоги 2026 года: драконы, Xbox и масштабное обновление мира",
-   "url": "https://www.goha.ru/razrabotchiki-albion-online-podveli-itogi-2026-goda-drakony-xbox-i-masshtabnoe-obnovlenie-mira-xRryZK",
-   "source": "GoHa",
-   "time": 1797429442,
-   "image": "https://images.goha.ru/E:Be/s3/3QgbCwW6Jl.jpg",
-   "text": "2026 год оказался насыщенным для Albion Online: игра получила визуальную переработку, вышла на Xbox, обзавелась драконами и множеством новых возможностей. В итоговом выпуске…"
-  },
-  {
-   "title": "Новый фильм по «Чужому» доверили создателю «Зловещих мертвецов: Пекло»",
-   "url": "https://www.goha.ru/novyj-film-po-chuzhomu-doverili-sozdatelyu-zloveshhih-mertvecov-peklo-dDm9B0",
-   "source": "GoHa",
-   "time": 1797429114,
-   "image": "https://images.goha.ru/E:NJ/DL/p09KMhjzUT.jpg",
-   "text": "Хотя информация непроверенная, источники сообщили Deadline, что новый фильм по франшизе «Чужой» поставит по собственному сценарию Себастьян Ваничек («Зловещие мертвецы:…"
-  },
-  {
-   "title": "Crusader Kings 3 получила обновление с переработанными событиями и улучшениями торговли",
-   "url": "https://www.goha.ru/crusader-kings-3-poluchila-obnovlenie-s-pererabotannymi-sobytiyami-i-uluchsheniyami-torgovli-4VepJp",
-   "source": "GoHa",
-   "time": 1797429028,
-   "image": "https://images.goha.ru/E:CL/oy/CiVNFhLTv6.jpg",
-   "text": "Paradox Interactive выпустила обновление 1.21.2 для Crusader Kings III. Разработчики исправили недостатки дополнения Silk & Silver, переработали тексты событий и описания…"
-  },
-  {
-   "title": "Веселая выживалка DYSPLACED всего в одном шаге от релиза",
-   "url": "https://www.goha.ru/veselaya-vyzhivalka-dysplaced-vsego-v-odnom-shage-ot-reliza-dZ1pon",
-   "source": "GoHa",
-   "time": 1797428839,
-   "image": "https://images.goha.ru/E:Nj/C3/3b17eY224Y.jpg",
-   "text": "В DYSPLACED вышло крупное обновление 0.9.0 под названием The Final Island. Разработчики добавили последнюю, шестую локацию — остров Гериду, благодаря чему игру впервые можно…"
-  },
-  {
-   "title": "Раскрыты системные требования Stranger Than Heaven",
-   "url": "https://stopgame.ru/newsdata/73915/raskryty_sistemnye_trebovaniya_stranger_than_heaven",
-   "source": "StopGame",
-   "time": 1797428565,
-   "image": "https://images.stopgame.ru/news/2026/12/16/613klWN4.jpg",
-   "text": "Ровно за месяц до намеченного релиза Stranger Than Heaven разработчики из Ryu Ga Gotoku Studio обнародовали системные требования ПК-версии.… […]"
   }
  ]
 }
