@@ -1,6 +1,158 @@
 {
- "updated": 1797530660,
+ "updated": 1797534932,
  "items": [
+  {
+   "title": "В Halo Studios сменилось руководство, в Methodical главным по сюжету взяли ветерана серии",
+   "url": "https://www.goha.ru/v-halo-studios-smenilos-rukovodstvo-v-methodical-glavnym-po-syuzhetu-vzyali-veterana-serii-dDm9o0",
+   "source": "GoHa",
+   "time": 1797534420,
+   "image": "https://images.goha.ru/E:D3/3v/a7k1r3SC2Q.jpg",
+   "text": "Пьер Хинтце покинул пост главы Halo Studios, которую в сентябре сократили и низвели до поддержки уже выпущенных игр по франшизе. Студию возглавили Деймон Конн и Анджела…"
+  },
+  {
+   "title": "Relic Entertainment раскрыла дату выхода и стоимость ремастера Company of Heroes – Definitive Edition",
+   "url": "https://coop-land.ru/news/37510-relic-entertainment-raskryla-datu-vyhoda-i-stoimost-remastera-company-of-heroes-definitive-edition.html",
+   "source": "Coop-Land",
+   "time": 1797533831,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797533762_company-of-heroes-definitive-edition_cover_770x440.jpg",
+   "text": "Халявы не будет, но владельцы оригинала получат скидку на ремастер."
+  },
+  {
+   "title": "Microsoft променяла главу Halo Studios на сценариста Destiny",
+   "url": "https://gamemag.ru/news/202601/microsoft-promenyala-glavu-halo-studios-na-scenarista-destiny",
+   "source": "GameMag",
+   "time": 1797533823,
+   "image": "https://gamemag.ru/images/cache/News/News202601/b29a858a73-1_450x350.webp",
+   "text": "Глава Halo Studios Пьер Хинтц покинул студию, тогда как Methodical Games продолжает расширяться."
+  },
+  {
+   "title": "Официальный список задач, которые стоит успеть сделать до конца 2 сезона Midnight",
+   "url": "https://www.noob-club.ru/index.php?topic=113033.0",
+   "source": "Noob Club",
+   "time": 1797533557,
+   "image": "https://images.noob-club.ru/news/2026/06/615/pojt5ammxz.jpg",
+   "text": "Обновление 12.2 скорее всего выйдет 17 февраля, а 3 сезон начнется 24 февраля. Разработчики World of Warcraft опубликовали заметку, в которой перечислили список задач, что стоит…"
+  },
+  {
+   "title": "FSR 4.1 завели на пятилетнем Android-смартфоне — у апскейлера просто нет конкурентов по качеству на рынке мобильных",
+   "url": "https://www.goha.ru/fsr-41-zaveli-na-pyatiletnem-android-smartfone-u-apskejlera-prosto-net-konkurentov-po-kachestvu-na-rynke-mobilnyh-ln7YLJ",
+   "source": "GoHa",
+   "time": 1797533191,
+   "image": "https://images.goha.ru/E:Mq/MF/0FVGTG259R.jpg",
+   "text": "Энтузиаст под ником 4k_isn продемонстрировал очередной впечатляющий эксперимент с переносом современных графических технологий на мобильное железо: ему удалось запустить AMD FSR…"
+  },
+  {
+   "title": "Частично опубликованы системные требования Stranger Than Heaven – для низких настроек графики в 1080р с DLSS потребуется RTX 2060 и Ryzen 5 2500X",
+   "url": "https://shazoo.ru/2026/12/17/195787/casticno-opublikovany-sistemnye-trebovaniia-stranger-than-heaven-dlia-nizkix-nastroek-grafiki-v-1080r-s-dlss-potrebuetsia-rtx-2060-i-ryzen-5-2500x",
+   "source": "Shazoo",
+   "time": 1797532800,
+   "image": "https://cdn.shazoo.ru/895573_cpJrfnE_ss-80eb16f7e8bc8637e2775e2e10e271ec5863b0851920x1080.jpg",
+   "text": "SEGA и Ryu Ga Gotoku Studio опубликовали официальные системные требования Stranger Than Heaven для ПК. Разработчики указали конфигурации для двух режимов: 1080p при 40 FPS с…"
+  },
+  {
+   "title": "Весь мир выбирает лучшую страну в вирусной королевской битве. Первыми выбыли Израиль, США, Индия и Россия",
+   "url": "https://coop-land.ru/news/37509-ves-mir-vybiraet-luchshuyu-stranu-v-virusnoy-korolevskoy-bitve-pervymi-vybyli-izrail-ssha-indiya-i-rossiya.html",
+   "source": "Coop-Land",
+   "time": 1797532788,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797532479_bez-imeni-5.jpg",
+   "text": "Простая браузерка Last Country Standing с ежедневным голосованием против государств превратился в мировой флешмоб, где крупнейшие державы вылетели в самом начале турнира."
+  },
+  {
+   "title": "Официально: Продажи Gothic 1 Remake превысили миллион копий",
+   "url": "https://gamemag.ru/news/202600/oficialno-prodaji-gothic-1-remake-prevysili-million-kopiy",
+   "source": "GameMag",
+   "time": 1797532592,
+   "image": "https://gamemag.ru/images/cache/News/News202600/8025673255-1_450x350.webp",
+   "text": "Испанская студия Alkimia Interactive уже работает над своим новым проектом."
+  },
+  {
+   "title": "Продюсер Heroes of the Storm о разработке героев и планах команды на будущее",
+   "url": "https://www.noob-club.ru/index.php?topic=113032.0",
+   "source": "Noob Club",
+   "time": 1797532544,
+   "image": "https://images.noob-club.ru/news/2026/12/615/cgk8o3azdj.jpg",
+   "text": "Вот уже несколько лет Heroes of the Storm находился в режиме поддержки жизнеобеспечения, не получая значимых контентных новинок и перебиваясь лишь небольшими балансировочными…"
+  },
+  {
+   "title": "20 минут геймплея BLACKFROST: The Long Dark 2",
+   "url": "https://stopgame.ru/newsdata/73946/20_minut_geympleya_blackfrost_the_long_dark_2",
+   "source": "StopGame",
+   "time": 1797532475,
+   "image": "https://images.stopgame.ru/news/2026/12/17/qSna3IYf.jpg",
+   "text": "Под конец 2024 года независимая команда Hinterland Studio анонсировала сиквел своего «Изумительного» выживача The Long Dark. Пару лет спустя BLACKFROST: The Long Dark 2 обзавелась…"
+  },
+  {
+   "title": "Необычный шутер Standard Procedures стал новым хитом Steam",
+   "url": "https://coop-land.ru/news/37508-shuter-standard-procedures-stal-novym-hitom-steam.html",
+   "source": "Coop-Land",
+   "time": 1797532087,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797532157_standard-procedures_cover_770x440.jpg",
+   "text": "Романтика российской глубинки нашла воплощение с перестрелками, неловкой физикой и социальными уловками."
+  },
+  {
+   "title": "Видеообзор лагерей и профессий в Forever",
+   "url": "https://www.noob-club.ru/index.php?topic=113031.0",
+   "source": "Noob Club",
+   "time": 1797531927,
+   "image": "https://images.noob-club.ru/news/2026/12/615/rgyn6mx0ox.jpg",
+   "text": "Разработчики классического World of Warcraft продолжают в видеоформате рассказывать о различных особенностях уже вышедшего Forever и в свежем ролике поведали о различных…"
+  },
+  {
+   "title": "22 декабря в Diablo IV начнется событие «Зимнее увядание»",
+   "url": "https://www.noob-club.ru/index.php?topic=113030.0",
+   "source": "Noob Club",
+   "time": 1797531699,
+   "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/i8/I863X8QXZHCZ1797357116796.png?imwidth=600",
+   "text": "Разработчики Diablo IV сообщили, что с 22 декабря по 5 января в игре будет проводиться сезонное событие \"Зимнее увядание\", во время которого искатели приключений смогут…"
+  },
+  {
+   "title": "Игрок World of Warcraft: Forever нашёл губы дворфа в причёске ночных эльфов",
+   "url": "https://shazoo.ru/2026/12/17/195774/igrok-world-of-warcraft-forever-nasel-guby-dvorfa-v-priceske-nocnyx-elfov",
+   "source": "Shazoo",
+   "time": 1797531600,
+   "image": "https://cdn.shazoo.ru/895580_lU6Lf30_wow.jpg",
+   "text": "Сообщество World of Warcraft: Forever узнало, что одна из причёсок ночных эльфов прячет часть лица дворфа. Секрет раскрыл игрок, которого давно раздражало странное пятно на…"
+  },
+  {
+   "title": "Resident Evil Requiem, 007 First Light и Crimson Desert претендуют на «Игру года» в рамках Steam Awards 2026",
+   "url": "https://www.igromania.ru/news/170798/resident-evil-requiem-007-first-light-i-crimson-desert-pretenduyut-na-igru-goda-v-ramkah-steam-awards-2026/",
+   "source": "Игромания",
+   "time": 1797531420,
+   "image": "https://newcdn.igromania.ru//r/9801e874a16c6035b8fe3ead489063a7/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/17/4bed2ed3-6bd6-4eb0-a4f6-996f5492243d.jpg",
+   "text": "Valve запустила в Steam пользовательское голосование за лучшие игры в рамках премии Steam Awards 2026 («Премия Steam 2026»)."
+  },
+  {
+   "title": "Авторы Titan Quest II поведали о контенте из релизного обновления 1.0",
+   "url": "https://stopgame.ru/newsdata/73945/avtory_titan_quest_ii_povedali_o_kontente_iz_reliznogo_obnovleniya_10",
+   "source": "StopGame",
+   "time": 1797530958,
+   "image": "https://images.stopgame.ru/news/2026/12/17/eG2te1T.jpg",
+   "text": "Через месяц Titan Quest II покинет стадию раннего доступа и выйдет в полноценный релиз. В связи с этим сотрудники Grimlore Games подготовили новый видеоролик и рассказали, какой…"
+  },
+  {
+   "title": "Началась праздничная распродажа в честь 30-летия Battle.net",
+   "url": "https://www.noob-club.ru/index.php?topic=113029.0",
+   "source": "Noob Club",
+   "time": 1797530736,
+   "image": "https://images.noob-club.ru/news/2026/12/615/xa84dxmj7p.jpg",
+   "text": "Сегодня в честь 30-летия платформы Battle.net и грядущих рождественско-новогодних событий началась праздничная распродажа. С 17 декабря по 5 января множество игр, товаров и услуг…"
+  },
+  {
+   "title": "В Steam началась масштабная Зимняя распродажа с огромными скидками",
+   "url": "https://www.igromania.ru/news/170797/v-steam-nachalas-masshtabnaya-zimnyaya-rasprodazha-s-ogromnyimi-skidkami/",
+   "source": "Игромания",
+   "time": 1797530640,
+   "image": "https://newcdn.igromania.ru//r/4e094f8687c6911d6c4001b9de81339f/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/17/049cd98b-54ae-480f-a0eb-dd21455b76da.jpg",
+   "text": "В Steam началась масштабная Зимняя распродажа!"
+  },
+  {
+   "title": "Grand Theft Auto VI официально стала самой кассовой игрой поколения PlayStation 5 и Xbox Series X|S",
+   "url": "https://gamemag.ru/news/202599/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record",
+   "source": "GameMag",
+   "time": 1797530580,
+   "image": "https://gamemag.ru/images/cache/News/News202599/987c5075c8-1_450x350.webp",
+   "text": "Новинке Rockstar Games потребовалось всего десять дней, чтобы превзойти все остальные игры для PlayStation 5 и Xbox Series X|S."
+  },
   {
    "title": "Разработчики балетного слэшера TSAREVNA. Age of Tales показали основные локации игры",
    "url": "https://www.goha.ru/razrabotchiki-baletnogo-sleshera-tsarevna-age-of-tales-pokazali-osnovnye-lokacii-igry-dZ1pVn",
@@ -8,6 +160,14 @@
    "time": 1797530400,
    "image": "https://images.goha.ru/E:Bt/JP/HkIw9QPEL5.jpg",
    "text": "Студия WATT Studio представила новый трейлер игры TSAREVNA. Age of Tales, позволяющий подробнее взглянуть на ее локацииЧитать дальше →"
+  },
+  {
+   "title": "Bungie запустит бесплатное издание Marathon в марте 2027 года",
+   "url": "https://shazoo.ru/2026/12/17/195786/bungie-zapustit-besplatnoe-izdanie-marathon-v-marte-2027-goda",
+   "source": "Shazoo",
+   "time": 1797530400,
+   "image": "https://cdn.shazoo.ru/895570_1uIUc5G_hzrxy-3wqaa3gnw.jpeg",
+   "text": "Bungie анонсировала бесплатное стартовое издание Marathon, релиз которого запланирован на март 2027 года. Объявление прозвучало на следующий день после завершения \"недели открытой…"
   },
   {
    "title": "Геймплейная нелинейность и RDR2 как источник вдохновения — интервью с авторами «Ведьмака 4»",
@@ -88,14 +248,6 @@
    "time": 1797528000,
    "image": "https://cdn.shazoo.ru/895577_VS8UQ6e_jon-snow.jpg",
    "text": "Кит Харингтон снова допустил, что Джон Сноу может вернуться на экраны. В интервью The Times исполнитель одной из главных ролей в \"Игре престолов\" признался, что по-прежнему видит…"
-  },
-  {
-   "title": "Harumi: «В BETBOOM TEAM возможны замены! Скорее всего, это будет игрок из Nuclear TigeRES»",
-   "url": "https://cyber.sports.ru/cs/1117474885-harumi-v-betboom-team-vozmozhny-zameny-skoree-vsego-eto-budet-igrok-iz.html",
-   "source": "Sports Кибер",
-   "time": 1797527700,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/488/5/share/6290ad_no_text_300x300.jpg",
-   "text": "Ждешь Новый год? А он уже ЗДЕСЬ! Забери топовые призы и часть от 100 000 000 фрибетов Владислав «harumi» Радвилович заявил о возможных заменах в BETBOOM TEAM."
   },
   {
    "title": "Разработчики Palworld: Palfarm опубликовали новое видео с подробностями о проекте",
@@ -226,14 +378,6 @@
    "text": "На этой неделе во всех версиях World of Warcraft начался Зимний Покров. Этот праздник – не только повод для веселья, но еще и отличная возможность для заработка, если у вас…"
   },
   {
-   "title": "Клиент BETBOOM выиграл 15,5 млн рублей на ставке в финале мейджора в Сингапуре по CS",
-   "url": "https://cyber.sports.ru/betting/1117474802-klient-betboom-vyigral-15-5-mln-rublej-na-stavke-v-finale-mejdzhora-v-.html",
-   "source": "Sports Кибер",
-   "time": 1797522900,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/480/2/share/510a7c_no_text_300x300.jpg",
-   "text": "ЗДЕСЬ НОВЫЙ ГОД, а еще куча призов и 100 000 000 фрибетов! Букмекерская компания BETBOOM поделилась итогами PGL Singapore Major. Крупнейший выигрыш на турнире составил 15,5 млн…"
-  },
-  {
    "title": "Until Dawn 2 ушла на золото",
    "url": "https://stopgame.ru/newsdata/73941/until_dawn_2_ushla_na_zoloto",
    "source": "StopGame",
@@ -256,14 +400,6 @@
    "time": 1797522000,
    "image": "https://cdn.shazoo.ru/895531_I8bkGLP_ai.jpg",
    "text": "Американский программист Райли Уолц провёл необычный эксперимент: получил диплом колледжа, поручив почти всю учёбу ИИ-агенту. Об этом он рассказал в эссе для The New York Times.…"
-  },
-  {
-   "title": "Marvel задумывается о пересъемках новых «Мстителей» на фоне разгромных отзывов (инсайдер)",
-   "url": "https://cyber.sports.ru/cinema/1117474779-marvel-zadumyvaetsya-o-peresemkax-mstitelej-sudnyj-den-na-fone-razgrom.html",
-   "source": "Sports Кибер",
-   "time": 1797521700,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/477/9/share/23944b_no_text_300x300.jpg",
-   "text": "ЗДЕСЬ НОВЫЙ ГОД, а еще куча призов и 100 000 000 фрибетов! Студия Marvel рассматривает возможность экстренных пересъемок фильма «Мстители: Судный день», сообщает инсайдер под…"
   },
   {
    "title": "Балрог из \"Властелина колец\" образца 1916 года – фан-арт представил, что мог видеть Толкин в окопах Первой мировой",
@@ -506,14 +642,6 @@
    "text": "Студия Pearl Abyss 17 декабря 2026 года выпустила обновление 2.07.02 для приключенческого экшена в открытом мире Crimson Desert, сосредоточившись на переработке Королевской…"
   },
   {
-   "title": "В магазине физических товаров Blizzard появились новые товары по World of Warcraft",
-   "url": "https://www.noob-club.ru/index.php?topic=113021.0",
-   "source": "Noob Club",
-   "time": 1797517385,
-   "image": "https://images.noob-club.ru/news/2026/12/615/sx1qeatx8p.jpg",
-   "text": "На днях в магазине физических товаров Gear Blizzard случилось небольшое пополнение и в продаже появились футболки с \"винтажными\" иллюстрациями из старых комиксов по World of…"
-  },
-  {
    "title": "Мини-сезон соревновательного 6v6 с выбором ролей в Overwatch собрал около 15% игрового времени, а все форматы 6v6 в сумме превысили 30%",
    "url": "https://www.goha.ru/mini-sezon-sorevnovatelnogo-6v6-s-vyborom-rolej-v-overwatch-sobral-okolo-15-igrovogo-vremeni-a-vse-formaty-6v6-v-summe-prevysili-30-40L9Gk",
    "source": "GoHa",
@@ -536,14 +664,6 @@
    "time": 1797517140,
    "image": "https://gamemag.ru/images/cache/News/News202593/47c872edcc-1_450x350.webp",
    "text": "Судя по всему, загадочная игра может выйти в 2027 году."
-  },
-  {
-   "title": "«Мстители: Судный день» и «Дюна 3» выйдут 14 января 2027 года в России (Cinemaplex)",
-   "url": "https://cyber.sports.ru/cinema/1117474679-mstiteli-sudnyj-den-i-dyuna-3-vyjdet-14-yanvarya-2027-goda-v-rossii-ci.html",
-   "source": "Sports Кибер",
-   "time": 1797516900,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/467/9/share/7efc27_no_text_300x300.jpg",
-   "text": "Ждешь Новый год? А он уже ЗДЕСЬ! Забери топовые призы и часть от 100 000 000 фрибетов Показы «Дюны: Часть третья» и «Мстителей: Судный день» в российских кинотеатрах начнутся 14…"
   },
   {
    "title": "В No Rest for the Wicked началось открытое тестирование системы классов",
@@ -584,14 +704,6 @@
    "time": 1797515940,
    "image": "https://newcdn.igromania.ru//r/9d3cc9726a93bbdf8bcf15d9eb6c3bb5/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/17/8f788483-e4df-41d6-bef5-0bb10c4a8985.jpg",
    "text": "Until Dawn 2 ушла на золото, о чём сообщила студия Firesprite. Это значит, что началось производство дисков, а хоррор почти наверняка выйдет в срок — 28 января 2027 года…"
-  },
-  {
-   "title": "Срочные исправления Diablo IV – 16 декабря 2026 г.",
-   "url": "https://www.noob-club.ru/index.php?topic=113020.0",
-   "source": "Noob Club",
-   "time": 1797515906,
-   "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/dv/DVMWH9Y2QNBO1776729963204.png?imwidth=600",
-   "text": "Разработчики Diablo IV выпустили свежую порцию срочных исправлений к вышедшему недавно обновлению 3.3.1, убрав возможность обнаружения в добыче рун из \"Сезона инфернального…"
   },
   {
    "title": "Симулятор самой душевной профессии в мире Rideshare \"Stimulator\" выйдет 9 февраля 2027 года",
@@ -655,7 +767,7 @@
    "source": "GoHa",
    "time": 1797513589,
    "image": "https://images.goha.ru/E:Ca/E5/yYfMlHvto7.jpg",
-   "text": "Компания Blizzard Entertainment объявила о запуске правил «Хардкора» в MMORPG World of Warcraft: Forever — в режим заработает 4 февраля 2027 года, предоставляя игрокам всего одну…"
+   "text": "Компания Blizzard Entertainment объявила о запуске правил «Хардкора» в MMORPG World of Warcraft: Forever — режим заработает 4 февраля 2027 года, предоставляя игрокам всего одну…"
   },
   {
    "title": "Commandos: Origins – Deluxe Edition вышла на Switch 2",
@@ -664,14 +776,6 @@
    "time": 1797513396,
    "image": "https://images.goha.ru/E:DH/LW/GmJ7B7362K.jpg",
    "text": "Издатель H2 Interactive объявил тактический стелс-экшен Commandos: Origins – Deluxe Edition вышел на консоли Nintendo Switch 2.Читать дальше →"
-  },
-  {
-   "title": "Evelone: «На SLAY все видели очевидную накрутку. В 400 тысяч реального онлайна точно верим»",
-   "url": "https://cyber.sports.ru/streamers-twitch/1117474586-evelone.html",
-   "source": "Sports Кибер",
-   "time": 1797513300,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/458/6/share/1d492a_no_text_300x300.jpg",
-   "text": "Ждешь Новый год? А он уже ЗДЕСЬ! Забери топовые призы и часть от 100 000 000 фрибетов Вадим «Evelone» Козаков оценил онлайн премии SLAY на Twitch. Сообщение в чате:  «Все звезды…"
   },
   {
    "title": "Konami открыла предрегистрацию на мобильную версию RPG Suikoden STAR LEAP",
@@ -728,14 +832,6 @@
    "time": 1797512400,
    "image": "https://cdn.shazoo.ru/895514_UqziwhX_pirates-of-the-caribbean-063.jpg",
    "text": "Anna's Archive, одна из крупнейших пиратских библиотек в мире, объявила о прекращении работы. Владельцы ресурса лишились доступа к серверам и данным и считают, что причиной стали…"
-  },
-  {
-   "title": "«Мстители: Судный день» оценили на 44% «свежести» на Rotten Tomatoes. Это худший результат в истории Marvel",
-   "url": "https://cyber.sports.ru/cinema/1117472388-mstiteli-sudnyj-den-oczenili-na-50-svezhesti-na-rotten-tomatoes-eto-4-.html",
-   "source": "Sports Кибер",
-   "time": 1797511800,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/238/8/share/925f84_no_text_300x300.jpg",
-   "text": "[Обновлено 17.12 15:50]  Оценки фильма упали до 44% «свежести». Таким образом, «Судный день» официально стал худшим фильмом по оценкам в истории Marvel."
   },
   {
    "title": "Игрой 2026 года по версии PC Gamer стала кооперативная игра Big Walk",
@@ -816,14 +912,6 @@
    "time": 1797508800,
    "image": "https://cdn.shazoo.ru/895564_Ysr6WrR_gta-5.jpg",
    "text": "Разработчик под ником Transmet показал первую версию движка воды, который целиком заменяет стандартную воду в GTA V. Здесь есть реактивная физика, волны, на которых можно встать…"
-  },
-  {
-   "title": "«Жизнь короткая – 70-80 лет, кому-то 30 или 20 – ##### из-за любимого дела расстраиваться?» Речь Халли перед матчем Spirit – Furia в Сингапуре",
-   "url": "https://cyber.sports.ru/cs/1117474470-zhizn-korotkaya-70-80-let-komu-to-30-ili-20-iz-za-lyubimogo-dela-rasst.html",
-   "source": "Sports Кибер",
-   "time": 1797508740,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/447/0/share/4fcd61_no_text_300x300.jpg",
-   "text": "Ждешь Новый год? А он уже ЗДЕСЬ! Забери топовые призы и часть от 100 000 000 фрибетов  Во влог Spirit попала речь Сергея « Hally » Шаваева перед стартом матча Furia на мейджоре в…"
   },
   {
    "title": "Более 50 миллионов новых смартфонов в 2027 году получат память со старых гаджетов",
@@ -938,14 +1026,6 @@
    "text": "Кибербезопасность получила неожиданного союзника: исследователи выяснили, что продвинутые ИИ-модели можно отвлечь от взлома компьютерных систем с помощью видеоигр. Некоторые…"
   },
   {
-   "title": "Зендея победила в споре с Томом Холландом о том, чей костюм более неудобный: ее в «Дюне» или его в «Человеке-пауке»",
-   "url": "https://cyber.sports.ru/cinema/1117474391-zendeya-pobedila-v-spore-s-tomom-xollandom-o-tom-chej-kostyum-bolee-ne.html",
-   "source": "Sports Кибер",
-   "time": 1797505320,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/439/1/share/806ed8_no_text_300x300.jpg",
-   "text": "Ждешь Новый год? А он уже ЗДЕСЬ! Забери топовые призы и часть от 100 000 000 фрибетов Зендея  и  Том Холланд  спорили о том, чей костюм было тяжелее носить. По словам Зендеи, ее…"
-  },
-  {
    "title": "Соленый берег. Вышла новая короткометражка по Exodus",
    "url": "https://coop-land.ru/news/37504-solenyy-bereg-vyshla-novaya-korotkometrazhka-po-exodus.html",
    "source": "Coop-Land",
@@ -978,14 +1058,6 @@
    "text": "Изометрическая RPG Arcanum: Of Steamworks and Magick Obscura, вышедшая на ПК в 2001 году, обзавелась масштабным фанатским ремастером. Мод Arcanum Renaissance адаптирует классику…"
   },
   {
-   "title": "Google выплатит рекордный штраф в $1 млрд за включение Gemini детям без согласия родителей",
-   "url": "https://www.goha.ru/google-vyplatit-rekordnyj-shtraf-v-1-mlrd-za-vklyuchenie-gemini-detyam-bez-soglasiya-roditelej-dB0Gg7",
-   "source": "GoHa",
-   "time": 1797505099,
-   "image": "https://images.goha.ru/E:Co/ws/yCdW2mpTPw.jpg",
-   "text": "Федеральная торговая комиссия США (FTC) добилась от Google соглашения о выплате 1 млрд долларов из-за использования чат-бота Gemini детьми младше 13 лет без предварительного…"
-  },
-  {
    "title": "Создатель легендарной Myst Рэнд Миллер объявил об уходе на пенсию",
    "url": "https://www.igromania.ru/news/170783/sozdatel-legendarnoj-myst-rend-miller-obyavil-ob-uhode-na-pensiyu/",
    "source": "Игромания",
@@ -994,28 +1066,12 @@
    "text": "Ветеран игровой индустрии, разработчик легендарной Myst Рэнд Миллер объявил об уходе на пенсию спустя 40 лет работы. 67‑летний Миллер покинет пост генерального директора Cyan…"
   },
   {
-   "title": "ArcheAge Chronicles получила обновление с новой активностью «Удар молнии» и балансными правками",
-   "url": "https://www.goha.ru/archeage-chronicles-poluchila-obnovlenie-s-novoj-aktivnostyu-udar-molnii-i-balansnymi-pravkami-l9qZnN",
-   "source": "GoHa",
-   "time": 1797504944,
-   "image": "https://images.goha.ru/E:Cc/oQ/R5NLUoSwsf.jpg",
-   "text": "В ArcheAge Chronicles вышло обновление с новыми мировыми событиями, изменениями боевых навыков и многочисленными улучшениями качества жизни. Разработчики также исправили…"
-  },
-  {
    "title": "У Цири и Зайина в The Witcher 4 будет танцевальная сцена",
    "url": "https://shazoo.ru/2026/12/17/195743/u-ciri-i-zaiina-v-the-witcher-4-budet-tancevalnaia-scena",
    "source": "Shazoo",
    "time": 1797504000,
    "image": "https://cdn.shazoo.ru/895572_l5NtluS_3-5-scaled.jpeg",
    "text": "На днях вышло интервью с Сиарой Беркли и Трэвисом Фиммелом, которые сыграют Цири и Зайина в The Witcher 4. Актёры рассказали о своих персонажах и о том, как работали над ролями.…"
-  },
-  {
-   "title": "Mangekyou об игре в команде с Lizok_ssk: «Мид никогда не будет выигран. Дай бог, у нее будет 2 смерти на 10-й минуте»",
-   "url": "https://cyber.sports.ru/dota2/1117474356-mangekyou-ob-igre-v-komande-s-lizok-ssk-mid-nikogda-ne-budet-vyigran-d.html",
-   "source": "Sports Кибер",
-   "time": 1797503940,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/435/6/share/aecda4_no_text_300x300.jpg",
-   "text": "Ждешь Новый год? А он уже ЗДЕСЬ! Забери топовые призы и часть от 100 000 000 фрибетов Оффлейнер Марк « Mangekyou » Харламов прокомментировал попадание в команду стримерши…"
   },
   {
    "title": "Зрители массово сдают билеты на новых \"Мстителей\" после разгромных рецензий",
@@ -1042,14 +1098,6 @@
    "text": "Режиссёр фильма «Мстители: Доктор Дум» Джо Руссо обратился к зрителям на премьерном показе и заявил, что это небезопасная картина. «В 2018 году мы превратили половину вселенной…"
   },
   {
-   "title": "«Южный парк» вернется к прежнему названию. 10 новых серий выйдут в 2027 году",
-   "url": "https://cyber.sports.ru/cinema/1117474311-yuzhnyj-park-vernetsya-k-prezhnemu-nazvaniyu-10-novyx-serij-vyjdut-v-2.html",
-   "source": "Sports Кибер",
-   "time": 1797502740,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/431/1/share/8baffd_no_text_300x300.jpg",
-   "text": "« Южный парк » вернется к прежнему названию и выпустит 10 новых серий в 2027 году. В этом году мультсериал «Южный парк» переименовался в «Южную Америку» в ответ на череду…"
-  },
-  {
    "title": "Переиздание Gungrave G.O.R.E стартует 25 марта",
    "url": "https://stopgame.ru/newsdata/73934/pereizdanie_gungrave_gore_startuet_25_marta",
    "source": "StopGame",
@@ -1064,14 +1112,6 @@
    "time": 1797501600,
    "image": "https://cdn.shazoo.ru/895523_zogINCf_ai.jpg",
    "text": "С релиза GPT-6.3 Astra прошла всего неделя, а улучшенное компьютерное зрение новой модели OpenAI уже вызвало вопросы о приватности и безопасности пользователей. В сети разошлось…"
-  },
-  {
-   "title": "«Я что-то не так сделал». Magixx собрал невкусный бутерброд во время мейджора в Сингапуре",
-   "url": "https://cyber.sports.ru/cs/1117474277-ya-chto-to-ne-tak-sdelal-magixx-prigotovil-nevkusnyj-buterbrod-vo-vrem.html",
-   "source": "Sports Кибер",
-   "time": 1797500940,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/427/7/share/3844c8_no_text_300x300.jpg",
-   "text": "Ждешь Новый год? А он уже ЗДЕСЬ! Забери топовые призы и часть от 100 000 000 фрибетов Борис « Magixx » Воробьев самостоятельно сделал бутерброд с творожным сыром и красной рыбой в…"
   },
   {
    "title": "Мультсериал «Южный Парк» вновь меняет название — он вернётся в 2027 году с новыми эпизодами",
@@ -1122,14 +1162,6 @@
    "text": "Не все зрители фильма \"Мстители: Судный день\" смогут увидеть сцену после титров. Представитель Disney подтвердил IGN, что дополнительный эпизод покажут только на сеансах в залах с…"
   },
   {
-   "title": "NS: «Лично я считаю комментатора Маелшторма в сотню раз лучше, чем комментатора Рамзеса, но Рамзес дает аудитории ровно то, что ей надо»",
-   "url": "https://cyber.sports.ru/dota2/1117474206-ns.html",
-   "source": "Sports Кибер",
-   "time": 1797499140,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/420/6/share/9c569e_no_text_300x300.jpg",
-   "text": "Ярослав « NS » Кузнецов прокомментировал перепалку Романа « Ramzes666 » Кушнарева и Владимира « Maelstorm » Кузьминова. «Легкий биф между Маелштормом и Рамзесом – это классика…"
-  },
-  {
    "title": "Период тестирования системы классов в No Rest for the Wicked продлили по просьбам игроков",
    "url": "https://www.igromania.ru/news/170779/period-testirovaniya-sistemyi-klassov-v-no-rest-for-the-wicked-prodlili-po-prosbam-igrokov/",
    "source": "Игромания",
@@ -1154,14 +1186,6 @@
    "text": "Netflix представила на The Game Awards 2026 анимационную антологию Cyberpunk: Night City Stories. В одном из эпизодов зрители снова встретят Джонни Сильверхенда в исполнении Киану…"
   },
   {
-   "title": "Рамзес о критике от Маелшторма: «Лучше на трансляции слушать 3k птс чела, без негатива. Как я рад, что больше не буду смотреть Paragon»",
-   "url": "https://cyber.sports.ru/dota2/1117474192-ramzes-o-kritike-ot-maelshtorma-luchshe-na-translyaczii-slushat-3k-pts.html",
-   "source": "Sports Кибер",
-   "time": 1797497880,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/419/2/share/ccd1ad_no_text_300x300.jpg",
-   "text": "ЗДЕСЬ НОВЫЙ ГОД, а еще куча призов и 100 000 000 фрибетов! Роман «Ramzes666» Кушнарев выпустил серию постов в своем телеграм-канале, где ответил на  критику  Владимира «Maelstorm»…"
-  },
-  {
    "title": "ГЛАВНЫЕ ФИЛЬМЫ 2027 ГОДА. ЧАСТЬ I",
    "url": "https://gamemag.ru/specials/202568/glavnye-filmy-2027-chast-1",
    "source": "GameMag",
@@ -1176,30 +1200,6 @@
    "time": 1797497220,
    "image": "https://newcdn.igromania.ru//r/9f42c1330b4b0c655aa64b82006bc664/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/17/fefbf936-0faa-4a5e-8ddf-3201ccbe4fe5.jpg",
    "text": "Remedy Entertainment может тизерить дополнительный контент для Control Resonant. К такому выводу пришли фанаты серии, обратив внимание на свежие посты в соцсетях."
-  },
-  {
-   "title": "Мэтью Льюис из \"Гарри Поттера\" рассказал о роли в The Witcher 4 и выборе для Геральта",
-   "url": "https://shazoo.ru/2026/12/17/195742/metiu-liuis-iz-garri-pottera-rasskazal-o-roli-v-the-witcher-4-i-vybral-iennifer",
-   "source": "Shazoo",
-   "time": 1797496800,
-   "image": "https://cdn.shazoo.ru/895490_L1vvrkF_the-witcher-4-matthew-lewis-kovirin-genc-krali-tankred-thyssen-1920-1080.jpg",
-   "text": "В трейлере The Witcher 4 показали Мэтью Льюиса, известного по роли в \"Гарри Поттере\". Для актёра это первая работа в видеоиграх – он исполняет роль короля Танкреда, при этом не…"
-  },
-  {
-   "title": "Разработчики «Ведьмака 4» заявили, что у них свой канон, в котором развиваются ведьмачьи школы",
-   "url": "https://www.igromania.ru/news/170776/razrabotchiki-vedmaka-4-zayavili-chto-u-nih-svoj-kanon-v-kotorom-razvivayutsya-vedmachi-shkolyi/",
-   "source": "Игромания",
-   "time": 1797496200,
-   "image": "https://newcdn.igromania.ru//r/6e2e15ca56a00229575a07cdedc7c3f2/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/17/3c46cc56-7625-464a-b2e8-c03c8d2eb4ef.jpeg",
-   "text": "Геймдиректор игры «Ведьмак 4» Себастьян Калемба рассказал, почему студия развивает концепцию ведьмачьих школ, хотя автор книг Анджей Сапковский отказался от этого."
-  },
-  {
-   "title": "Русскоязычный игрок Path of Exile 2 гриндил 92 часа и добровольно удалил персонажа 100 уровня ради буста всех игроков",
-   "url": "https://shazoo.ru/2026/12/17/195771/russkoiazycnyi-igrok-path-of-exile-2-grindil-92-casa-i-dobrovolno-udalil-personaza-100-urovnia-radi-busta-vsex-igrokov",
-   "source": "Shazoo",
-   "time": 1797496200,
-   "image": "https://cdn.shazoo.ru/895555_brx8QUB_resurrectwo.jpg",
-   "text": "На прошлой неделе вышла полноценная версия 1.0 Path of Exile 2, и самые упорные игроки тут же начали гонку до 100 уровня. Большинство спокойно проходило кампанию и изучало…"
   }
  ]
 }
