@@ -1,6 +1,62 @@
 {
- "updated": 1797572095,
+ "updated": 1797576215,
  "items": [
+  {
+   "title": "Создательница Crusader Kings и Europa Universalis якобы ставит «ИИ-ультиматум» своим сотрудникам",
+   "url": "https://www.igromania.ru/news/170806/sozdatelnitsa-crusader-kings-i-europa-universalis-yakobyi-stavit-ii-ultimatum-svoim-sotrudnikam/",
+   "source": "Игромания",
+   "time": 1797576045,
+   "image": "https://newcdn.igromania.ru//r/fdeec37c46c547780f3c478f05d22550/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/18/4736b19d-b366-4fed-a51a-317cf8e34db4.jpg",
+   "text": "По данным СМИ, руководство Paradox Interactive делает использование ИИ обязательным для всех сотрудников. Кто откажется следовать новым правилам — того ждут определённые…"
+  },
+  {
+   "title": "Мужчина нашёл золотое кольцо XVII века, и интернет сразу вспомнил \"Властелина колец\"",
+   "url": "https://shazoo.ru/2026/12/18/195803/muzcina-nasel-zolotoe-kolco-xvii-veka-i-internet-srazu-vspomnil-vlastelina-kolec",
+   "source": "Shazoo",
+   "time": 1797573600,
+   "image": "https://cdn.shazoo.ru/895601_J5tuXls_ring.jpg",
+   "text": "На британском острове Гернси мужчина нашёл во время прогулки золотое кольцо, которому, возможно, почти 400 лет. Находка быстро разлетелась по соцсетям, и пользователи дружно…"
+  },
+  {
+   "title": "Йоко Таро и как менялся его взгляд на ИИ с годами",
+   "url": "https://www.goha.ru/joko-taro-i-kak-menyalsya-ego-vzglyad-na-ii-s-godami-xgoXOq",
+   "source": "GoHa",
+   "time": 1797573300,
+   "image": "https://images.goha.ru/E:Nj/Sp/8LS4fWp9yU.jpg",
+   "text": "Создатель серий NieR и Drakengard, Йоко Таро, недавно опубликовал в своем личном аккаунте в соцсети X «хронологию» того, как с годами менялись его взгляды на искусственный…"
+  },
+  {
+   "title": "HoMM: Olden Era получила последнее крупное обновление в 2026 году",
+   "url": "https://stopgame.ru/newsdata/73952/homm_olden_era_poluchila_poslednee_krupnoe_obnovlenie_v_2026_godu",
+   "source": "StopGame",
+   "time": 1797572795,
+   "image": "https://images.stopgame.ru/news/2026/12/18/CIFz2i_.jpg",
+   "text": "Под конец 2026 года команда Unfrozen порадовала аудиторию Heroes of Might and Magic: Olden Era очередным глобальным обновлением контента, которому посвятили 10-минутный ролик.… […]"
+  },
+  {
+   "title": "Побочками в «Ведьмаке 4» занимается отдельная команда — CDPR вдохновилась Red Dead Redemption 2",
+   "url": "https://www.igromania.ru/news/170805/pobochkami-v-vedmake-4-zanimaetsya-otdelnaya-komanda-cdpr-vdohnovilas-red-dead-redemption-2/",
+   "source": "Игромания",
+   "time": 1797572514,
+   "image": "https://newcdn.igromania.ru//r/72474ad177529857a68ddcd1d7714f1f/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/18/f124ef0f-7e4d-449c-9ef9-c1ba24cad685.jpg",
+   "text": "CD Projekt Red сформировала отдельную команду для создания побочных активностей в «Ведьмак 4». Дополнительный контент хотят сделать таким же увлекательными и значимыми, как…"
+  },
+  {
+   "title": "Кабель питания RTX 5090 расплавился и намертво вплавился в блок питания Corsair AX1600i",
+   "url": "https://shazoo.ru/2026/12/18/195772/kabel-pitaniia-rtx-5090-rasplavilsia-i-namertvo-vplavilsia-v-blok-pitaniia-corsair-ax1600i",
+   "source": "Shazoo",
+   "time": 1797571800,
+   "image": "https://cdn.shazoo.ru/895597_6u1gYvE_nvidia.jpg",
+   "text": "Проблема с плавлением разъемов 12VHPWR у RTX 5090 известна давно. Обычно страдает 16-контактный разъем на самой видеокарте, но в этот раз все вышло наоборот. Флагман NVIDIA…"
+  },
+  {
+   "title": "Авторы Lords of the Fallen II поведали о новой системе агрессии",
+   "url": "https://stopgame.ru/newsdata/73951/avtory_lords_of_the_fallen_ii_povedali_o_novoy_sisteme_agressii",
+   "source": "StopGame",
+   "time": 1797570660,
+   "image": "https://images.stopgame.ru/news/2026/12/18/eT4vlVL.jpg",
+   "text": "Польская студия CI Games опубликовала новый трейлер и двенадцатый видеодневник разработки Lords of the Fallen II. В центр внимания свежих роликов попал усовершенствованный игровой…"
+  },
   {
    "title": "Outlast вновь пытаются экранизировать — со сценаристом игр и ​продюсером фильма Resident Evil",
    "url": "https://www.igromania.ru/news/170804/outlast-vnov-pyitayutsya-ekranizirovat-so-stsenaristom-igr-i-prodyuserom-filma-resident-evil/",
@@ -29,7 +85,7 @@
    "title": "Демо Ace Combat 8: Wings of Theve﻿ уже доступно на PC и консолях с прохождением кампании до 4 миссии",
    "url": "https://www.igromania.ru/news/170803/demo-ace-combat-8-wings-of-theve-uzhe-dostupno-na-pc-i-konsolyah-s-prohozhdeniem-kampanii-do-4-missii/",
    "source": "Игромания",
-   "time": 1797567688,
+   "time": 1797567660,
    "image": "https://newcdn.igromania.ru//r/b181d2686acb2983185f454a37598506/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/18/105578ea-0c4d-4761-a411-4a8db28b0630.jpg",
    "text": "Bandai Namco выпустила демоверсию своего аркадного авиасимулятора Ace Combat 8: Wings of Theve. Она доступна на PC, PS5 и Xbox Series и предлагает пройти начало кампании до 4-й…"
   },
@@ -63,13 +119,13 @@
    "source": "Игромания",
    "time": 1797566220,
    "image": "https://newcdn.igromania.ru//r/623cac6a7e184a480a20075c5a2e3810/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/18/4f8332bc-70be-48fc-be2e-c82d5d573137.jpg",
-   "text": "NetherRealm Studios вернётся с новыми подробностями о Injustice 3 в январе 2027 года. Вероятно, нас ждёт презентация геймплея."
+   "text": "NetherRealm Studios вернётся с новыми подробностями об Injustice 3 в январе 2027 года. Вероятно, нас ждёт презентация геймплея."
   },
   {
    "title": "Новый экшен Stranger Than Heaven создателей Yakuza получил демоверсию на PS5 и Xbox Series",
    "url": "https://www.igromania.ru/news/170801/novyij-ekshen-stranger-than-heaven-sozdatelej-yakuza-poluchil-demoversiyu-na-ps5-i-xbox-series/",
    "source": "Игромания",
-   "time": 1797564769,
+   "time": 1797564720,
    "image": "https://newcdn.igromania.ru//r/fdc255088615d2fcd95a6615cba67705/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/18/e81a92bb-b2ef-48b3-8966-b73d23baf74e.jpg",
    "text": "RGG Studio выпустила демоверсию Stranger Than Heaven на консолях PS5 и Xbox Series. На PC она станет доступна 15 января 2027 года."
   },
@@ -1090,14 +1146,6 @@
    "text": "Как и было обещано, сегодня сотрудники Moon Studios запустили открытое бета-тестирование системы классов, которая появится в No Rest for the Wicked весной с релизом версии 1.0.……"
   },
   {
-   "title": "В Valor Mortis сыграло более 1 000 000 человек",
-   "url": "https://www.goha.ru/v-valor-mortis-sygralo-bolee-1-000-000-chelovek-lMo3wW",
-   "source": "GoHa",
-   "time": 1797516000,
-   "image": "https://images.goha.ru/E:Bt/GX/ynQHZCwEEy.jpg",
-   "text": "Польская студия One More Level (авторы дилогии Ghostrunner) совместно с издательством Lyrical Games объявила, что мрачный соулслайк от первого лица Valor Mortis преодолел отметку…"
-  },
-  {
    "title": "«Идеальное попадание в образ»: Создатели «Ведьмака 4» рассказали о сотрудничестве с Леди Гагой",
    "url": "https://gamemag.ru/news/202592/the-witcher-4-director-why-lady-gaga-perfect-fit-aurelia",
    "source": "GameMag",
@@ -1152,54 +1200,6 @@
    "time": 1797513600,
    "image": "https://cdn.shazoo.ru/895524_KWAdSh5_ray-tracing.jpg",
    "text": "Моддер BigYig показал первые кадры своего мода с полноценной трассировкой пути для Elden Ring. По качеству освещения работа заметно опережает все прошлые попытки улучшить графику…"
-  },
-  {
-   "title": "Лучшие новинки Steam за ноябрь: Football Manager 27, ремастер Shrek 2, DLC к Euro Truck Simulator 2…",
-   "url": "https://stopgame.ru/newsdata/73937/luchshie_novinki_steam_za_noyabr_football_manager_27_remaster_shrek_2_dlc_k_euro_truck_simulator_2",
-   "source": "StopGame",
-   "time": 1797512794,
-   "image": "https://images.stopgame.ru/news/2026/12/17/iaE14f_.jpg",
-   "text": "В ноябре на ПК практически не вышло каких-то громких релизов от известных студий — из-за Grand Theft Auto VI разработчики и издатели решили релизнуть свои тайтлы в любое другое…"
-  },
-  {
-   "title": "Крупнейшая пиратская библиотека в мире Anna's Archive закрывается после потери серверов и данных",
-   "url": "https://shazoo.ru/2026/12/17/195757/krupneisaia-piratskaia-biblioteka-v-mire-annas-archive-zakryvaetsia-posle-poteri-serverov-i-dannyx",
-   "source": "Shazoo",
-   "time": 1797512400,
-   "image": "https://cdn.shazoo.ru/895514_UqziwhX_pirates-of-the-caribbean-063.jpg",
-   "text": "Anna's Archive, одна из крупнейших пиратских библиотек в мире, объявила о прекращении работы. Владельцы ресурса лишились доступа к серверам и данным и считают, что причиной стали…"
-  },
-  {
-   "title": "Глава Nvidia Дженсен Хуанг, по данным NYT, признался Конгрессу в новых романах с иностранками",
-   "url": "https://shazoo.ru/2026/12/17/195754/glava-nvidia-dzensen-xuang-po-dannym-nyt-priznalsia-kongressu-v-novyx-romanax-s-inostrankami",
-   "source": "Shazoo",
-   "time": 1797511200,
-   "image": "https://cdn.shazoo.ru/895535_2cwAJ8N_jensen.jpg",
-   "text": "Глава Nvidia Дженсен Хуанг, судя по всему, раскрывает всё новые подробности личной жизни, о которых раньше не сообщал. Эти признания прозвучали через несколько недель после того,…"
-  },
-  {
-   "title": "Киану Ривз рассказал о Джонни Сильверхенде из антологии Night City Stories",
-   "url": "https://www.igromania.ru/news/170786/kianu-rivz-rasskazal-o-dzhonni-silverhende-iz-antologii-night-city-stories/",
-   "source": "Игромания",
-   "time": 1797510600,
-   "image": "https://newcdn.igromania.ru//r/286ff6701b8c3b5c8a0c997c2243c7e0/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/17/dfa5bd85-438d-4266-ae32-7879f2d432c0.jpeg",
-   "text": "Киану Ривз рассказал о работе над антологией Night City Stories и о том, чем версия Джонни Сильверхенда из анимационного сериала отличается от героя в Cyberpunk 2077."
-  },
-  {
-   "title": "Авторы Persona 4 Revival поделились системными требованиями",
-   "url": "https://stopgame.ru/newsdata/73936/avtory_persona_4_revival_podelilis_sistemnymi_trebovaniyami",
-   "source": "StopGame",
-   "time": 1797510019,
-   "image": "https://images.stopgame.ru/news/2026/12/17/bIYtnBvTZ.jpg",
-   "text": "В Steam появились системные требования Persona 4 Revival, но пока только минимальные и рекомендуемые. Скорее всего, ближе к релизу команда Atlus опубликует более развёрнутую…"
-  },
-  {
-   "title": "Одна угнанная фура вывела полицию Калифорнии на краденые чипы NVIDIA стоимостью 200 миллионов долларов",
-   "url": "https://shazoo.ru/2026/12/17/195770/odna-ugnannaia-fura-vyvela-policiiu-kalifornii-na-kradenye-cipy-nvidia-stoimostiu-200-millionov-dollarov",
-   "source": "Shazoo",
-   "time": 1797510000,
-   "image": "https://cdn.shazoo.ru/895558_zGSmjuw_ai-gpu.jpg",
-   "text": "Полиция Калифорнии вернула похищенные чипы NVIDIA на сумму около 200 миллионов долларов. Все началось с сообщения об угоне одного грузовика, а закончилось находкой еще двух…"
   }
  ]
 }
