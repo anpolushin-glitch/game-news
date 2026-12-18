@@ -1,6 +1,102 @@
 {
- "updated": 1797609918,
+ "updated": 1797613497,
  "items": [
+  {
+   "title": "В Soulframe стартовал зимний ивент «A Thawtide Most Fowl» — добавлены процедурный снегопад, плащи и новая фауна",
+   "url": "https://www.goha.ru/v-soulframe-startoval-zimnij-ivent-a-thawtide-most-fowl-dobavleny-procedurnyj-snegopad-plashhi-i-novaya-fauna-lMo3OD",
+   "source": "GoHa",
+   "time": 1797613200,
+   "image": "https://images.goha.ru/E:NG/Ro/Tb1k4V2wK3.jpg",
+   "text": "Для фэнтезийного экшена Soulframe вышло сезонное обновление Preludes 17.5, получившее подзаголовок A Thawtide Most Fowl, которое вновь открывает зимний фестиваль Thawtide и…"
+  },
+  {
+   "title": "Старые игры, у которых боевая система лучше, чем в современных",
+   "url": "https://coop-land.ru/helpguides/top/37438-starye-igry-u-kotoryh-boevaya-sistema-luchshe-chem-v-sovremennyh.html",
+   "source": "Coop-Land",
+   "time": 1797612769,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1796890357_m.jpg",
+   "text": "Некоторые из представленных проектов по уровню проработки боевой системы способны дать фору многим современным экшенам."
+  },
+  {
+   "title": "60 миллионов деревьев с трассировкой путей NVIDIA выложила в открытый доступ демо RTX Mega Geometry с трассировкой пути",
+   "url": "https://www.goha.ru/60-millionov-derevev-s-trassirovkoj-putej-nvidia-vylozhila-v-otkrytyj-dostup-demo-rtx-mega-geometry-s-trassirovkoj-puti-dDm9Dw",
+   "source": "GoHa",
+   "time": 1797612181,
+   "image": "https://images.goha.ru/E:Ca/DS/HvyQcG4zb1.jpg",
+   "text": "Компания NVIDIA опубликовала на GitHub исходный код (под лицензией Apache 2.0) демонстрационной сцены dx12_forest_ray_tracing (и ее аналога для Vulkan), созданной для наглядного…"
+  },
+  {
+   "title": "Фильму по The Legend of Zelda посвятят Nintendo Direct на следующей неделе",
+   "url": "https://www.igromania.ru/news/170816/filmu-po-the-legend-of-zelda-posvyatyat-nintendo-direct-na-sleduyuschej-nedele/",
+   "source": "Игромания",
+   "time": 1797612008,
+   "image": "https://newcdn.igromania.ru//r/57b529c3efcc14be3ab8651f62e946fd/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/18/81628ca5-a942-4724-a6c7-ff5418e0ad5a.jpg",
+   "text": "Компания Nintendo анонсировала новую трансляцию Nintendo Direct — на этот раз посвящённую готовящейся экранизации The Legend of Zelda. «Директ» состоится 22 декабря в 17:00 МСК."
+  },
+  {
+   "title": "Финальный трейлер \"Джуманджи: Великий побег\" с Дуэйном Джонсоном и Карен Гиллан",
+   "url": "https://shazoo.ru/2026/12/18/195816/dzumandzi-velikii-pobeg",
+   "source": "Shazoo",
+   "time": 1797612000,
+   "image": "https://cdn.shazoo.ru/895629_2wEy1TG_videoframe-56856.jpg",
+   "text": "Sony Pictures выпустила финальный трейлер фильма \"Джуманджи: Великий побег\". В ролике показали больше экшена как в реальном мире, так и внутри видеоигры Джуманджи. Сюжет…"
+  },
+  {
+   "title": "Джеймс Бонд с нами надолго: Сиквел 007 First Light официально находится в разработке",
+   "url": "https://gamemag.ru/news/202618/007-first-light-is-officially-getting-a-sequel",
+   "source": "GameMag",
+   "time": 1797611940,
+   "image": "https://gamemag.ru/images/cache/News/News202618/1d916f76ec-1_450x350.webp",
+   "text": "Самая быстропродаваемая игра студии IO Interactive получит продолжение."
+  },
+  {
+   "title": "Третий сезон «Монолога фармацевта» продолжится 2 апреля 2027 года, есть тизер",
+   "url": "https://www.goha.ru/tretij-sezon-monologa-farmacevta-prodolzhitsya-2-aprelya-2027-goda-est-tizer-4VepXo",
+   "source": "GoHa",
+   "time": 1797611116,
+   "image": "https://images.goha.ru/E:D5/sD/LVWxTfTfUY.jpg",
+   "text": "После дюжины эпизодов третьего сезона «Монолог фармацевта» ушел на перерыв: вернется на экраны медицинский детектив теперь 2 апреля 2027 года, в загашнике еще двенадцать серий.…"
+  },
+  {
+   "title": "Новая утилита урезает телеметрию NVIDIA и бережёт ресурс SSD без переустановки драйверов",
+   "url": "https://shazoo.ru/2026/12/18/195812/novaia-utilita-urezaet-telemetriiu-nvidia-i-berezet-resurs-ssd-bez-pereustanovki-draiverov",
+   "source": "Shazoo",
+   "time": 1797610800,
+   "image": "https://cdn.shazoo.ru/895668_CHzF5tr_ssd.jpg",
+   "text": "На фоне дефицита памяти SSD заметно подорожали, и лишний износ накопителя теперь обходится владельцам ПК дороже обычного. Особенно обидно, когда ресурс диска съедает фоновое ПО,…"
+  },
+  {
+   "title": "Спустя два года обновлений драйверов NVIDIA выяснилось, что обновления для RTX 50 пользы не несут",
+   "url": "https://www.goha.ru/spustya-dva-goda-obnovlenij-drajverov-nvidia-vyyasnilos-chto-obnovleniya-dlya-rtx-50-polzy-ne-nesut-dZ1p6L",
+   "source": "GoHa",
+   "time": 1797610797,
+   "image": "https://images.goha.ru/E:Cr/Jx/sEf0KW4Cx5.jpg",
+   "text": "Издание ComputerBase выпустило масштабный сравнительный тест драйверов для видеокарты NVIDIA GeForce RTX 5070 Ti, охвативший почти два года с момента запуска архитектуры Blackwell…"
+  },
+  {
+   "title": "От «голубых» другого и не ждали: вся платина PlayStation Blog Game of the Year Awards 2026 у GTA 6",
+   "url": "https://www.goha.ru/ot-golubyh-drugogo-i-ne-zhdali-vsya-platina-playstation-blog-game-of-the-year-awards-2026-u-gta-6-48085N",
+   "source": "GoHa",
+   "time": 1797610489,
+   "image": "https://images.goha.ru/E:Be/l3/lTcLQt12UX.jpg",
+   "text": "Sony подвела итоги пользовательского голосования и огласила победителей PlayStation Blog Game of the Year Awards 2026. Вышло так же уныло, как и на недавней The Game Awards…"
+  },
+  {
+   "title": "Симулятор управления рестораном PlateUp! стал новой бесплатной игрой в Epic Games Store",
+   "url": "https://www.igromania.ru/news/170815/simulyator-upravleniya-restoranom-plateup-stal-novoj-besplatnoj-igroj-v-epic-games-store/",
+   "source": "Игромания",
+   "time": 1797610261,
+   "image": "https://newcdn.igromania.ru//r/30eff5e2689df9d7f1d3b1de424cd773/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/18/445dadec-b76b-45e9-99f9-628bb89df18e.jpg",
+   "text": "В Epic Games Store началась очередная раздача бесплатной игры. На этот раз в течение суток позволяют забрать симулятор PlateUp!."
+  },
+  {
+   "title": "Warner Bros. снимет свою «Атаку на титанов» с режиссером «Мира юрского периода: Павшее королевство»",
+   "url": "https://www.goha.ru/warner-bros-snimet-svoyu-ataku-na-titanov-s-rezhisserom-mira-yurskogo-perioda-pavshee-korolevstvo-dJ0pOa",
+   "source": "GoHa",
+   "time": 1797610020,
+   "image": "https://images.goha.ru/E:Mq/Pe/5kOVCSUNTl.jpg",
+   "text": "Warner Bros. опять начала телодвижения в сторону съемок игровой «Атаки на титанов»: фильм снимет Хуан Антонио Байона, режиссер «Мира юрского периода: Павшее королевство».Читать…"
+  },
   {
    "title": "IO Interactive готовит сиквел 007 First Light",
    "url": "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light",
@@ -8,6 +104,14 @@
    "time": 1797609606,
    "image": "https://images.stopgame.ru/news/2026/12/18/SMuN2XIW.jpg",
    "text": "IO Interactive при поддержке Amazon MGM Studios объявила, что экшен-адвенчура 007 First Light обзаведётся продолжением. IOI снова выступит издателем и разработчиком игры.… […]"
+  },
+  {
+   "title": "IO Interactive анонсировала сиквел 007 First Light, Amazon не будет издателем",
+   "url": "https://shazoo.ru/2026/12/18/195868/io-interactive-anonsirovala-sikvel-007-first-light-amazon-ne-budet-izdatelem",
+   "source": "Shazoo",
+   "time": 1797609600,
+   "image": "https://cdn.shazoo.ru/895751_1cXeiv7_huubfsqxmaa6fbt.jpeg",
+   "text": "IO Interactive и Amazon MGM Studios анонсировали сиквел 007 First Light. Разработка уже идёт. Продолжение возьмёт за основу то, что понравилось игрокам в первом приключении…"
   },
   {
    "title": "C Дикого Короля на Вершине Хиджала можно получить Серого ездового лося друида",
@@ -714,46 +818,6 @@
    "text": "В программу сохранения игр GOG (GOG Preservation Program) добавили ещё более 20 игр."
   },
   {
-   "title": "Хардкор в World of Warcraft: Forever стартует 4 февраля 2027 года: игроки боятся гиперспавна и переключений слоев посреди боя",
-   "url": "https://www.goha.ru/hardkor-v-world-of-warcraft-forever-startuet-4-fevralya-2027-goda-igroki-boyatsya-giperspavna-i-pereklyuchenij-sloev-posredi-boya-lrVWzG",
-   "source": "GoHa",
-   "time": 1797583972,
-   "image": "https://images.goha.ru/E:Cr/Jt/nj5NJYOJwZ.jpg",
-   "text": "Blizzard официально назвала дату запуска хардкорного режима с перманентной смертью для World of Warcraft: Forever: глобальный старт назначен на 4 февраля 2027 года, а опробовать…"
-  },
-  {
-   "title": "Официально: у «Ведьмака 3» не существует каноничной концовки, даже та, где Цири стала ведьмачкой, не относится к «Ведьмаку 4» напрямую",
-   "url": "https://www.goha.ru/oficialno-u-vedmaka-3-ne-sushhestvuet-kanonichnoj-koncovki-dazhe-ta-gde-ciri-stala-vedmachkoj-ne-otnositsya-k-vedmaku-4-napryamuyu-dYzp6J",
-   "source": "GoHa",
-   "time": 1797583758,
-   "image": "https://images.goha.ru/E:NJ/GB/RFnyz0TFPr.jpg",
-   "text": "Разработчики The Witcher 4 не собираются просто вычеркнуть альтернативные концовки The Witcher 3: Wild Hunt, несмотря на то что главная героиня новой истории Цири выходит на путь…"
-  },
-  {
-   "title": "Спойлеры: в «Мстителях: Судный день» показали сразу две сцены после титров",
-   "url": "https://www.goha.ru/spojlery-v-mstitelyah-sudnyj-den-pokazali-srazu-dve-sceny-posle-titrov-dB0GMZ",
-   "source": "GoHa",
-   "time": 1797583621,
-   "image": "https://images.goha.ru/E:MZ/UN/wBgrmFWSzH.jpg",
-   "text": "В кинокомиксе «Мстители: Судный день» (внимание: дальше спойлеры!) зрителей ждут сцены после титров, причем их количество зависит от формата показа — на сеансах Infinity Vision…"
-  },
-  {
-   "title": "Fortnite дала GTA 6 больше всего игроков, но именно Minecraft потеряла их сильнее всего — 53% полного оттока",
-   "url": "https://www.goha.ru/fortnite-dala-gta-6-bolshe-vsego-igrokov-no-imenno-minecraft-poteryala-ih-silnee-vsego-53-polnogo-ottoka-l9qZ0e",
-   "source": "GoHa",
-   "time": 1797583395,
-   "image": "https://images.goha.ru/E:BS/zi/ueXQUSYmrM.jpg",
-   "text": "Аналитическое агентство Ampere Analysis изучило миграцию аудитории на старте Grand Theft Auto 6 в ноябре 2026 года и показало, что самый массовый приток игроков не всегда…"
-  },
-  {
-   "title": "Рекордный ноябрь в США: GTA 6 и ремейк The Legend of Zelda: Ocarina of Time подняли траты на игры на 31% — до $7,14 миллиарда",
-   "url": "https://www.goha.ru/rekordnyj-noyabr-v-ssha-gta-6-i-remejk-the-legend-of-zelda-ocarina-of-time-podnyali-traty-na-igry-na-31-do-714-milliarda-4Aw1My",
-   "source": "GoHa",
-   "time": 1797583283,
-   "image": "https://images.goha.ru/E:N2/Hy/u2hd20dooq.jpg",
-   "text": "Американский игровой рынок в ноябре 2026 года переписал историю: благодаря релизу Grand Theft Auto 6 (19 ноября) и ремейку The Legend of Zelda: Ocarina of Time (5 ноября)…"
-  },
-  {
    "title": "Медицинскую видеокарту за 80 долларов заставили запускать Fortnite и Battlefield 6",
    "url": "https://shazoo.ru/2026/12/18/195811/medicinskuiu-videokartu-za-80-dollarov-zastavili-zapuskat-fortnite-i-battlefield-6",
    "source": "Shazoo",
@@ -784,14 +848,6 @@
    "time": 1797582542,
    "image": "https://images.stopgame.ru/news/2026/12/18/mIzVYxtD1.jpg",
    "text": "INCOMING MESSAGE: The Resistance needs you. Transmissions resume…January 2027. #INJ3 pic.twitter.com/9ytdDMuQCb… […]"
-  },
-  {
-   "title": "Зимняя распродажа Steam 2026 стартовала: скидки продлятся до 4 января 2027 года",
-   "url": "https://www.goha.ru/zimnyaya-rasprodazha-steam-2026-startovala-skidki-prodlyatsya-do-4-yanvarya-2027-goda-lGZrOP",
-   "source": "GoHa",
-   "time": 1797582534,
-   "image": "https://images.goha.ru/E:BE/UN/IE6piiZgFO.jpg",
-   "text": "В магазине Steam официально стартовала зимняя распродажа 2026 года: 17 декабря площадка Valve открыла масштабный этап скидок на тысячи игр, который продлится до 4 января 2027…"
   },
   {
    "title": "Оружие в Metro 2039 механически работает даже там, где игрок его не видит",
@@ -936,30 +992,6 @@
    "time": 1797575563,
    "image": "https://images.stopgame.ru/news/2026/12/18/wv_wfDTBe.jpg",
    "text": "Ровно неделю назад команды Lightkeeper и Certain Affinity представили полноценный ремейк культовой BioShock. Проект моментально стал одним из наиболее примечательных анонсов на…"
-  },
-  {
-   "title": "Китайские игроки платят геймерам из Африки 154 доллара в месяц за фарм снаряжения в Delta Force",
-   "url": "https://shazoo.ru/2026/12/18/195833/kitaiskie-igroki-platiat-geimeram-iz-afriki-154-dollara-v-mesiac-za-farm-snariazeniia-v-delta-force",
-   "source": "Shazoo",
-   "time": 1797575400,
-   "image": "https://cdn.shazoo.ru/895674_sJZk7GV_african-gamers.jpg",
-   "text": "Китайские игроки Delta Force отдали рутинный фарм в шутере молодым геймерам из Африки. Те работают сменами по 10 часов и добывают заказчикам оружие и броню. Передача аккаунта…"
-  },
-  {
-   "title": "Первые зрители сериала \"Гарри Поттер\" от HBO назвали его лучше фильмов",
-   "url": "https://shazoo.ru/2026/12/18/195806/pervye-zriteli-seriala-garri-potter-ot-hbo-nazvali-ego-lucse-filmov",
-   "source": "Shazoo",
-   "time": 1797574800,
-   "image": "https://cdn.shazoo.ru/895615_buHqmVL_harry-potter.jpg",
-   "text": "До премьеры сериала \"Гарри Поттер\" от HBO осталось чуть больше недели, а первые отзывы журналистов и критиков уже появились в сети. Им показали две стартовые серии. Большинство…"
-  },
-  {
-   "title": "Мужчина нашёл золотое кольцо XVII века, и интернет сразу вспомнил \"Властелина колец\"",
-   "url": "https://shazoo.ru/2026/12/18/195803/muzcina-nasel-zolotoe-kolco-xvii-veka-i-internet-srazu-vspomnil-vlastelina-kolec",
-   "source": "Shazoo",
-   "time": 1797573600,
-   "image": "https://cdn.shazoo.ru/895601_J5tuXls_ring.jpg",
-   "text": "На британском острове Гернси мужчина нашёл во время прогулки золотое кольцо, которому, возможно, почти 400 лет. Находка быстро разлетелась по соцсетям, и пользователи дружно…"
   },
   {
    "title": "HoMM: Olden Era получила последнее крупное обновление в 2026 году",
@@ -1168,38 +1200,6 @@
    "time": 1797533557,
    "image": "https://images.noob-club.ru/news/2026/06/615/pojt5ammxz.jpg",
    "text": "Обновление 12.2 скорее всего выйдет 17 февраля, а 3 сезон начнется 24 февраля. Сегодня разработчики современного World of Warcraft опубликовали заметку, в которой перечислили…"
-  },
-  {
-   "title": "Весь мир выбирает лучшую страну в вирусной королевской битве. Первыми выбыли Израиль, США, Индия и Россия",
-   "url": "https://coop-land.ru/news/37509-ves-mir-vybiraet-luchshuyu-stranu-v-virusnoy-korolevskoy-bitve-pervymi-vybyli-izrail-ssha-indiya-i-rossiya.html",
-   "source": "Coop-Land",
-   "time": 1797532788,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1797532479_bez-imeni-5.jpg",
-   "text": "Простая браузерка Last Country Standing с ежедневным голосованием против государств превратился в мировой флешмоб, где крупнейшие державы вылетели в самом начале турнира."
-  },
-  {
-   "title": "Официально: Продажи Gothic 1 Remake превысили миллион копий",
-   "url": "https://gamemag.ru/news/202600/oficialno-prodaji-gothic-1-remake-prevysili-million-kopiy",
-   "source": "GameMag",
-   "time": 1797532592,
-   "image": "https://gamemag.ru/images/cache/News/News202600/8025673255-1_450x350.webp",
-   "text": "Испанская студия Alkimia Interactive уже работает над своим новым проектом."
-  },
-  {
-   "title": "20 минут геймплея BLACKFROST: The Long Dark 2",
-   "url": "https://stopgame.ru/newsdata/73946/20_minut_geympleya_blackfrost_the_long_dark_2",
-   "source": "StopGame",
-   "time": 1797532475,
-   "image": "https://images.stopgame.ru/news/2026/12/17/qSna3IYf.jpg",
-   "text": "Под конец 2024 года независимая команда Hinterland Studio анонсировала сиквел своего «Изумительного» выживача The Long Dark. Пару лет спустя BLACKFROST: The Long Dark 2 обзавелась…"
-  },
-  {
-   "title": "Необычный шутер Standard Procedures стал новым хитом Steam",
-   "url": "https://coop-land.ru/news/37508-shuter-standard-procedures-stal-novym-hitom-steam.html",
-   "source": "Coop-Land",
-   "time": 1797532087,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1797532157_standard-procedures_cover_770x440.jpg",
-   "text": "Романтика российской глубинки нашла воплощение с перестрелками, неловкой физикой и социальными уловками."
   }
  ]
 }
