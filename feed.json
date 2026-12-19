@@ -1,6 +1,30 @@
 {
- "updated": 1797677973,
+ "updated": 1797679823,
  "items": [
+  {
+   "title": "Моддеры скрестили NVIDIA Reflex 2 с мульти генерацией кадров х6 в обход официальных ограничений",
+   "url": "https://www.goha.ru/moddery-skrestili-nvidia-reflex-2-s-multi-generaciej-kadrov-h6-v-obhod-oficialnyh-ogranichenij-4Aw18B",
+   "source": "GoHa",
+   "time": 1797678000,
+   "image": "https://images.goha.ru/E:Mn/mT/zm1xapodkn.jpg",
+   "text": "Энтузиасты продолжают ломать программные рамки NVIDIA вокруг Reflex 2 и DLSS Multi Frame Generation. Читать дальше →"
+  },
+  {
+   "title": "Фанаты Skyrim решили выяснить самые популярные билды и опять пришли к противостоянию стелс-лучника и танка в тяжелой броне со щитом",
+   "url": "https://shazoo.ru/2026/12/19/195872/fanaty-skyrim-resili-vyiasnit-samye-populiarnye-bildy-i-opiat-prisli-k-protivostoianiiu-stels-lucnika-i-tanka-v-tiazeloi-brone-so-shhitom",
+   "source": "Shazoo",
+   "time": 1797678000,
+   "image": "https://cdn.shazoo.ru/895767_9vrRAEb_skyrim-mod-stops-enemies-from-forgetting-they-ve-been-filled-with-arrows.jpeg",
+   "text": "Ролевые игры обычно обещают свободу, а на деле быстро сводятся к одной оптимальной сборке, которую сообщество вычисляет за пару месяцев. В Skyrim всё работает иначе, хоть и…"
+  },
+  {
+   "title": "Создатель BioShock Кен Левин считает, что ИИ полезен для тестирования игр, но не для творчества",
+   "url": "https://stopgame.ru/newsdata/73962/sozdatel_bioshock_ken_levin_schitaet_chto_ii_polezen_dlya_testirovaniya_igr_no_ne_dlya_tvorchestva",
+   "source": "StopGame",
+   "time": 1797677317,
+   "image": "https://images.stopgame.ru/news/2026/12/19/0GHxBiToF.jpg",
+   "text": "Гейм-директор Judas и один из создателей BioShock Кен Левин (Ken Levine) поделился своим мнением об использовании искусственного интеллекта в разработке игр. Девелопер считает,…"
+  },
   {
    "title": "Capcom надеется, что после Onimusha: Way of the Sword фанатам не придётся ждать ещё 20 лет",
    "url": "https://www.igromania.ru/news/170830/capcom-nadeetsya-chto-posle-onimusha-way-of-the-sword-fanatam-ne-pridyotsya-zhdat-eschyo-20-let/",
@@ -40,6 +64,14 @@
    "time": 1797674715,
    "image": "https://coop-land.ru/uploads/posts/2026-12/1797674520_2.jpg",
    "text": "Сиквелом снова занимается IO Interactive."
+  },
+  {
+   "title": "Авторы Vampire Survivors выпустили пати-игру Vampire Party — её можно забрать бесплатно до 20 декабря",
+   "url": "https://stopgame.ru/newsdata/73961/avtory_vampire_survivors_vypustili_pati_igru_vampire_party_ee_mozhno_zabrat_besplatno_do_20_dekabrya",
+   "source": "StopGame",
+   "time": 1797674565,
+   "image": "https://images.stopgame.ru/news/2026/12/19/gCCW2de0F.jpg",
+   "text": "Анонсирующий трейлер Vampire Party.… […]"
   },
   {
    "title": "PlayStation 6 получит аналог DLSS Ray Reconstruction на основе ИИ для прокачки трассировки лучей",
@@ -954,14 +986,6 @@
    "text": "The Legend of Zelda (Movie) Direct назначен на 22 декабря 2026 года: начало в 17:00 МСК на YouTube и Nintendo.com. Как понятно из названия, посвящен показ будет целиком и…"
   },
   {
-   "title": "В TBH: Task Bar Hero вышло крупное декабрьское обновление 1.4.0 — добавлены гильдии до 40 игроков, новые классовые костюмы и много чего еще",
-   "url": "https://www.goha.ru/v-tbh-task-bar-hero-vyshlo-krupnoe-dekabrskoe-obnovlenie-140-dobavleny-gildii-do-40-igrokov-novye-klassovye-kostyumy-i-mnogo-chego-eshhe-dN0pOb",
-   "source": "GoHa",
-   "time": 1797606000,
-   "image": "https://images.goha.ru/E:Ca/Oa/7A9kOQ1zCk.jpg",
-   "text": "Студия Nugem Studio выпустила масштабный декабрьский патч (версия 1.4.0) для бесплатной idle-RPG TBH: Task Bar Hero в Steam, который добавил свежий набор классовых костюмов и…"
-  },
-  {
    "title": "Metacritic назвал 15 самых худших фильмов 2026 года – \"Мстителей: Доктор Дум\" пока среди них нет",
    "url": "https://shazoo.ru/2026/12/18/195820/metacritic-nazval-15-samyx-xudsix-filmov-2026-goda-mstitelei-doktor-dum-poka-sredi-nix-net",
    "source": "Shazoo",
@@ -1098,14 +1122,6 @@
    "text": "СD Projekt RED намерена полностью пересмотреть подход к обозначению интересных мест на карте."
   },
   {
-   "title": "Нейросеть воссоздала сцену пролета сквозь черную дыру из \"Интерстеллара\" в 8K-панораме от первого лица",
-   "url": "https://shazoo.ru/2026/12/18/195819/neiroset-vossozdala-scenu-iz-interstellara-v-8k-panorame-ot-pervogo-lica",
-   "source": "Shazoo",
-   "time": 1797595200,
-   "image": "https://cdn.shazoo.ru/895641_pNZMjBy_43-504.jpg",
-   "text": "Пользователь X под ником coolish потратил 260 долларов, чтобы GPT-6.3 Astra воссоздала сцену из \"Интерстеллара\", в которой герой Мэттью Макконахи проходит через чёрную дыру,…"
-  },
-  {
    "title": "Разработка Until Dawn 2 завершена — новый эксклюзив PlayStation 5 выйдет в срок",
    "url": "https://gamemag.ru/news/202612/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
    "source": "GameMag",
@@ -1184,22 +1200,6 @@
    "time": 1797578891,
    "image": "https://gamemag.ru/images/cache/News/News202615/07415ee4f1-1_450x350.webp",
    "text": "Фильм Halo'd посвящен истории студии Bungie и обстоятельствам ее вхождения в состав Microsoft."
-  },
-  {
-   "title": "Bandai Namco выпустила демоверсию Ace Combat 8",
-   "url": "https://stopgame.ru/newsdata/73954/bandai_namco_vypustila_demoversiyu_ace_combat_8",
-   "source": "StopGame",
-   "time": 1797578710,
-   "image": "https://images.stopgame.ru/news/2026/12/18/GqeLo4QrO.jpg",
-   "text": "К началу зимней распродажи в Steam сотрудники Bandai Namco решили привлечь дополнительную аудиторию к Ace Combat 8: Wings of Theve посредством демоверсии.… […]"
-  },
-  {
-   "title": "Создатели Lords of the Fallen 2 показали «самый брутальный» геймплей с кровищей и дропкиком",
-   "url": "https://www.igromania.ru/news/170807/sozdateli-lords-of-the-fallen-2-pokazali-samyij-brutalnyij-gejmplej-s-krovischej-i-dropkikom/",
-   "source": "Игромания",
-   "time": 1797577981,
-   "image": "https://newcdn.igromania.ru//r/40f9fc5367633229ac6cb7a5d19cf463/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/18/3daef9a0-7ca9-4c92-960a-e64f5be21eab.jpg",
-   "text": "CI Games поделилась свежим трейлером Lords of the Fallen 2 с «самым брутальным» геймплеем — по словам самих разработчиков. Он настолько брутальный, что даже от дропкика брызжет…"
   }
  ]
 }
