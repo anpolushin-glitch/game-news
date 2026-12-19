@@ -1,6 +1,70 @@
 {
- "updated": 1797699660,
+ "updated": 1797702907,
  "items": [
+  {
+   "title": "В GOG бесплатно раздают стратегию Circle Empires",
+   "url": "https://coop-land.ru/news/37531-v-gog-besplatno-razdayut-strategiyu-circle-empires.html",
+   "source": "Coop-Land",
+   "time": 1797702547,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797702596_circle-empires_cover_770x440.jpg",
+   "text": "Собираем тыквы, нанимаем драконов, завоевываем соседей."
+  },
+  {
+   "title": "Кодировщик видео AV2 официально вышел — аппаратных решений с его поддержкой пока не существует",
+   "url": "https://www.goha.ru/kodirovshhik-video-av2-oficialno-vyshel-apparatnyh-reshenij-s-ego-podderzhkoj-poka-ne-sushhestvuet-lKLp9V",
+   "source": "GoHa",
+   "time": 1797702450,
+   "image": "https://images.goha.ru/E:Mb/uA/rWdzMmvyms.jpg",
+   "text": "Альянс AOMedia опубликовал на GitHub исходный код программного кодировщика SVT-AV2 (релиз-кандидат v0.1-rc2, лицензия BSD-3-Clause-Clear) для видеокодека AV2, финальная…"
+  },
+  {
+   "title": "Разработчики Call of Duty: Modern Warfare 4 запустили бесплатный доступ к игре",
+   "url": "https://coop-land.ru/news/37530-razrabotchiki-call-of-duty-modern-warfare-4-zapustili-besplatnyy-dostup-k-igre.html",
+   "source": "Coop-Land",
+   "time": 1797701602,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797701607_bez-imeni-7.jpg",
+   "text": "Бесплатно доступны две сюжетные миссии, сетевые режимы и режим эвакуации."
+  },
+  {
+   "title": "AMD Radeon RX 9070 XT научили запускать NVIDIA DLSS Ray Reconstruction",
+   "url": "https://www.goha.ru/amd-radeon-rx-9070-xt-nauchili-zapuskat-nvidia-dlss-ray-reconstruction-xqZ2Kw",
+   "source": "GoHa",
+   "time": 1797701324,
+   "image": "https://images.goha.ru/E:C7/XP/DNOBCJ5e4b.jpg",
+   "text": "Канал Hardware Unboxed протестировал работу нейросетевого шумоподавления NVIDIA DLSS Ray Reconstruction на видеокарте AMD Radeon RX 9070 XT. Читать дальше →"
+  },
+  {
+   "title": "Вышел первый эпизод Astartes II по Warhammer 40,000",
+   "url": "https://coop-land.ru/news/37529-vyshel-pervyy-epizod-astartes-ii-po-warhammer-40000.html",
+   "source": "Coop-Land",
+   "time": 1797701196,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797701195_bez-imeni-7.jpg",
+   "text": "Чистая, абсолютная синема: тяжеловооруженный отряд космодесантников высадился на борт космического скитальца и 10 минут ищет логово космических вшей."
+  },
+  {
+   "title": "Blizzard анонсировала новую экранизацию Warcraft от Джонатана Нолана",
+   "url": "https://coop-land.ru/news/37528-blizzard-anonsirovala-novuyu-ekranizaciyu-warcraft-ot-dzhonatana-nolana.html",
+   "source": "Coop-Land",
+   "time": 1797699742,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797699722_warcraft-orcs-discuss-fel-deleted-scene-blu-ray_dvd-2016-1-17-screenshot.jpg",
+   "text": "Новым сериалом по Warcraft займутся шоураннеры «Мира Дикого Запада» и продюсеры «Фоллаута». Еще руку приложил Бобби Котик."
+  },
+  {
+   "title": "Авторы Onimusha: Way of the Sword не хотят заставлять фанатов ждать следующую часть еще 20 — или даже 6 лет",
+   "url": "https://www.goha.ru/avtory-onimusha-way-of-the-sword-ne-hotyat-zastavlyat-fanatov-zhdat-sleduyushhuyu-chast-eshhe-20-ili-dazhe-6-let-dpP5JV",
+   "source": "GoHa",
+   "time": 1797699600,
+   "image": "https://images.goha.ru/E:Bs/v2/lGHsnYDeMl.jpg",
+   "text": "Мрачный фэнтези-экшен Onimusha: Way of the Sword, вышедший 4 сентября 2026 года на ПК, PlayStation 5, Xbox Series и Nintendo Switch 2, стал для Capcom триумфальным возвращением…"
+  },
+  {
+   "title": "Фанаты выпустили бесплатный 3D-ремейк Dune 2 с обновлённой графикой и возможностью переключения на классический вид 1992 года",
+   "url": "https://shazoo.ru/2026/12/19/195870/fanaty-vypustili-besplatnyi-3d-remeik-dune-2-s-obnovlennoi-grafikoi-i-vozmoznostiu-perekliuceniia-na-klassiceskii-vid-1992-goda",
+   "source": "Shazoo",
+   "time": 1797699600,
+   "image": "https://cdn.shazoo.ru/895760_HziaZd1_dune20k-screenshot-20-death-hand-rocket-incoming.jpg",
+   "text": "Команда мододелов выпустила первую версию DUNE 20K, фанатского ремейка Dune 2 от Westwood 1992 года. Игра полностью перестроена в 3D, а каждое здание, каждая единица техники и…"
+  },
   {
    "title": "XBOX и Skydance готовят кино по Halo и сериал по Warcraft",
    "url": "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft",
@@ -674,30 +738,6 @@
    "text": "Студия Hazelight объявила список языков, на которые переведут анонсированную в рамках TGA игру It Takes Another Two. Как и в случае со Split Fiction, русской локализации не будет…"
   },
   {
-   "title": "ARAM Mayhem обогнала Ущелье призывателей и стала самым популярным режимом League of Legends в 2026 году",
-   "url": "https://www.goha.ru/aram-mayhem-obognala-ushhele-prizyvatelej-i-stala-samym-populyarnym-rezhimom-league-of-legends-v-2026-godu-xgoX50",
-   "source": "GoHa",
-   "time": 1797668222,
-   "image": "https://images.goha.ru/E:D3/Ar/Lj6UkyR1xZ.jpg",
-   "text": "Режим ARAM Mayhem неожиданно закрепился на вершине League of Legends в 2026 году: по данным агрегатора статистики YearIn.LoL, он обошел по числу матчей и рейтинговые очереди, и…"
-  },
-  {
-   "title": "Это был лучший год за всю историю Warframe: руководство Digital Extremes не стало прятаться за рекордной выручкой",
-   "url": "https://www.goha.ru/eto-byl-luchshij-god-za-vsyu-istoriyu-warframe-rukovodstvo-digital-extremes-ne-stalo-pryatatsya-za-rekordnoj-vyruchkoj-xqZ2Lw",
-   "source": "GoHa",
-   "time": 1797668018,
-   "image": "https://images.goha.ru/E:Bt/2b/Mt8xxQiaPZ.jpg",
-   "text": "Онлайн-шутер Warframe, вышедший еще в 2013 году, не просто продолжает получать регулярные обновления спустя почти 14 лет, но и бьет собственные коммерческие рекорды. Читать дальше…"
-  },
-  {
-   "title": "Титан терпения: игрок в Genshin Impact за шесть лет накопил 737 тысяч примогемов ради царицы Анастасии",
-   "url": "https://www.goha.ru/titan-terpeniya-igrok-v-genshin-impact-za-shest-let-nakopil-737-tysyach-primogemov-radi-caricy-anastasii-doKrRy",
-   "source": "GoHa",
-   "time": 1797667889,
-   "image": "https://images.goha.ru/E:D3/7P/jYDd3MZVHe.jpg",
-   "text": "Поклонник Genshin Impact под ником xSaberFaye, играющий с самого релиза и шесть лет принципиально не тративший Примогемы на лимитированных персонажей, наконец готов вскрыть свою…"
-  },
-  {
    "title": "Китай ужесточил запрет GTA 6 из-за флага Тайваня в игре",
    "url": "https://shazoo.ru/2026/12/19/195854/kitai-uzestocil-zapret-gta-6-iz-za-flaga-taivania-v-igre",
    "source": "Shazoo",
@@ -938,14 +978,6 @@
    "text": "Главные конкуренты студии A24 нашли свой ответ на экранизации Death Stranding и Elden Ring."
   },
   {
-   "title": "Разработчики Raft анонсировали дополнение The Deep",
-   "url": "https://coop-land.ru/news/37520-razrabotchiki-raft-anonsirovali-dopolnenie-the-deep.html",
-   "source": "Coop-Land",
-   "time": 1797619489,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1797619336_raft_-the-deep-expansion-reveal-trailer-0-7-screenshot.jpg",
-   "text": "Как понятно из названия дополнения, выжившие спустятся в пучину океана."
-  },
-  {
    "title": "Во вторник Nintendo проведёт эфир о фильме The Legend of Zelda",
    "url": "https://stopgame.ru/newsdata/73959/vo_vtornik_nintendo_provedet_efir_o_filme_the_legend_of_zelda",
    "source": "StopGame",
@@ -962,14 +994,6 @@
    "text": "Номинант на \"Оскар\" Хуан Антонио Байона станет режиссёром и продюсером полнометражной адаптации манги \"Атака титанов\" для Warner Bros. Студия получила права на экранизацию у…"
   },
   {
-   "title": "Финал Titan Quest II близок. Разработчики показали новый эндгейм и патч 1.0",
-   "url": "https://coop-land.ru/news/37519-final-titan-quest-ii-blizok-razrabotchiki-pokazali-novyy-endgeym-i-patch-10.html",
-   "source": "Coop-Land",
-   "time": 1797617942,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1797617880_titan-quest-ii-_-1.0-deep-dive-1-9-screenshot.jpg",
-   "text": "Игроков ждет финальная схватка с Немезидой, перестройка классов и сложные режимы."
-  },
-  {
    "title": "Студент восстановил измельченные документы Эпштейна с помощью GPT-6.3 Astra",
    "url": "https://shazoo.ru/2026/12/18/195829/student-vosstanovil-izmelcennye-dokumenty-epsteina-s-pomoshhiu-gpt-63-astra",
    "source": "Shazoo",
@@ -978,28 +1002,12 @@
    "text": "Новая модель OpenAI всего через неделю после релиза оказалась в центре громкой истории в США. С ее помощью энтузиаст собрал воедино бумаги, которые пропустили через шредер на…"
   },
   {
-   "title": "В Steam раздают Vampire Party –  новую игру от разработчиков Vampire Survivors",
-   "url": "https://coop-land.ru/news/37518-v-steam-razdayut-vampire-party-novuyu-igru-ot-razrabotchikov-vampire-survivors.html",
-   "source": "Coop-Land",
-   "time": 1797615966,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1797616000_vampire-party_cover_770x440.jpg",
-   "text": "Милостивый poncle выпустил новую игру и сразу же сделал ее бесплатной. Но на время."
-  },
-  {
    "title": "Свежий трейлер Heroes of Might and Magic III Remake посвятили фракции «Башня»",
    "url": "https://www.igromania.ru/news/170817/svezhij-trejler-heroes-of-might-and-magic-iii-remake-posvyatili-fraktsii-bashnya/",
    "source": "Игромания",
    "time": 1797615855,
    "image": "https://newcdn.igromania.ru//r/a11439e15d694f06c95cd9380b960eb5/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/18/73c98262-04c9-4f7a-9c92-f66237009d35.jpg",
    "text": "Ubisoft выпустила новый «фракционный» трейлер Heroes of Might and Magic III Remake — ремейка культовой стратегии с дополнениями в комплекте."
-  },
-  {
-   "title": "В Epic Store стартовала новая раздача – забираем бесплатно PlateUp!",
-   "url": "https://coop-land.ru/news/37517-v-epic-store-startovala-novaya-razdacha-zabiraem-besplatno-plateup.html",
-   "source": "Coop-Land",
-   "time": 1797615618,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1797615537_bez-nazvaniya.jpg",
-   "text": "Это кулинарный рогалик в духе Overcooked."
   },
   {
    "title": "Неофициальная ПК-версия GTA 6 уже получила мод на покупку домов и питомцев",
@@ -1128,14 +1136,6 @@
    "time": 1797607200,
    "image": "https://cdn.shazoo.ru/895650_R6yUqzv_ab27df79a8fb4b4f8316da0ba0be1527.jpg",
    "text": "Paradox Interactive ввела обязательное использование ИИ для всех сотрудников, сообщает издание Vertical Slice. Тем, кто не последует новому правилу, пообещали \"последствия\": Мы не…"
-  },
-  {
-   "title": "Metacritic назвал 15 самых худших фильмов 2026 года – \"Мстителей: Доктор Дум\" пока среди них нет",
-   "url": "https://shazoo.ru/2026/12/18/195820/metacritic-nazval-15-samyx-xudsix-filmov-2026-goda-mstitelei-doktor-dum-poka-sredi-nix-net",
-   "source": "Shazoo",
-   "time": 1797606000,
-   "image": "https://cdn.shazoo.ru/895640_yFT6YW7_8bc08391-2248-4097-8985-65f890698afe-ur19201080.jpg",
-   "text": "Metacritic опубликовал официальный рейтинг 15 худших фильмов, вышедших в американском прокате с 1 января по 31 декабря 2026 года. Антилидером стала \"Мелания\" с Метаскором 5 из…"
   },
   {
    "title": "Создатели 007 First Light анонсировали сиквел — он будет развивать идеи оригинала",
