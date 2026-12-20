@@ -1,6 +1,22 @@
 {
- "updated": 1797744507,
+ "updated": 1797746708,
  "items": [
+  {
+   "title": "Раз Apple не чинит, то энтузиасты все сделают сами — HedgehogWSI снижает задержки вывода кадров на Mac на 72%",
+   "url": "https://www.goha.ru/raz-apple-ne-chinit-to-entuziasty-vse-sdelayut-sami-hedgehogwsi-snizhaet-zaderzhki-vyvoda-kadrov-na-mac-na-72-dm7BPG",
+   "source": "GoHa",
+   "time": 1797746400,
+   "image": "https://images.goha.ru/E:CO/WK/MLooeu7ExB.jpg",
+   "text": "Разработчик Александр Орешкин выложил в открытый доступ HedgehogWSI, инструмент и SDK для macOS на чипах Apple Silicon, который пытается убрать лишнюю очередь между рендером кадра…"
+  },
+  {
+   "title": "Фильм «Мстители: Доктор Дум» собрал 180 млн долларов за первые сутки проката в Северной Америке",
+   "url": "https://www.igromania.ru/news/170831/film-mstiteli-doktor-dum-sobral-180-mln-dollarov-za-pervyie-sutki-prokata-v-severnoj-amerike/",
+   "source": "Игромания",
+   "time": 1797745560,
+   "image": "https://newcdn.igromania.ru//r/28db0377323e749cf247a1b19d7d75f1/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/eb8526e8-a787-4717-9d3e-99406a15260c.jpg",
+   "text": "Фильм «Мстители: Доктор Дум» за первые сутки проката (плюс предварительные показы) заработал 180 млн долларов в Северной Америке, установив абсолютный рекорд."
+  },
   {
    "title": "Воскресный косплей: Туралион и Аллерия от Dusklegend",
    "url": "https://www.noob-club.ru/index.php?topic=113069.0",
@@ -810,14 +826,6 @@
    "text": "Epic Games временно убрала Palworld из EGS, где она вышла буквально на днях. Это произошло после того, как компания допустила какую-то ошибку и не смогла предоставить игрокам…"
   },
   {
-   "title": "Зельник, водочки нам принеси, мы в GTA 6 на ПК играем: версия GTA 6 VODKA 0.8.0 переработала рендеринг и VRAM",
-   "url": "https://www.goha.ru/zelnik-vodochki-nam-prinesi-my-v-gta-6-na-pk-igraem-versiya-gta-6-vodka-080-pererabotala-rendering-i-vram-dyYJwX",
-   "source": "GoHa",
-   "time": 1797669397,
-   "image": "https://images.goha.ru/E:BS/sq/XItgPB0Um5.jpg",
-   "text": "Для неофициального ПК-порта Grand Theft Auto 6 под названием VODKA вышло крупное обновление 0.8.0: разработчики переработали рендеринг и управление видеопамятью, повысили…"
-  },
-  {
    "title": "В It Takes Another Two не будет перевода на русский язык – даже субтитров",
    "url": "https://shazoo.ru/2026/12/19/195867/v-it-takes-another-two",
    "source": "Shazoo",
@@ -1192,14 +1200,6 @@
    "time": 1797604860,
    "image": "https://newcdn.igromania.ru//r/ee88886fab4f77c9c3dee88984b6f435/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/18/de41b30c-d6ba-4310-970f-e959a932fd4e.jpg",
    "text": "Sony опубликовала победителей пользовательского голосования за лучшие игры 2026 года по версии PlayStation Blog."
-  },
-  {
-   "title": "В It Takes Another Two не будет перевода на русский язык — но будут украинский, чешский и польский",
-   "url": "https://www.igromania.ru/news/170812/v-it-takes-another-two-ne-budet-perevoda-na-russkij-yazyik-no-budut-ukrainskij-cheshskij-i-polskij/",
-   "source": "Игромания",
-   "time": 1797599580,
-   "image": "https://newcdn.igromania.ru//r/8ef482123f9dd2ff96ac4ee2385fe0c2/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/18/361982c4-4366-4a02-b5cb-9c1ad50ddca3.jpg",
-   "text": "Создатели It Takes Another Two опубликовали полный список локализаций готовящегося кооперативного приключения. Увы, но русский язык в сделку не входил — не заявлено даже…"
   }
  ]
 }
