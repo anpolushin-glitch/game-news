@@ -1,6 +1,62 @@
 {
- "updated": 1797830887,
+ "updated": 1797834449,
  "items": [
+  {
+   "title": "Покупатель забрал \"мёртвый\" Alienware с RTX 4060 за 174 доллара и оживил его заменой памяти",
+   "url": "https://shazoo.ru/2026/12/21/195905/pokupatel-zabral-mertvyi-alienware-s-rtx-4060-za-174-dollara-i-ozivil-ego-zamenoi-pamiati",
+   "source": "Shazoo",
+   "time": 1797834000,
+   "image": "https://cdn.shazoo.ru/895849_xqfous4_laptop.jpg",
+   "text": "Кризис на рынке оперативной памяти заставил энтузиастов всё чаще шерстить барахолки, и порой там попадается настоящее золото. Геймер купил на барахолке \"незагружающийся\" игровой…"
+  },
+  {
+   "title": "В Mewgenics исправили случайные промахи и скорректировали количество котят",
+   "url": "https://www.igromania.ru/news/170843/v-mewgenics-ispravili-sluchajnyie-promahi-i-skorrektirovali-kolichestvo-kotyat/",
+   "source": "Игромания",
+   "time": 1797833201,
+   "image": "https://newcdn.igromania.ru//r/f59f625c81b6b3a87e33ea01e41806e8/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/21/b678b7c2-a365-495a-a0fe-926c8e766a4d.jpg",
+   "text": "Разработчики Mewgenics выпустили обновление в бете и призвали фанатов делиться обратной связью, чтобы как можно скорее закончить его тестирование."
+  },
+  {
+   "title": "EVE Online: утечка данных раскрыла связь между персонажами и аккаунтами игроков",
+   "url": "https://www.goha.ru/eve-online-utechka-dannyh-raskryla-svyaz-mezhdu-personazhami-i-akkauntami-igrokov-lb2VR6",
+   "source": "GoHa",
+   "time": 1797832800,
+   "image": "https://images.goha.ru/E:NG/Dz/c2UThOW2qu.jpg",
+   "text": "Инцидент обнаружили 9 декабря и в тот же день закрыли доступ к данным. Команда игры рекомендовала включить двухфакторную аутентификацию.Читать дальше →"
+  },
+  {
+   "title": "Valve запретила разработчикам заменить отменённый Steam Next Fest собственными фестивалями демоверсий",
+   "url": "https://shazoo.ru/2026/12/21/195907/valve-zapretila-razrabotcikam-zamenit-otmenennyi-steam-next-fest-sobstvennymi-festivaliami-demoversii",
+   "source": "Shazoo",
+   "time": 1797832800,
+   "image": "https://cdn.shazoo.ru/895846_sgp2jLl_steam-next-fest.jpg",
+   "text": "Valve дала понять разработчикам, что отменённый февральский Steam Next Fest не удастся заменить сторонними мероприятиями. Ранее компания отказалась от фестиваля в феврале 2027…"
+  },
+  {
+   "title": "Тираж Drunken Goddess Reflux добрался до трёх миллионов копий",
+   "url": "https://www.igromania.ru/news/170842/tirazh-drunken-goddess-reflux-dobralsya-do-tryoh-millionov-kopij/",
+   "source": "Игромания",
+   "time": 1797831816,
+   "image": "https://newcdn.igromania.ru//r/5086e2775b9817d20b4ff701d512ea29/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/21/25db1ed7-bb9c-4d83-b543-6d4020518fd8.jpg",
+   "text": "Разработчики Pukey Goddess Shot Trick (она же Drunken Goddess Reflux) сообщили, что тираж игры составляет три миллиона копий."
+  },
+  {
+   "title": "Энтузиаст написал для Forever аддон, позволяющий рисовать 3D-герометрию прямо в мире игры",
+   "url": "https://www.noob-club.ru/index.php?topic=113083.0",
+   "source": "Noob Club",
+   "time": 1797831581,
+   "image": "https://images.noob-club.ru/news/2026/12/615/49f1pp0102.jpg",
+   "text": "Благодаря развитию возможностей и повышению доступностей нейросетей число аддонов для World of Warcraft с каждым днем все возрастает, а энтузиасты реализуют довольно интересные…"
+  },
+  {
+   "title": "Фанат Genshin Impact шесть лет не делал ни одной Молитвы и накопил 737 373 Камня Истока",
+   "url": "https://shazoo.ru/2026/12/21/195904/fanat-genshin-impact-sest-let-ne-delal-ni-odnoi-molitvy-i-nakopil-737-373-kamnia-istoka",
+   "source": "Shazoo",
+   "time": 1797831000,
+   "image": "https://cdn.shazoo.ru/895845_deXYsyV_cryo-archon-anastasya.jpg",
+   "text": "Игрок под ником xSaberFaye играет в Genshin Impact с самого релиза в сентябре 2020 года, но ни разу не тратил Камни Истока и Молитвы на лимитированных персонажей. За шесть лет у…"
+  },
   {
    "title": "Серверы Granblue Fantasy планируют открыть сегодня после двух недель технических работ",
    "url": "https://www.goha.ru/servery-granblue-fantasy-planiruyut-otkryt-segodnya-posle-dvuh-nedel-tehnicheskih-rabot-deoJXY",
@@ -762,14 +818,6 @@
    "text": "Подписочная модель держится на простой человеческой слабости: отменить что-то всегда сложнее, чем не делать ничего. Обычно это забытый стриминговый сервис или спортзал, куда…"
   },
   {
-   "title": "Если слух подтвердится, то уже 22 декабря и далее в EGS начнут раздавать действительно годные игры Alan Wake 2 в качестве новогоднего подарка",
-   "url": "https://www.goha.ru/esli-sluh-podtverditsya-to-uzhe-22-dekabrya-i-dalee-v-egs-nachnut-razdavat-dejstvitelno-godnye-igry-alan-wake-2-v-kachestve-novogodnego-podarka-x1DBJA",
-   "source": "GoHa",
-   "time": 1797755170,
-   "image": "https://images.goha.ru/E:BB/n0/T7W8UYjVNf.jpg",
-   "text": "В сети распространился предполагаемый список бесплатных игр, которые Epic Games Store якобы раздаст в рамках праздничного марафона в конце декабря 2026 года и в начале января…"
-  },
-  {
    "title": "Создатель BioShock не участвует в разработке ремейка",
    "url": "https://www.igromania.ru/news/170836/sozdatel-bioshock-ne-uchastvuet-v-razrabotke-remejka/",
    "source": "Игромания",
@@ -872,14 +920,6 @@
    "time": 1797745560,
    "image": "https://newcdn.igromania.ru//r/28db0377323e749cf247a1b19d7d75f1/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/eb8526e8-a787-4717-9d3e-99406a15260c.jpg",
    "text": "Фильм «Мстители: Доктор Дум» за первые сутки проката (плюс предварительные показы) заработал 180 млн долларов в Северной Америке, установив абсолютный рекорд."
-  },
-  {
-   "title": "Воскресный косплей: Туралион и Аллерия от Dusklegend",
-   "url": "https://www.noob-club.ru/index.php?topic=113069.0",
-   "source": "Noob Club",
-   "time": 1797742949,
-   "image": "https://images.noob-club.ru/news/2026/12/615/jpui75l5j1.jpg",
-   "text": "Наступило воскресенье, а это означает, что пришла пора очередного выпуска \"Воскресного косплея\", в котором мы любуемся новшествами рукодельников и любителей перевоплощения в…"
   },
   {
    "title": "Создатели Onimusha: Way of the Sword надеются, что на создание следующей части уйдёт меньше шести лет",
@@ -1074,30 +1114,6 @@
    "text": "Генеральные прокуроры Род-Айленда, Кентукки, Нью-Гэмпшира и Нью-Мексико подали совместный иск против крупнейших разработчиков ИИ из США и Китая. Ответчиками стали OpenAI, Meta,…"
   },
   {
-   "title": "Права на экранизацию Outlast достались продюсерам \"Оно\" и \"Варвара\" – сценарий напишет автор всех трёх игр",
-   "url": "https://shazoo.ru/2026/12/19/195864/prava-na-ekranizaciiu-outlast-dostalis-prodiuseram-ono-i-varvara-scenarii-napiset-avtor-vsex-trex-igr",
-   "source": "Shazoo",
-   "time": 1797688800,
-   "image": "https://cdn.shazoo.ru/895736_2qSw0Do_ackqti2ou47j0wi-00s-eg.jpeg",
-   "text": "Студия NEON приобрела мировые права на экранизацию хоррор-серии Outlast от Red Barrels. Об этом сообщило издание Deadline. Фильм создадут совместно с разработчиками игр.…"
-  },
-  {
-   "title": "В No Rest for the Wicked стартовала бета новой системы игры с 24 классами вместо атрибутов",
-   "url": "https://shazoo.ru/2026/12/19/195842/v-no-rest-for-the-wicked-startovala-beta-novoi-sistemy-igry-s-24-klassami-vmesto-atributov",
-   "source": "Shazoo",
-   "time": 1797687000,
-   "image": "https://cdn.shazoo.ru/895695_XoCSof7_wicked.jpg",
-   "text": "Moon Studios открыла бета-тест обновлённой системы классов в No Rest for the Wicked.Изначально плейтест планировали завершить 4 января, но после отзывов сообщества его продлили на…"
-  },
-  {
-   "title": "Фанаты World of Warcraft: Forever не уверены, что игра готова к режиму перманентной смерти, и боятся в итоге получить \"кровавую баню\"",
-   "url": "https://shazoo.ru/2026/12/19/195863/fanaty-world-of-warcraft-forever-ne-uvereny-cto-igra-gotova-k-rezimu-permanentnoi-smerti-i-boiatsia-v-itoge-polucit-krovavuiu-baniu",
-   "source": "Shazoo",
-   "time": 1797685200,
-   "image": "https://cdn.shazoo.ru/895735_pucB94t_wgjomkv9ycs81789247711552.jpg",
-   "text": "Blizzard назвала дату запуска режима перманентной смерти, известного как хардкор, в World of Warcraft: Forever. Сейчас режим доступен для тестирования на публичном тестовом реалме…"
-  },
-  {
    "title": "Создатель BioShock Кен Левин считает, что ИИ полезен для тестирования игр, но не для творчества",
    "url": "https://stopgame.ru/newsdata/73962/sozdatel_bioshock_ken_levin_schitaet_chto_ii_polezen_dlya_testirovaniya_igr_no_ne_dlya_tvorchestva",
    "source": "StopGame",
@@ -1184,22 +1200,6 @@
    "time": 1797659599,
    "image": "https://gamemag.ru/images/cache/News/News202621/bae0ba69f7-1_450x350.webp",
    "text": "ММО-шутер Atomic Heart: The CUBE выйдет на ПК и консолях, а разработчики провели демонстрацию геймплея."
-  },
-  {
-   "title": "Для Control Resonant﻿ уже записывают русскую озвучку GamesVoice, а Remedy продолжает что-то тизерить",
-   "url": "https://www.igromania.ru/news/170823/dlya-control-resonant-uzhe-zapisyivayut-russkuyu-ozvuchku-gamesvoice-a-remedy-prodolzhaet-chto-to-tizerit/",
-   "source": "Игромания",
-   "time": 1797658560,
-   "image": "https://newcdn.igromania.ru//r/543808d76bb7387735ab819f925132e8/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/19/c958321f-7691-46b6-afd2-3315a4f4ca13.jpg",
-   "text": "Студия GamesVoice сообщила, что для Control Resonant уже стартовали полноценные записи русской озвучки. И даже показала небольшой ролик с Джесси."
-  },
-  {
-   "title": "Упитанный Спайро за предзаказ — свежий ролик Spyro: A Realm Beyond посвятили облику Chonky Spyro",
-   "url": "https://www.igromania.ru/news/170822/upitannyij-spajro-za-predzakaz-svezhij-rolik-spyro-a-realm-beyond-posvyatili-obliku-chonky-spyro/",
-   "source": "Игромания",
-   "time": 1797656580,
-   "image": "https://newcdn.igromania.ru//r/4f306bd4ff1ff5e48a9483973e73a27d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/19/9a23aa6c-dffa-4eb7-a831-00b4a7d01535.jpg",
-   "text": "Приключенческий экшен Spyro: A Realm Beyond получил небольшой трейлер, демонстрирующий облик Chonky Spyro («Упитанный Спайро»)."
   }
  ]
 }
