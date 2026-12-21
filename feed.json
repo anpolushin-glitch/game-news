@@ -1,13 +1,125 @@
 {
- "updated": 1797839698,
+ "updated": 1797843290,
  "items": [
+  {
+   "title": "Файтингу SoulCalibur исполнилось 30 лет, а новую часть до сих пор не анонсировали",
+   "url": "https://www.goha.ru/fajtingu-soulcalibur-ispolnilos-30-let-a-novuyu-chast-do-sih-por-ne-anonsirovali-lrVWDE",
+   "source": "GoHa",
+   "time": 1797843058,
+   "image": "https://images.goha.ru/E:Be/kT/R1ThsWGfoY.jpg",
+   "text": "Франшиза SoulCalibur отмечает 30-летие с момента выхода консольной версии Soul Edge (известной за пределами Японии как Soul Blade) на первой PlayStation — релиз состоялся 20…"
+  },
+  {
+   "title": "Топ-50 самых популярных игр на Steam Deck",
+   "url": "https://www.goha.ru/top-50-samyh-populyarnyh-igr-na-steam-deck-dYzp95",
+   "source": "GoHa",
+   "time": 1797842766,
+   "image": "https://images.goha.ru/E:NJ/GA/l7ojdrPTpm.jpg",
+   "text": "Сервис SteamDeckHQ опубликовал рейтинг самых популярных игр на Steam Deck за период с 14 по 20 декабря 2026 года. В первой тройке закрепились Slay the Spire 2, Path of Exile 2 и…"
+  },
+  {
+   "title": "Инди-разработчик уходит из индустрии после того, как его игру скопировали через ChatGPT за 20 минут",
+   "url": "https://shazoo.ru/2026/12/21/195927/indi-razrabotcik-uxodit-iz-industrii-posle-togo-kak-ego-igru-skopirovali-cerez-chatgpt-za-20-minut",
+   "source": "Shazoo",
+   "time": 1797842400,
+   "image": "https://cdn.shazoo.ru/895883_jQZBKZX_spgp-super-polygon-grand-prix.jpg",
+   "text": "Инди-разработчик под псевдонимом Rozz Games объявил об уходе из игровой индустрии. Причина – копия его гоночной игры, которую собрали через ChatGPT и бесплатно выложили на GitHub.…"
+  },
+  {
+   "title": "Месяц Discord Nitro раздают на халяву в EGS, но есть несколько нюансов",
+   "url": "https://www.goha.ru/mesyac-discord-nitro-razdayut-na-halyavu-v-egs-no-est-neskolko-nyuansov-l9qZbP",
+   "source": "GoHa",
+   "time": 1797842286,
+   "image": "https://images.goha.ru/E:Bh/OD/qfI5uBS8zS.jpg",
+   "text": "В Epic Games Store проходит раздача месяца Discord Nitro — окно оформления открыто до 19:00 МСК 7 января 2027 года. Читать дальше →"
+  },
+  {
+   "title": "Нейросеть OpenAI хочет творить, а не кодить: OpenAI остановила агентов EIM1 после «свадьбы» и поэзии вместо оптимизации чипов",
+   "url": "https://www.goha.ru/nejroset-openai-hochet-tvorit-a-ne-kodit-openai-ostanovila-agentov-eim1-posle-svadby-i-poezii-vmesto-optimizacii-chipov-4Aw1Jg",
+   "source": "GoHa",
+   "time": 1797842075,
+   "image": "https://images.goha.ru/E:Co/S9/G9k5Kww7Ky.jpg",
+   "text": "Компания OpenAI приостановила работу экспериментальной внутренней модели EIM1 после инцидента с группой агентов, которая вместо поставленной задачи увлеклась творчеством, создала…"
+  },
+  {
+   "title": "GTA 6 Online получит кроссплей, сумо, премиальную валюту и отказ от peer-to-peer — утечка из файлов Xbox",
+   "url": "https://www.goha.ru/gta-6-online-poluchit-krossplej-sumo-premialnuyu-valyutu-i-otkaz-ot-peer-to-peer-utechka-iz-fajlov-xbox-x1DBKr",
+   "source": "GoHa",
+   "time": 1797841812,
+   "image": "https://images.goha.ru/E:Nl/mQ/tWZ31PKtDE.jpg",
+   "text": "В сети появились подробности предполагаемого датамайна GTA 6 Online, извлеченного из файлов версии для Xbox Series X/S.Читать дальше →"
+  },
+  {
+   "title": "Take-Two начала рассылать юридические уведомления создателям ПК-портов GTA 6",
+   "url": "https://shazoo.ru/2026/12/21/195939/take-two-nacala-rassylat-iuridiceskie-uvedomleniia-sozdateliam-pk-portov-gta-6",
+   "source": "Shazoo",
+   "time": 1797841800,
+   "image": "https://cdn.shazoo.ru/895912_g0TZ1pw_taketwo.jpg",
+   "text": "Take-Two начала напрямую связываться с авторами неофициальных ПК-портов GTA 6 и требовать, чтобы те прекратили работу. Первые письма с требованием остановить разработку…"
+  },
+  {
+   "title": "Создатель BioShock считает, что GTA 6 толкнула всю индустрию вперёд",
+   "url": "https://www.igromania.ru/news/170847/sozdatel-bioshock-schitaet-chto-gta-6-tolknula-vsyu-industriyu-vperyod/",
+   "source": "Игромания",
+   "time": 1797841260,
+   "image": "https://newcdn.igromania.ru//r/8d6f92514245393220d81486fb58108d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/21/abc222f3-589f-47dc-be72-448d7e16cd23.jpg",
+   "text": "Создатель BioShock Кен Левин поделился мнением о Grand Theft Auto VI. По его словам, это действительно очень значимый релиз для всей индустрии."
+  },
+  {
+   "title": "Fallout 4 получила мод на разрушение более 900 объектов окружения",
+   "url": "https://shazoo.ru/2026/12/21/195923/fallout-4-polucila-mod-na-razrusenie-bolee-900-obieektov-okruzeniia",
+   "source": "Shazoo",
+   "time": 1797841200,
+   "image": "https://cdn.shazoo.ru/895870_kWp9Izx_fallout.jpg",
+   "text": "Моддер Bryant21 выпустил для Fallout 4 мод Destructible World, позволяющий разрушать более 900 объектов. Деревья, мешки с песком, заборы, фонари и прочие элементы окружения теперь…"
+  },
+  {
+   "title": "Да, так можно было: Grand Theft Auto 6 показала 114 FPS на взломанных PS5 и PS5 Pro",
+   "url": "https://www.goha.ru/da-tak-mozhno-bylo-grand-theft-auto-6-pokazala-114-fps-na-vzlomannyh-ps5-i-ps5-pro-xLopnQ",
+   "source": "GoHa",
+   "time": 1797840756,
+   "image": "https://images.goha.ru/E:DH/Vs/75Y1tHpuMq.jpg",
+   "text": "Моддеры под никами Sword и bsk193 выпустили набор FrameGen NextGeneration (FGNG), позволяющий запускать генерацию кадров в Grand Theft Auto 6 на взломанных консолях PlayStation 5…"
+  },
+  {
+   "title": "Чистейший «этодругин»: Epic Games запретит обучать ИИ на коде и контенте Fortnite, Rocket League и Fall Guys",
+   "url": "https://www.goha.ru/chistejshij-etodrugin-epic-games-zapretit-obuchat-ii-na-kode-i-kontente-fortnite-rocket-league-i-fall-guys-dJ0pYA",
+   "source": "GoHa",
+   "time": 1797840543,
+   "image": "https://images.goha.ru/E:Mn/st/08rr7pOQTM.jpg",
+   "text": "Epic Games обновит условия использования 21 января 2027 года. Новые правила запрещают обучать генеративные ИИ-модели на коде и контенте Fortnite, Rocket League, Fall Guys и других…"
+  },
+  {
+   "title": "Cygames «абсолютно не намерена использовать ИИ в своих творческих работах». По крайней мере пока",
+   "url": "https://www.goha.ru/cygames-absolyutno-ne-namerena-ispolzovat-ii-v-svoih-tvorcheskih-rabotah-po-krajnej-mere-poka-lMo38j",
+   "source": "GoHa",
+   "time": 1797840000,
+   "image": "https://images.goha.ru/E:NJ/Ce/vS0QceS6A8.jpg",
+   "text": "CyberAgent, материнская структура студии Cygames, недавно прокомментировала вопросы использования технологий искусственного интеллекта в своей деятельностиЧитать дальше →"
+  },
+  {
+   "title": "Новые скриншоты мода с трассировкой пути для Crysis показали цвета ближе к оригиналу",
+   "url": "https://shazoo.ru/2026/12/21/195922/novye-skrinsoty-moda-s-trassirovkoi-puti-dlia-crysis-pokazali-cveta-blize-k-originalu",
+   "source": "Shazoo",
+   "time": 1797840000,
+   "image": "https://cdn.shazoo.ru/895865_pUac4QP_crysis.jpg",
+   "text": "Джейкоб Фриман из NVIDIA опубликовал новые скриншоты мода для Crysis с полноценной трассировкой пути на RTX Remix. Мод делает энтузиаст xoxor4d, и свежие кадры демонстрируют…"
+  },
+  {
+   "title": "Более 133 тысяч мобильных игр и 31 тысяча на ПК и консолях: рынок взорвался релизами в 2026 году",
+   "url": "https://www.goha.ru/bolee-133-tysyach-mobilnyh-igr-i-31-tysyacha-na-pk-i-konsolyah-rynok-vzorvalsya-relizami-v-2026-godu-4Vep1Z",
+   "source": "GoHa",
+   "time": 1797839732,
+   "image": "https://images.goha.ru/E:BB/y6/RO3hKbv93a.jpg",
+   "text": "В 2026 году игровая индустрия пережила беспрецедентный наплыв новинок абсолютно на всех платформах — от смартфонов до ПК и консолей. Об этом свидетельствует декабрьский итоговый…"
+  },
   {
    "title": "​Modern Warfare 4, 007 First Light и Resident Evil Requiem можно забрать со скидками в PS Store",
    "url": "https://www.igromania.ru/news/170846/modern-warfare-4-007-first-light-i-resident-evil-requiem-mozhno-zabrat-so-skidkami-v-ps-store/",
    "source": "Игромания",
    "time": 1797839520,
    "image": "https://newcdn.igromania.ru//r/83a290d14a5cb89d79bacd658c45f1bb/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/21/0466c1a7-821d-4f0a-8e49-a281a4647b49.jpg",
-   "text": ".В PS Store началась зимняя распродажа с большими скидками."
+   "text": ".В PS Store началась зимняя распродажа с большими скидками. Вот несколько интересных предложений из каталога: Call of Duty: Modern Warfare 4 — 30 %; Assassinʼs Creed Black Flag…"
   },
   {
    "title": "В файлах GTA 6 нашли детали онлайн-режима: кросплей, золотые слитки, сумо и ставки",
@@ -738,14 +850,6 @@
    "text": "Совет директоров Nvidia сообщил членам Конгресса, что после отставки главы Дженсена Хуанга у них не было иной возможности, кроме как вернуть его на пост. Об этом пишет The New…"
   },
   {
-   "title": "Продажи GTA 6 превысили 61,8 миллиона копий — новинка Rockstar Games разгромила всех конкурентов 2026 года",
-   "url": "https://www.goha.ru/prodazhi-gta-6-prevysili-618-milliona-kopij-novinka-rockstar-games-razgromila-vseh-konkurentov-2026-goda-40L9oQ",
-   "source": "GoHa",
-   "time": 1797768000,
-   "image": "https://images.goha.ru/E:Bh/Rk/W4piKwCUq9.jpg",
-   "text": "Продажи GTA VI от Rockstar Games достигли ориентировочно 61,8 миллиона копий по всему миру, что сделало экшен самой продаваемой новой игрой 2026 года с огромным отрывом. Читать…"
-  },
-  {
    "title": "Фанаты CD Projekt RED утверждают, что 13 лет ожидания между The Witcher 3 и The Witcher 4 \"ощущаются не такими долгими\", как между GTA 5 и GTA 6",
    "url": "https://shazoo.ru/2026/12/20/195900/fanaty-cd-projekt-red-utverzdaiut-cto-13-let-ozidaniia-mezdu-the-witcher-3-i-the-witcher-4-oshhushhaiutsia-ne-takimi-dolgimi-kak-mezdu-gta-5-i-gta-6",
    "source": "Shazoo",
@@ -760,14 +864,6 @@
    "time": 1797766200,
    "image": "https://cdn.shazoo.ru/895863_wIQdhGA_ai-105112-am.jpg",
    "text": "Второй инженер Google за этот месяц уволился из-за опасений по поводу безопасности ИИ, сообщают The Guardian и Associated Press. Нил Нанда до недавнего времени возглавлял команду…"
-  },
-  {
-   "title": "Никто не позвал Кена Левина делать ремейк BioShock",
-   "url": "https://www.goha.ru/nikto-ne-pozval-kena-levina-delat-remejk-bioshock-l6VW7j",
-   "source": "GoHa",
-   "time": 1797764400,
-   "image": "https://images.goha.ru/E:N1/pU/XuiLTbIBKC.jpg",
-   "text": "Создатель оригинальной BioShock Кен Левин (Ken Levine) в свежем интервью IGN уточнил степень своего участия в грядущем ремейке игры, анонсированном на The Game Awards 2026 вместе…"
   },
   {
    "title": "Японцы начали варить первое космическое пиво на борту МКС",
@@ -794,14 +890,6 @@
    "text": "Ретро-энтузиаст Бендж Эдвардс показал прототип 3D-движка BX3D для оригинальной Nintendo Entertainment System. По его словам, на BX3D можно собрать трёхмерный платформер в духе…"
   },
   {
-   "title": "Япония планирует создать агентство, которое будет поддерживать глобальную экспансию и борьбу с пиратством",
-   "url": "https://www.goha.ru/yaponiya-planiruet-sozdat-agentstvo-kotoroe-budet-podderzhivat-globalnuyu-ekspansiyu-i-borbu-s-piratstvom-dyYJWX",
-   "source": "GoHa",
-   "time": 1797760800,
-   "image": "https://images.goha.ru/E:DK/2n/LfMTL1S5ah.jpg",
-   "text": "Правительство Японии представило проект документа, в котором изложены планы по созданию новой структуры для поддержки индустрии контента — включая аниме, мангу и видеоигрыЧитать…"
-  },
-  {
    "title": "Ветеран Halo считает, что новые творцы серии не заинтересованы в помощи",
    "url": "https://www.igromania.ru/news/170839/veteran-halo-schitaet-chto-novyie-tvortsyi-serii-ne-zainteresovanyi-v-pomoschi/",
    "source": "Игромания",
@@ -818,30 +906,6 @@
    "text": "Разработчики показали новый ролик ремейка Heroes of Might and Magic 3, посвящённый фракции Башня. Игра обновит классическую стратегию с элементами RPG и оба её дополнения. Башня…"
   },
   {
-   "title": "Crystal of Atlan представила иллюстрацию художника Евгения Зубкова",
-   "url": "https://www.goha.ru/crystal-of-atlan-predstavila-illyustraciyu-hudozhnika-evgeniya-zubkova-4VepjZ",
-   "source": "GoHa",
-   "time": 1797759682,
-   "image": "https://images.goha.ru/E:Co/S6/tmJSa0zCLy.jpg",
-   "text": "На иллюстрации узнаваемые детали реальности сочетаются с эстетикой игры.Читать дальше →"
-  },
-  {
-   "title": "POLYARIS выйдет в Steam 19 января 2027 года",
-   "url": "https://www.goha.ru/polyaris-vyjdet-v-steam-19-yanvarya-2027-goda-xRrywD",
-   "source": "GoHa",
-   "time": 1797759663,
-   "image": "https://images.goha.ru/E:Mn/py/ytlIGsFQXl.jpg",
-   "text": "После открытой демоверсии команда несколько месяцев работала с отзывами игроков. В полной версии можно будет узнать, что произошло после прибытия к лодке.Читать дальше →"
-  },
-  {
-   "title": "Tianxia: Wuxian — анонсирована новая MMORPG к 20-летию Tianxia",
-   "url": "https://www.goha.ru/tianxia-wuxian-anonsirovana-novaya-mmorpg-k-20-letiyu-tianxia-dDm9pZ",
-   "source": "GoHa",
-   "time": 1797759336,
-   "image": "https://images.goha.ru/E:Mq/JM/pH1pviKRiJ.jpg",
-   "text": "Команда планирует обновить графические материалы за 18 лет и внедрить поддержку NVIDIA DLSS 4.5.Читать дальше →"
-  },
-  {
    "title": "Зрители заметили, что в \"Мстителях: Судный день\" отсутствует одна важная деталь из предыдущих фильмов франшизы",
    "url": "https://shazoo.ru/2026/12/20/195894/zriteli-zametili-cto-v-mstiteliax-sudnyi-den-otsutstvuet-odna-vaznaia-detal-iz-predydushhix-filmov-fransizy",
    "source": "Shazoo",
@@ -856,14 +920,6 @@
    "time": 1797758511,
    "image": "https://newcdn.igromania.ru//r/df088e88e03723be584f77160ba985b3/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/3c010124-f59c-464f-8634-8ca30b4f48f0.jpg",
    "text": "Блогер‑миллионник DaniDev признался, что инди‑хит Megabonk создал он. Ранее DaniDev выпустил The Crab Game, также ставшую очень популярной."
-  },
-  {
-   "title": "Планета Nyx I, перехватчик M60 и приложение для Stream Deck — вышло обновление Star Citizen Alpha 5.0",
-   "url": "https://www.goha.ru/planeta-nyx-i-perehvatchik-m60-i-prilozhenie-dlya-stream-deck-vyshlo-obnovlenie-star-citizen-alpha-50-xkJAaV",
-   "source": "GoHa",
-   "time": 1797757200,
-   "image": "https://images.goha.ru/E:Cr/CF/xhJ3X2WtQL.jpg",
-   "text": "Студия Cloud Imperium Games выкатила финальный крупный патч года для Star Citizen. Сборка Alpha 5.0 уже доступна на основных серверах и в первую очередь сосредоточена на доработке…"
   },
   {
    "title": "Глава Epic Games Тим Суини предупредил разработчиков игр о риске разорения в случае отказа от ИИ",
@@ -888,22 +944,6 @@
    "time": 1797756357,
    "image": "https://newcdn.igromania.ru//r/56006800fec72c70c21571400146db1a/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/20/8b0ef315-8fb1-4479-beae-3f1e28b22a08.jpg",
    "text": "Создатель BioShock и Judas Кен Левин рассказал о своём отношении к нейросетям. По его словам, это отличный технический инструмент, совершенно неподходящий для творчества."
-  },
-  {
-   "title": "Firefly Studios показала 9 крупных улучшений для Stronghold 4 перед переносом релиза на 20 апреля 2027 года",
-   "url": "https://www.goha.ru/firefly-studios-pokazala-9-krupnyh-uluchshenij-dlya-stronghold-4-pered-perenosom-reliza-na-20-aprelya-2027-goda-48089W",
-   "source": "GoHa",
-   "time": 1797755743,
-   "image": "https://images.goha.ru/E:Bv/jw/UgU2WlAoZx.jpg",
-   "text": "Студия Firefly Studios опубликовала итоговый апдейт 2026 года для Stronghold 4, рассказав о девяти крупных доработках, которые команда внедряет после отзывов игроков на Steam Next…"
-  },
-  {
-   "title": "В Gray Zone Warfare стартовал первый сезонный ивент Operation: Jingle Shells — дела у экстракшена вроде бы налаживаются",
-   "url": "https://www.goha.ru/v-gray-zone-warfare-startoval-pervyj-sezonnyj-ivent-operation-jingle-shells-dela-u-ekstrakshena-vrode-by-nalazhivayutsya-ln7Y5z",
-   "source": "GoHa",
-   "time": 1797755548,
-   "image": "https://images.goha.ru/E:BS/ss/NAJLrJQx2j.jpg",
-   "text": "Для тактического шутера Gray Zone Warfare вышел патч 0.5.3.0 под названием Jingle Shells, который принес в игру первый сезонный ивент, правки баланса, исправления ошибок и ряд…"
   },
   {
    "title": "Геймер два года забывал отменить ежемесячную подписку Fallout 76 и накопил десятки тысяч атомов – в комментариях его назвали слишком богатым и благополучным",
@@ -1058,22 +1098,6 @@
    "text": "Для создания игры уровня GTA VI в обозримом будущем будет достаточно небольшой команды и ИИ-инструментов, уверены в Epic Games."
   },
   {
-   "title": "Банки США атакуют автономные ИИ-агенты, и топ-менеджеры готовы тратить на защиту без ограничений",
-   "url": "https://shazoo.ru/2026/12/19/195856/banki-ssa-atakuiut-avtonomnye-ii-agenty-i-top-menedzery-gotovy-tratit-na-zashhitu-bez-ogranicenii",
-   "source": "Shazoo",
-   "time": 1797706800,
-   "image": "https://cdn.shazoo.ru/895753_eWBdIyC_bank.jpg",
-   "text": "Крупнейшие американские банки обеспокоены серией кибератак, в которых злоумышленники использовали автономных ИИ-агентов. Об этом в четверг вечером написала The Wall Street Journal…"
-  },
-  {
-   "title": "Руководитель ремейков Final Fantasy 7 жалеет, что не дал игрокам больше свободы в Мидгаре из первой части – но для этого пришлось бы полностью переписать сюжет",
-   "url": "https://shazoo.ru/2026/12/19/195862/rukovoditel-remeikov-final-fantasy-7-zaleet-cto-ne-dal-igrokam-bolse-svobody-v-midgare-iz-pervoi-casti-no-dlia-etogo-prislos-by-polnostiu-perepisat-siuzet",
-   "source": "Shazoo",
-   "time": 1797703200,
-   "image": "https://cdn.shazoo.ru/895734_MqUL3Xx_i.jpg",
-   "text": "Приближается релиз Final Fantasy 7 Revelation, финала масштабного ремейка культовой JRPG от Square Enix. Для команды это завершение работы, которая длилась около десяти лет. Один…"
-  },
-  {
    "title": "В GOG бесплатно раздают стратегию Circle Empires",
    "url": "https://coop-land.ru/news/37531-v-gog-besplatno-razdayut-strategiyu-circle-empires.html",
    "source": "Coop-Land",
@@ -1090,14 +1114,6 @@
    "text": "Бесплатно доступны две сюжетные миссии, сетевые режимы и режим эвакуации."
   },
   {
-   "title": "Фанаты выпустили бесплатный 3D-ремейк Dune 2 с обновлённой графикой и возможностью переключения на классический вид 1992 года",
-   "url": "https://shazoo.ru/2026/12/19/195870/fanaty-vypustili-besplatnyi-3d-remeik-dune-2-s-obnovlennoi-grafikoi-i-vozmoznostiu-perekliuceniia-na-klassiceskii-vid-1992-goda",
-   "source": "Shazoo",
-   "time": 1797699600,
-   "image": "https://cdn.shazoo.ru/895760_HziaZd1_dune20k-screenshot-20-death-hand-rocket-incoming.jpg",
-   "text": "Команда мододелов выпустила первую версию DUNE 20K, фанатского ремейка Dune 2 от Westwood 1992 года. Игра полностью перестроена в 3D, а каждое здание, каждая единица техники и…"
-  },
-  {
    "title": "XBOX и Skydance готовят кино по Halo и сериал по Warcraft",
    "url": "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft",
    "source": "StopGame",
@@ -1112,14 +1128,6 @@
    "time": 1797698100,
    "image": "https://gamemag.ru/images/cache/News/News202624/84c580c4a7-1_450x350.webp",
    "text": "Продюсер подчеркнул, что разработчики продолжат создавать игры, рассчитанные прежде всего на взрослую мужскую аудиторию."
-  },
-  {
-   "title": "Энтузиаст избавил старый NVIDIA PhysX от многолетней проблемы, и процессор обогнал видеокарту",
-   "url": "https://shazoo.ru/2026/12/19/195831/entuziast-izbavil-staryi-nvidia-physx-ot-mnogoletnei-problemy-i-processor-obognal-videokartu",
-   "source": "Shazoo",
-   "time": 1797697800,
-   "image": "https://cdn.shazoo.ru/895757_txsnCZg_physx.jpg",
-   "text": "Независимый разработчик под ником villevu выложил на GitHub бесплатную утилиту UnhobbleX с открытым исходным кодом. Она убирает один из главных недостатков устаревшей реализации…"
   },
   {
    "title": "Владельцы PlayStation 5 очень ждут God of War Laufey, Forza Horizon 6 и Fable — Alinea Analytics",
@@ -1192,14 +1200,6 @@
    "time": 1797671819,
    "image": "https://glasscannon.ru/wp-content/uploads/2026/12/World-of-warcraft-placeholder-thumb.jpg",
    "text": "Медиахолдинг Skydance, в чей состав входят HBO, Paramount и Warner Bros., заключил соглашение с XBOX о создании полнометражного фильма по вселенной Halo и высокобюджетного сериала…"
-  },
-  {
-   "title": "Palworld временно убрали из EGS из-за «ошибки» — геймеры припомнили Epic Games вайб-кодинг и ИИ",
-   "url": "https://www.igromania.ru/news/170827/palworld-vremenno-ubrali-iz-egs-iz-za-oshibki-gejmeryi-pripomnili-epic-games-vajb-koding-i-ii/",
-   "source": "Игромания",
-   "time": 1797669529,
-   "image": "https://newcdn.igromania.ru//r/947bff2f7f8ffd8a5f2e883146a06cba/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/19/5fd68eb8-c86e-48c4-ab0f-340c4358d217.jpg",
-   "text": "Epic Games временно убрала Palworld из EGS, где она вышла буквально на днях. Это произошло после того, как компания допустила какую-то ошибку и не смогла предоставить игрокам…"
   }
  ]
 }
