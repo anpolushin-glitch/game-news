@@ -1,6 +1,38 @@
 {
- "updated": 1797907514,
+ "updated": 1797910960,
  "items": [
+  {
+   "title": "В свежем тизере коллаборации Rainbow Six Siege с DOOM показали скин Палача Рока для Tachanka",
+   "url": "https://www.igromania.ru/news/170866/v-svezhem-tizere-kollaboratsii-rainbow-six-siege-s-doom-pokazali-skin-palacha-roka-dlya-tachanka/",
+   "source": "Игромания",
+   "time": 1797909307,
+   "image": "https://newcdn.igromania.ru//r/aa394739d3d4696cfe7b71afb5a19488/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/22/9da60890-2a81-4c4f-933f-6232a54e56b5.jpg",
+   "text": "Коллаборация между Tom Clancy’s Rainbow Six Siege и серией DOOM получила свежий тизер-трейлер."
+  },
+  {
+   "title": "Обновление Wuthering Waves 4.0 уже доступно — личный костюм «Железного человека», гигантский новый регион и многое другое",
+   "url": "https://www.goha.ru/obnovlenie-wuthering-waves-40-uzhe-dostupno-lichnyj-kostyum-zheleznogo-cheloveka-gigantskij-novyj-region-i-mnogoe-drugoe-dZ1peb",
+   "source": "GoHa",
+   "time": 1797908654,
+   "image": "https://images.goha.ru/E:Mn/fU/qKhOh9BrsF.jpg",
+   "text": "Kuro Games выпустила крупное обновление 4.0 для Wuthering Waves, которое запускает годовую сюжетную арку. Читать дальше →"
+  },
+  {
+   "title": "Разработчики Metroid Prime назвали ремейк Ocarina of Time \"идеальным примером того, что индустрия потеряла, сделав ставку на графику, катсцены и большие миры\"",
+   "url": "https://shazoo.ru/2026/12/22/195968/razrabotciki-metroid-prime-nazvali-remeik-ocarina-of-time-idealnym-primerom-togo-cto-industriia-poteriala-sdelav-stavku-na-grafiku-katsceny-i-bolsie-miry",
+   "source": "Shazoo",
+   "time": 1797908400,
+   "image": "https://cdn.shazoo.ru/895962_q1Pdb82_7964c14503598aa58581b69396ea55bf.jpg",
+   "text": "Ремейк The Legend of Zelda: Ocarina of Time для Switch 2 в 2026 году приняли так же тепло, как оригинал в 1998-м, хотя основа игры почти не изменилась. Бывшие разработчики Metroid…"
+  },
+  {
+   "title": "Создатели «Ведьмака 4» поговорили о «новой» Цири, влиянии Cyberpunk 2077, мокапе и не только",
+   "url": "https://www.igromania.ru/news/170865/sozdateli-vedmaka-4-pogovorili-o-novoj-tsiri-vliyanii-cyberpunk-2077-mokape-i-ne-tolko/",
+   "source": "Игромания",
+   "time": 1797907589,
+   "image": "https://newcdn.igromania.ru//r/af7056088a29373f97697327d9cb48d1/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/22/39080029-0abb-4e5d-8c70-61e12dd66ddb.jpg",
+   "text": "CD Projekt Red и PC Gamer подготовили специальный ролик по «Ведьмак 4», посвящённый Цири и её актрисе, Сиаре Беркли, и разработке самой игры."
+  },
   {
    "title": "Вышел неофициальный ПК-порт Killzone 2 с поддержкой 4K, 120 FPS и полной русской озвучкой",
    "url": "https://shazoo.ru/2026/12/22/195964/vysel-neoficialnyi-pk-port-killzone-2-s-podderzkoi-4k-120-fps-i-polnoi-russkoi-ozvuckoi",
@@ -1098,14 +1130,6 @@
    "text": "Создатель BioShock Кен Левин поделился мнением о Grand Theft Auto VI. По его словам, это действительно очень значимый релиз для всей индустрии."
   },
   {
-   "title": "Fallout 4 получила мод на разрушение более 900 объектов окружения",
-   "url": "https://shazoo.ru/2026/12/21/195923/fallout-4-polucila-mod-na-razrusenie-bolee-900-obieektov-okruzeniia",
-   "source": "Shazoo",
-   "time": 1797841200,
-   "image": "https://cdn.shazoo.ru/895870_kWp9Izx_fallout.jpg",
-   "text": "Моддер Bryant21 выпустил для Fallout 4 мод Destructible World, позволяющий разрушать более 900 объектов. Деревья, мешки с песком, заборы, фонари и прочие элементы окружения теперь…"
-  },
-  {
    "title": "Да, так можно было: Grand Theft Auto 6 показала 114 FPS на взломанных PS5 и PS5 Pro",
    "url": "https://www.goha.ru/da-tak-mozhno-bylo-grand-theft-auto-6-pokazala-114-fps-na-vzlomannyh-ps5-i-ps5-pro-xLopnQ",
    "source": "GoHa",
@@ -1120,14 +1144,6 @@
    "time": 1797840543,
    "image": "https://images.goha.ru/E:Mn/st/08rr7pOQTM.jpg",
    "text": "Epic Games обновит условия использования 21 января 2027 года. Новые правила запрещают обучать генеративные ИИ-модели на коде и контенте Fortnite, Rocket League, Fall Guys и других…"
-  },
-  {
-   "title": "Cygames «абсолютно не намерена использовать ИИ в своих творческих работах». По крайней мере пока",
-   "url": "https://www.goha.ru/cygames-absolyutno-ne-namerena-ispolzovat-ii-v-svoih-tvorcheskih-rabotah-po-krajnej-mere-poka-lMo38j",
-   "source": "GoHa",
-   "time": 1797840000,
-   "image": "https://images.goha.ru/E:NJ/Ce/vS0QceS6A8.jpg",
-   "text": "CyberAgent, материнская структура студии Cygames, недавно прокомментировала вопросы использования технологий искусственного интеллекта в своей деятельностиЧитать дальше →"
   },
   {
    "title": "​Modern Warfare 4, 007 First Light и Resident Evil Requiem можно забрать со скидками в PS Store",
@@ -1184,22 +1200,6 @@
    "time": 1797835546,
    "image": "https://coop-land.ru/uploads/posts/2026-12/1797834968_1.jpg",
    "text": "Опробовать новинку могут все владельцы оригинальной игры, а разработчики обещают шокирующий прирост кадров в секунду."
-  },
-  {
-   "title": "В Mewgenics исправили случайные промахи и скорректировали количество котят",
-   "url": "https://www.igromania.ru/news/170843/v-mewgenics-ispravili-sluchajnyie-promahi-i-skorrektirovali-kolichestvo-kotyat/",
-   "source": "Игромания",
-   "time": 1797833160,
-   "image": "https://newcdn.igromania.ru//r/f59f625c81b6b3a87e33ea01e41806e8/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/21/b678b7c2-a365-495a-a0fe-926c8e766a4d.jpg",
-   "text": "Разработчики Mewgenics выпустили обновление в бете и призвали фанатов делиться обратной связью, чтобы как можно скорее закончить его тестирование."
-  },
-  {
-   "title": "Тираж Drunken Goddess Reflux добрался до трёх миллионов копий",
-   "url": "https://www.igromania.ru/news/170842/tirazh-drunken-goddess-reflux-dobralsya-do-tryoh-millionov-kopij/",
-   "source": "Игромания",
-   "time": 1797831816,
-   "image": "https://newcdn.igromania.ru//r/5086e2775b9817d20b4ff701d512ea29/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/21/25db1ed7-bb9c-4d83-b543-6d4020518fd8.jpg",
-   "text": "Разработчики Pukey Goddess Shot Trick (она же Drunken Goddess Reflux) сообщили, что тираж игры составляет три миллиона копий."
   }
  ]
 }
