@@ -1,6 +1,78 @@
 {
- "updated": 1797954026,
+ "updated": 1797957678,
  "items": [
+  {
+   "title": "За Хайрул! Вышел первый трейлер фильма по мотивам The Legend of Zelda",
+   "url": "https://coop-land.ru/news/37549-za-hayrul-vyshel-pervyy-treyler-filma-po-motivam-the-legend-of-zelda.html",
+   "source": "Coop-Land",
+   "time": 1797956514,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797956451_1.jpg",
+   "text": "Проектом занимается студия Sony."
+  },
+  {
+   "title": "Мутировавший вариант COVID-19 \"Перийовий\" вызывает уже 40% случаев в США накануне Рождества",
+   "url": "https://shazoo.ru/2026/12/22/196019/mutirovavsii-variant-covid-19-periiovii-vyzyvaet-uze-40-slucaev-v-ssa-nakanune-rozdestva",
+   "source": "Shazoo",
+   "time": 1797956400,
+   "image": "https://cdn.shazoo.ru/896088_7pO3eX3_covid.jpg",
+   "text": "Соединённые Штаты встречают рождественские праздники на фоне нового роста заболеваемости COVID-19. По данным Центров по контролю и профилактике заболеваний США (CDC), на PJ.2.1,…"
+  },
+  {
+   "title": "EOS Black запустит бета-тест осад 27 декабря — в игре также обновили души и камни",
+   "url": "https://www.goha.ru/eos-black-zapustit-beta-test-osad-27-dekabrya-v-igre-takzhe-obnovili-dushi-i-kamni-x1DBb5",
+   "source": "GoHa",
+   "time": 1797955200,
+   "image": "https://images.goha.ru/E:Be/rO/WSq6KqmTPF.jpg",
+   "text": "В январе 2027 года игроков EOS Black ждет полноценный старт Siege Warfare — массового PvP, куда пустят не только гильдии, но и одиночек на правах наемников. Читать дальше →"
+  },
+  {
+   "title": "Игры Nexon получили рождественские ивенты — праздник охватил 20 проектов",
+   "url": "https://www.goha.ru/igry-nexon-poluchili-rozhdestvenskie-iventy-prazdnik-ohvatil-20-proektov-xzBLYk",
+   "source": "GoHa",
+   "time": 1797955200,
+   "image": "https://images.goha.ru/E:D5/sr/AichnfIqYu.jpg",
+   "text": "Компания Nexon объявила 22 декабря о запуске рождественских событий сразу в 20 своих активных играх. В каждом проекте подготовили задания за вход, временные активности и…"
+  },
+  {
+   "title": "PlayStation удалила рождественский пост после волны критики из-за отказа от дисков",
+   "url": "https://shazoo.ru/2026/12/22/195975/playstation-udalila-rozdestvenskii-post-posle-volny-kritiki-iz-za-otkaza-ot-diskov",
+   "source": "Shazoo",
+   "time": 1797955200,
+   "image": "https://cdn.shazoo.ru/895989_EygcsCA_discs.jpg",
+   "text": "PlayStation Germany попыталась вызвать у игроков ностальгию по рождественским подаркам, но вместо этого нарвалась на волну критики. Компания спросила пользователей, какие игры для…"
+  },
+  {
+   "title": "2026-й в цифрах: господство GTA VI и падение доли консолей",
+   "url": "https://stopgame.ru/newsdata/73979/2026_y_v_cifrah_gospodstvo_gta_vi_i_padenie_doli_konsoley",
+   "source": "StopGame",
+   "time": 1797954552,
+   "image": "https://images.stopgame.ru/news/2026/12/22/-s-VgO8p.jpg",
+   "text": "Перед тем, как отправиться отмечать католическое Рождество, редакция сайта GamesIndustry.biz подвела итоги уходящего игрового года. Полученные результаты как обычно оформили в…"
+  },
+  {
+   "title": "Разработчики Overwatch провели серию праздничных трансляций по игре",
+   "url": "https://www.noob-club.ru/index.php?topic=113109.0",
+   "source": "Noob Club",
+   "time": 1797954266,
+   "image": "https://images.noob-club.ru/news/2026/12/615/w1i57mtuaa.jpg",
+   "text": "В декабре разработчики Overwatch провели серию праздничных трансляций, на которых обсудили самые разные особенности игры и ее сюжета. Вот несколько интересных моментов с этих…"
+  },
+  {
+   "title": "Самые короткие игры с открытым миром",
+   "url": "https://coop-land.ru/helpguides/top/37376-samye-korotkie-igry-s-otkrytym-mirom.html",
+   "source": "Coop-Land",
+   "time": 1797954159,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1797954140_dredge.jpg",
+   "text": "Подобные игры отлично подойдут тем, кто предпочитает законченные приключения без многодневного погружения."
+  },
+  {
+   "title": "Энтузиаст запустил Windows XP и Longhorn на процессоре Intel 386, установка шла 12 часов",
+   "url": "https://shazoo.ru/2026/12/22/195959/entuziast-zapustil-windows-xp-i-longhorn-na-processore-intel-386-ustanovka-sla-12-casov",
+   "source": "Shazoo",
+   "time": 1797954000,
+   "image": "https://cdn.shazoo.ru/896054_nwe5ung_chip.jpg",
+   "text": "Энтузиаст ретро-Windows Боб Пони установил и загрузил Windows XP Professional SP3 на процессоре Intel 386. Этот чип вышел в 1985 году, за поколение до 486. Обойти ограничения…"
+  },
   {
    "title": "Японские разработчики назвали The Legend of Zelda: Ocarina of Time лучшей игрой 2026 года — GTA VI на втором месте",
    "url": "https://gamemag.ru/news/202656/japans-biggest-developers-just-crowned-ocarina-of-time-goty",
@@ -16,6 +88,14 @@
    "time": 1797953460,
    "image": "https://gamemag.ru/images/cache/News/News202657/58bd934a10-1_450x350.webp",
    "text": "Выход The Witcher 4 ожидается в 2028 году. Игра положит начало новой трилогии с Цири в главной роли."
+  },
+  {
+   "title": "Кен Левин почти не участвует в ремейке BioShock, но ждёт его с интересом",
+   "url": "https://shazoo.ru/2026/12/22/195948/ken-levin-pocti-ne-ucastvuet-v-remeike-bioshock-no-zdet-ego-s-interesom",
+   "source": "Shazoo",
+   "time": 1797953400,
+   "image": "https://cdn.shazoo.ru/896058_ftqtZSB_8pngfy5d7ewxpogj2ytiry-1920-80.jpg",
+   "text": "Создатель BioShock Кен Левин заявил, что не принимает существенного участия в разработке ремейка оригинальной игры. При этом он с нетерпением ждёт возможности увидеть результат.…"
   },
   {
    "title": "Пользователи Steam стали меньше играть в новинки",
@@ -882,28 +962,12 @@
    "text": "За прошлую неделю Grand Theft Auto VI купили свыше 1,5 млн раз, заявил отраслевой аналитик Рис Эллиотт. Игра принесла создателям ещё 125 млн долларов."
   },
   {
-   "title": "Тысячи долларов за DLC: почему длинные списки дополнений в Steam отпугивают игроков",
-   "url": "https://shazoo.ru/2026/12/22/195946/tysiaci-dollarov-za-dlc-pocemu-dlinnye-spiski-dopolnenii-v-steam-otpugivaiut-igrokov",
-   "source": "Shazoo",
-   "time": 1797920400,
-   "image": "https://cdn.shazoo.ru/895924_fiJSlYQ_dlc.jpg",
-   "text": "The Sims 4 с 2022 года раздают бесплатно, но страница игры в Steam давно похожа на каталог гипермаркета. Полный набор дополнений, по разным подсчётам, стоит больше тысячи…"
-  },
-  {
    "title": "AMD нет оправдания — моддер сделал мульти генерацию кадров FSR x6 для трех поколений Radeon",
    "url": "https://www.goha.ru/amd-net-opravdaniya-modder-sdelal-multi-generaciyu-kadrov-fsr-x6-dlya-treh-pokolenij-radeon-dXRpeA",
    "source": "GoHa",
    "time": 1797919200,
    "image": "https://images.goha.ru/E:Bs/yW/4L7sJ2VLwC.jpg",
    "text": "Студент-разработчик под ником umutcancill выпустил на GitHub модификацию NoExcuse, которая открывает до 6x Multi Frame Generation на базе алгоритма AMD FSR Frame Generation 4.0.2…"
-  },
-  {
-   "title": "Аниматор BioWare показал ранние анимации биотики из отменённой пятой Mass Effect",
-   "url": "https://shazoo.ru/2026/12/22/195979/animator-bioware-pokazal-rannie-animacii-biotiki-iz-otmenennoi-piatoi-mass-effect",
-   "source": "Shazoo",
-   "time": 1797919200,
-   "image": "https://cdn.shazoo.ru/895982_lOgzOrs_mass-effect.jpg",
-   "text": "Ровно два месяца назад EA отменила Mass Effect: Universe, пятую номерную часть научно-фантастической серии, а в октябре закрыла и саму BioWare. Бывшие сотрудники студии продолжают…"
   },
   {
    "title": "Фанаты Palworld хотят так много, что им нужна новая игра, заявили в Pocketpair",
@@ -920,14 +984,6 @@
    "time": 1797917700,
    "image": "https://newcdn.igromania.ru//r/a664468972d218343f03a067e4b241dd/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/22/c651d01c-1cc6-41c4-9704-9ab884b5bcce.jpg",
    "text": "Archetype Entertainment опубликовала игровую статистику демоверсии Exodus (2027). Её, напомним, выпустили во время The Game Awards 2026 и скачали уже более 650 тысяч раз."
-  },
-  {
-   "title": "Японец, который женился на Хацунэ Мику, получил медаль почёта от императора",
-   "url": "https://shazoo.ru/2026/12/22/195957/iaponec-kotoryi-zenilsia-na-xacune-miku-polucil-medal-poceta-ot-imperatora",
-   "source": "Shazoo",
-   "time": 1797917400,
-   "image": "https://cdn.shazoo.ru/895969_f5W43Ni_akihiko-kondo.jpg",
-   "text": "Акихико Кондо, прославившийся свадьбой с виртуальной певицей Хацунэ Мику, получил от императора Японии медаль почёта с тёмно-синей лентой. Об этом он сообщил в своём аккаунте в X.…"
   },
   {
    "title": "Разработчики Forever исправили «фарм» золота в Крепости Крол'док и на Террасе Создателя",
@@ -954,14 +1010,6 @@
    "text": "Разработчик mr-Native развивает проект PSWloader, который запускает полноценную Windows 11 напрямую на железе PlayStation 5 через кастомную прошивку UEFI — без виртуализации и…"
   },
   {
-   "title": "Приключения с аниме-девочками в трейлере симулятора автостопа Hitch Happens",
-   "url": "https://shazoo.ru/2026/12/22/195936/prikliuceniia-s-anime-devockami-v-treilere-simuliatora-avtostopa-hitch-happens",
-   "source": "Shazoo",
-   "time": 1797915600,
-   "image": "https://cdn.shazoo.ru/895907_Y4TPs0Z_hitch.jpg",
-   "text": "В Hitch Happens придётся путешествовать автостопом и садиться в машины к людям, рядом с которыми в обычной жизни вряд ли захотелось бы оказаться. Разработчики называют Hitch…"
-  },
-  {
    "title": "Срочные исправления World of Warcraft – 21 декабря 2026 г.",
    "url": "https://www.noob-club.ru/index.php?topic=113100.0",
    "source": "Noob Club",
@@ -984,14 +1032,6 @@
    "time": 1797912885,
    "image": "https://images.noob-club.ru/news/2026/06/615/j5mvrn9lm3.jpg",
    "text": "Подходит к концу 18 неделя неделя 2 сезона Midnight, во время которой отважные бойцы, танки и лекари осваивали эпохальные+ подземелья. Игроки участвовали в скоростных забегах и…"
-  },
-  {
-   "title": "Рейтинги бойцов, танков и лекарей в Отравленной Бездне на 18 неделе 2 сезона Midnight",
-   "url": "https://www.noob-club.ru/index.php?topic=113098.0",
-   "source": "Noob Club",
-   "time": 1797912479,
-   "image": "https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/SSA6NR4LD1VX1785170429186.png",
-   "text": "Подходит к концу 18 неделя неделя 2 сезона Midnight, во время которой игроки осваивали рейд Отравленная Бездна. Отважные рейдеры участвовали в напряженных сражениях с обитающими в…"
   },
   {
    "title": "Wuthering Waves заработала в 2026 году больше, чем Genshin Impact, Honkai: Star Rail, Zenless Zone Zero и Honkai Impact 3rd вместе взятые",
@@ -1160,46 +1200,6 @@
    "time": 1797873141,
    "image": "https://images.stopgame.ru/news/2026/12/21/ZML-erLzZ.jpg",
    "text": "Сотрудники Capcom в очередной раз хвастаются успехами своих игр. Сегодня компания объявила, что трилогия Monster Hunter Stories уже насчитывает более 5 миллионов реализованных…"
-  },
-  {
-   "title": "В Epic Store стартовала новая раздача – забираем бесплатно Demonic Mahjong",
-   "url": "https://coop-land.ru/news/37542-v-epic-store-startovala-novaya-razdacha-zabiraem-besplatno-demonic-mahjong.html",
-   "source": "Coop-Land",
-   "time": 1797872879,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1797872692_demonic-mahjong_cover_770x440.jpg",
-   "text": "Забираем карточный рогалик в духе Balatro с костяшками маджонга вместо карт."
-  },
-  {
-   "title": "Sony оконфузилась с рождественским обращением к поклонникам PlayStation",
-   "url": "https://gamemag.ru/news/202645/playstation-christmas-tweet-backlash-deleted-physical-games-memories",
-   "source": "GameMag",
-   "time": 1797872580,
-   "image": "https://gamemag.ru/images/cache/News/News202645/62a2db7c04-1_450x350.webp",
-   "text": "Игроки регулярно оставляют под публикациями компании комментарии с призывами сохранить физические носители и лозунгом «Нет диска — нет покупки»."
-  },
-  {
-   "title": "Официально: Сиквел 007 First Light не будет связан с новым фильмом о Джеймсе Бонде с Робертом Паттинсоном",
-   "url": "https://gamemag.ru/news/202646/007-first-light-sequel-not-connected-to-next-film-as-ioi-notes-theyre-two-different-things",
-   "source": "GameMag",
-   "time": 1797872520,
-   "image": "https://gamemag.ru/images/cache/News/News202646/c0827c29fd-1_450x350.webp",
-   "text": "Сейчас IO Interactive готовится к выпуску сюжетного дополнения Crown of Aleph для 007 First Light."
-  },
-  {
-   "title": "Marvel's Midnight Suns лишилась защиты Denuvo спустя 4 года после релиза — пираты сразу слили игру в сеть",
-   "url": "https://www.goha.ru/marvels-midnight-suns-lishilas-zashhity-denuvo-spustya-4-goda-posle-reliza-piraty-srazu-slili-igru-v-set-xzBLAY",
-   "source": "GoHa",
-   "time": 1797872400,
-   "image": "https://images.goha.ru/E:Cr/QG/nLsDeK4UKH.jpg",
-   "text": "Издатель 2K Games удалил защиту Denuvo из игры Marvel's Midnight Suns. Это произошло через четыре года после релиза. Сразу после обновления хакеры взломали версию без защиты и…"
-  },
-  {
-   "title": "Ролевой экшен Mortal Shell 2 продался тиражом в миллион копий за четыре месяца",
-   "url": "https://www.igromania.ru/news/170864/rolevoj-ekshen-mortal-shell-2-prodalsya-tirazhom-v-million-kopij-za-chetyire-mesyatsa/",
-   "source": "Игромания",
-   "time": 1797872399,
-   "image": "https://newcdn.igromania.ru//r/5afdbdf0989cc470eba27db5f8f77725/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/21/903bbab6-ddc7-4e94-8264-50b3b773f40b.jpg",
-   "text": "Авторы Mortal Shell 2 похвастались тем, что тираж ролевого экшена с момента релиза в августе превысил миллион копий на PC, PlayStation 5 и Xbox Series."
   }
  ]
 }
