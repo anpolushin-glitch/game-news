@@ -1,6 +1,70 @@
 {
- "updated": 1798120374,
+ "updated": 1798123342,
  "items": [
+  {
+   "title": "Forbes: Destiny вновь становится главной франшизой Bungie",
+   "url": "https://gamemag.ru/news/202679/destiny-projects-now-majority-of-resources-and-focus-at-bungie",
+   "source": "GameMag",
+   "time": 1798122300,
+   "image": "https://gamemag.ru/images/cache/News/News202679/b68d24af10-1_450x350.webp",
+   "text": "Bungie может начать перебрасывать сотрудников с Marathon обратно на Destiny, чтобы ускорить возрождение научно-фантастической франшизы."
+  },
+  {
+   "title": "Поклонник Skyrim удивился, что волки нападают на оборотня в человеческой форме – и получил максимально лорное и логичное объяснение от знатоков",
+   "url": "https://shazoo.ru/2026/12/24/196112/poklonnik-skyrim-udivilsia-cto-volki-napadaiut-na-oborotnia-v-celoveceskoi-forme-i-polucil-maksimalno-lornoe-i-logicnoe-obieiasnenie-ot-znatokov",
+   "source": "Shazoo",
+   "time": 1798122000,
+   "image": "https://cdn.shazoo.ru/896286_25S0Qa1_1wa0jkrko49i1.jpeg",
+   "text": "Ролевые игры любят продавать фантазию о принадлежности: стань вампиром, и ночь будет на твоей стороне, стань оборотнем, и лес примет тебя как родного. На деле лес обычно встречает…"
+  },
+  {
+   "title": "Ремейк Star Wars: Knights of the Old Republic II может стать реальностью",
+   "url": "https://gamemag.ru/news/202671/sabers-ceo-kotor-ii-remake-is-a-logical-next-move",
+   "source": "GameMag",
+   "time": 1798121280,
+   "image": "https://gamemag.ru/images/cache/News/News202671/bafe0c1c26-1_450x350.webp",
+   "text": "В Saber Interactive создание такого проекта считают логичным следующим шагом для разработчиков современной версии Star Wars: Knights of the Old Republic."
+  },
+  {
+   "title": "Раскритикованных монстров из Serious Sam: The Third Encounter обновили на основе отзывов",
+   "url": "https://www.igromania.ru/news/170957/raskritikovannyih-monstrov-iz-serious-sam-the-third-encounter-obnovili-na-osnove-otzyivov/",
+   "source": "Игромания",
+   "time": 1798121155,
+   "image": "https://newcdn.igromania.ru//r/d2385d8fc01542a08396cf89be473466/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/24/31f9c603-ad29-409e-93a6-cf26f2f4759c.jpg",
+   "text": "Студия Croteam, известная по сериям Serious Sam и The Talos Principle, выпустила новогоднее обращение к поклонникам от лица Крутого Сэма."
+  },
+  {
+   "title": "Лусия против всех: Трэвис Скотт выпустил клип на песню из GTA VI",
+   "url": "https://gamemag.ru/news/202683/lusiya-protiv-vseh-trevis-skott-vypustil-klip-na-pesnyu-iz-gta-vi",
+   "source": "GameMag",
+   "time": 1798121099,
+   "image": "https://gamemag.ru/images/cache/News/News202683/5e6a6d4649-1_450x350.webp",
+   "text": "Рэпер Трэвис Скотт выпустил клип на песню Burn This Shit Down из игры GTA VI с участием исполнительницы главной роли."
+  },
+  {
+   "title": "ИИ SenseTime-Decision умеет играть в игры за вас, и этой модели не нужна дорогая видеокарта",
+   "url": "https://www.goha.ru/ii-sensetime-decision-umeet-igrat-v-igry-za-vas-i-etoj-modeli-ne-nuzhna-dorogaya-videokarta-dyYJA8",
+   "source": "GoHa",
+   "time": 1798120800,
+   "image": "https://images.goha.ru/E:MZ/Ct/vsXgJmCTZf.jpg",
+   "text": "Китайская компания SenseTime представила мультимодальную модель SenseNova-Decision-4B, построенную на базе Alibaba Qwen3.5-4B. Читать дальше →"
+  },
+  {
+   "title": "Игрок в Crusader Kings 3 скрестил две культуры, из-за чего легендарный скальд Эгиль Скаллагримссон превратился в огромного и уродливого папуаса",
+   "url": "https://shazoo.ru/2026/12/24/196111/igrok-v-crusader-kings-3-skrestil-dve-kultury-iz-za-cego-legendarnyi-skald-egil-skallagrimsson-prevratilsia-v-ogromnogo-i-urodlivogo-papuasa",
+   "source": "Shazoo",
+   "time": 1798120800,
+   "image": "https://cdn.shazoo.ru/896285_O2uFXdW_i.jpg",
+   "text": "Историческая стратегия обещает игроку прожить Средневековье, но на деле чаще позволяет его переписать. Уже через пару поколений привычная карта Европы может превратиться в нечто,…"
+  },
+  {
+   "title": "Capcom удалила Denuvo из Resident Evil Requiem через десять месяцев после релиза",
+   "url": "https://shazoo.ru/2026/12/24/196110/capcom-udalila-denuvo-iz-resident-evil-requiem-cerez-desiat-mesiacev-posle-reliza",
+   "source": "Shazoo",
+   "time": 1798119600,
+   "image": "https://cdn.shazoo.ru/896276_rL38rGn_zagruzeno.jpg",
+   "text": "Capcom убрала защиту Denuvo из ПК-версии Resident Evil Requiem. Игроки, которые бойкотировали тайтл из-за этой технологии, теперь могут его купить. Resident Evil Requiem вышла в…"
+  },
   {
    "title": "Что известно о Project Ashlight — новой MMORPG от создателей отменённого порта New World Project Azoth",
    "url": "https://www.goha.ru/chto-izvestno-o-project-ashlight-novoj-mmorpg-ot-sozdatelej-otmenyonnogo-porta-new-world-project-azoth-lKLpKN",
@@ -122,28 +186,12 @@
    "text": "К годовщине пройдут сюжетные ивенты и появится первый персонаж для совместного боя. В январе начнется продажа праздничных наборов с товарами.Читать дальше →"
   },
   {
-   "title": "Расписание BETBOOM Streamers Battle 7 по CS 2. Плей-офф. 24 декабря. Шадоукек – Аункер, Чоппер – Овердрайв",
-   "url": "https://cyber.sports.ru/cs/1117476039-raspisanie-matchej-betboom-streamers-battle-7-po-cs-2.html",
-   "source": "Sports Кибер",
-   "time": 1798116000,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/747/603/9/share/74d1b5_no_text_300x300.jpg",
-   "text": "ЗДЕСЬ НОВЫЙ ГОД, а еще куча призов и 100 000 000 фрибетов! Даты проведения BETBOOM Streamers Battle 7 по CS 2 – с 18 по 28 декабря. Турнир пройдет в онлайн-формате с LAN-финалом в…"
-  },
-  {
    "title": "Как бесплатно получить от NASA кусочек космоса с именным сертификатом",
    "url": "https://shazoo.ru/2026/12/24/196127/kak-besplatno-polucit-ot-nasa-kusocek-kosmosa-s-imennym-sertifikatom",
    "source": "Shazoo",
    "time": 1798116000,
    "image": "https://cdn.shazoo.ru/896365_L21uzWJ_space.jpg",
    "text": "NASA предлагает бесплатно \"усыновить\" крошечную частичку космоса и получить именной сертификат. Прав на внеземную недвижимость документ не даёт, зато участнику достаётся один…"
-  },
-  {
-   "title": "Nix дал совет стримерам на примере Папича: «Нужно быть максимально трушным»",
-   "url": "https://cyber.sports.ru/dota2/1117494124-nix-dal-sovet-strimeram-na-primere-papicha-nuzhno-byt-maksimalno-trush.html",
-   "source": "Sports Кибер",
-   "time": 1798115940,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/749/412/4/share/62b744_no_text_300x300.jpg",
-   "text": "Александр « Nix » Левин дал совет начинающим стримерам. «У них там все настроено: Stream Deck, переключение, супертоповый микрофон с крутой аудиокартой, [но от этого не зависит],…"
   },
   {
    "title": "Aliens: Fireteam Elite 2 выйдет на Nintendo Switch 2 9 марта 2027 года",
@@ -234,22 +282,6 @@
    "text": "Один из руководителей Capcom Харухиро Цудзимото рассказал, что компания использует искусственный интеллект, но со строгими ограничениями."
   },
   {
-   "title": "«Вкусно – и точка» запустила геймерское меню с кастомными кейкапами",
-   "url": "https://cyber.sports.ru/games/1117493872-vkusno-i-tochka-zapustila-gejmerskoe-menyu-s-kastomnymi-kejkapami.html",
-   "source": "Sports Кибер",
-   "time": 1798113180,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/749/387/2/share/ac20cf_no_text_300x300.jpg",
-   "text": "В сети ресторанов «Вкусно – и точка» можно приобрести геймерское меню с коллекционными кейкапами для механических клавиатур. Помимо прямого назначения, кейкапы можно использовать…"
-  },
-  {
-   "title": "Molodoy сыграл 27 матчей на Faceit за последние 3 дня. Он выиграл мейджор 1,5 недели назад",
-   "url": "https://cyber.sports.ru/cs/1117493812-molodoy-sygral-27-matchej-na-faceit-za-poslednie-3-dnya-on-vyigral-mej.html",
-   "source": "Sports Кибер",
-   "time": 1798112400,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/749/381/2/share/d50459_no_text_300x300.jpg",
-   "text": "Данил « Molodoy » Голубенко начал гриндить  Faceit  после победы на мейджоре в Сингапуре. За последние 3 дня снайпер Furia сыграл 27 матчей: 21 декабря – 5 игр, 22 декабря – 13…"
-  },
-  {
    "title": "Отец продал свиней и отправил 31-летнюю дочь в лагерь от игровой зависимости, хотя она зарабатывала на играх",
    "url": "https://shazoo.ru/2026/12/24/196120/otec-prodal-svinei-i-otpravil-31-letniuiu-doc-v-lager-ot-igrovoi-zavisimosti-xotia-ona-zarabatyvala-na-igrax",
    "source": "Shazoo",
@@ -272,14 +304,6 @@
    "time": 1798111500,
    "image": "https://newcdn.igromania.ru//r/73d88b1c6bb687ecca8ed7c0f26f9d1c/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/24/48c7cded-45eb-40bc-ab5d-a74866052888.jpg",
    "text": "Менеджер Bungie по коммуникациям Дилан Гафнер заявил, что студия не пытается спасти Destiny 2 возвращением старого контента."
-  },
-  {
-   "title": "Рэпер Трэвис Скотт выпустил клип на песню Burn This Shit Down с Манни Л. Перес, сыгравшей Люсию в GTA 6",
-   "url": "https://cyber.sports.ru/games/1117493714-reper-trevis-skott-vypustil-klip-na-pesnyu-burn-this-shit-down-s-manni.html",
-   "source": "Sports Кибер",
-   "time": 1798111260,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/749/371/4/share/6044a9_no_text_300x300.jpg",
-   "text": "Рэпер Трэвис Скотт выпустил клип на песню Burn This Shit Down из саундтрека  Grand Theft Auto 6 . Главную женскую роль в ролике исполнила актриса Мэнни Л. Перес, подарившая…"
   },
   {
    "title": "Техногиганты нанимают ведьм и астрологов, а глава OpenAI спрашивает, не фейк ли это",
@@ -370,14 +394,6 @@
    "text": "Одним из спорных решений Grand Theft Auto 6 стала организация постигрового контента: после титров игроки возвращаются к точке перед последней миссией, а Джейсон и Люсия продолжают…"
   },
   {
-   "title": "«Обсессия» стала самым популярным фильмом 2026 года на IMDb",
-   "url": "https://cyber.sports.ru/cinema/1117493454-obsessiya-stala-samym-populyarnym-filmom-2026-goda-na-imdb.html",
-   "source": "Sports Кибер",
-   "time": 1798108200,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/749/345/4/share/082152_no_text_300x300.jpg",
-   "text": "«Обсессия» режиссера Кари Баркера возглавила рейтинг самых популярных фильмов 2026 года по версии IMDb. Список итогов года составили на основе просмотров страниц фильмов,…"
-  },
-  {
    "title": "Нарративный директор The Witcher 4 рассказал, какой будет \"новая Цири\"",
    "url": "https://shazoo.ru/2026/12/24/196147/narrativnyi-direktor-the-witcher-4-rasskazal-kak-budet-novaia-ciri",
    "source": "Shazoo",
@@ -466,14 +482,6 @@
    "text": "Узбекская студия Kraken Express показала новый биом для своего пиратского приключения Windrose."
   },
   {
-   "title": "NS – Посашкову: «Я бы рекомендовал тебе чуть меньше ЧСВ иметь. Просто дружеский совет. Не комментируй его»",
-   "url": "https://cyber.sports.ru/dota2/1117493216-ns-posashkovu-ya-by-rekomendoval-tebe-chut-menshe-chsv-imet-prosto-dru.html",
-   "source": "Sports Кибер",
-   "time": 1798105260,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/749/321/6/share/9471e3_no_text_300x300.jpg",
-   "text": "Ярослав « NS » Кузнецов дал совет генеральному продюсеру студии Paragon  Сергею Посашкову . «Слушай, я бы на твоем месте..."
-  },
-  {
    "title": "Магазин раскрыл облик Хэла Джордана в Injustice 3 раньше времени",
    "url": "https://shazoo.ru/2026/12/24/196091/magazin-raskryl-oblik-xela-dzordana-v-injustice-3-ranse-vremeni",
    "source": "Shazoo",
@@ -506,14 +514,6 @@
    "text": "Бывший разработчик Rockstar Джо Рубино считает, что Red Dead Redemption 3 уже находится в разработке, причём довольно давно. По его мнению, студия сделает ставку на ИИ, чтобы не…"
   },
   {
-   "title": "Галеев – Посашкову: «Я искренне не понимаю, почему Сергей постоянно держит оборону и везде ищет врагов»",
-   "url": "https://cyber.sports.ru/dota2/1117493079-galeev-posashkovu-ya-iskrenne-ne-ponimayu-pochemu-sergej-postoyanno-de.html",
-   "source": "Sports Кибер",
-   "time": 1798103400,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/749/307/9/share/1e2bcb_no_text_300x300.jpg",
-   "text": "Роман Галеев ответил генеральному продюсеру Paragon  Сергею Посашкову . «Я искренне не понимаю, почему Сергей постоянно держит оборону и везде ищет врагов (вам достаточно…"
-  },
-  {
    "title": "Судьба 50 персонажей MCU после «Мстители: Доктор Дум»: живые, мертвые и забытые",
    "url": "https://www.goha.ru/sudba-50-personazhej-mcu-posle-mstiteli-doktor-dum-zhivye-mertvye-i-zabytye-dJ0p63",
    "source": "GoHa",
@@ -544,14 +544,6 @@
    "time": 1798102800,
    "image": "https://cdn.shazoo.ru/896303_27APRwj_324.jpg",
    "text": "Исследователи из Северо-Восточного университета проанализировали 508 192 англоязычных отзыва в Steam. Выяснилось, что большинство игроков отвергают контент, созданный ИИ ради…"
-  },
-  {
-   "title": "Сергей Посашков: «Роман Галеев поливал нас говном раз в неделю, работая на Спортсе’’, а как только уволился – написал первый пост, что Paragon кастит лучше FISSURE»",
-   "url": "https://cyber.sports.ru/dota2/1117492877-sergej-posashkov-roman-galeev-polival-nas-govnom-raz-v-nedelyu-rabotay.html",
-   "source": "Sports Кибер",
-   "time": 1798102440,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/749/287/7/share/d9b4fc_no_text_300x300.jpg",
-   "text": "Генеральный продюсер Paragon  Сергей Посашков  в эфире «Штормового улита» ответил на вопрос об излишней сексуализации эфиров студии Paragon. «Почему не убрали? Потому что студией…"
   },
   {
    "title": "1 января решили не ждать: цены на технику в России уже взлетели на 22%",
@@ -658,28 +650,12 @@
    "text": "Студия Rays Network Limited выпустила мрачную MMORPG о боевых искусствах Cheonma: The Avengers на ПК и мобильных устройствах 24 декабря. Читать дальше →"
   },
   {
-   "title": "Вовупейна дисквалифицировали с Winline Star Series за саботирование матча",
-   "url": "https://cyber.sports.ru/dota2/1117492795-vovupejna-diskvalificzirovali-s-winline-star-series-za-sabotirovanie-m.html",
-   "source": "Sports Кибер",
-   "time": 1798099920,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/749/279/5/share/68ae67_no_text_300x300.jpg",
-   "text": "Владимир «Vovapain» Толмачев не сможет продолжать выступление на Winline Star Series 5 по Доте. Организаторы дисквалифицировали стримера с турнира в соответствии с пунктом 10.7…"
-  },
-  {
    "title": "Абсолютная власть: в России перевели сферу IT и связи на ручное управление через указы президента",
    "url": "https://www.goha.ru/absolyutnaya-vlast-v-rossii-pereveli-sferu-it-i-svyazi-na-ruchnoe-upravlenie-cherez-ukazy-prezidenta-40L9y8",
    "source": "GoHa",
    "time": 1798099812,
    "image": "https://images.goha.ru/E:Bh/OD/qclQXmSjXd.jpg",
    "text": "Государственная дума приняла во втором и третьем чтениях поправки к закону о контрсанкциях, которые наделяют президента России правом самостоятельно устанавливать особые правила в…"
-  },
-  {
-   "title": "NS об отсутствии ланов: «Как Дота оскуфела... Мы как будто в 2007 год вернулись»",
-   "url": "https://cyber.sports.ru/dota2/1117492743-ns-ob-otsutstvii-lanov-kak-dota-oskufela-my-kak-budto-v-2007-god-vernu.html",
-   "source": "Sports Кибер",
-   "time": 1798099440,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/749/274/3/share/f15e36_no_text_300x300.jpg",
-   "text": "Ярослав « NS » Кузнецов поделился мнением про состояние киберспортивной Доты. «Как Дота оскуфела, скукожилась, превратилась в то, во что превратилась... Я каждый раз смотрю и…"
   },
   {
    "title": "Легендарные процессоры AMD FX ускорились в 6,5 раз в отдельных тестах благодаря патчам GCC",
@@ -720,14 +696,6 @@
    "time": 1798098000,
    "image": "https://cdn.shazoo.ru/896226_fvmNnnk_dez-mil.jpg",
    "text": "Бразильская Coletivo Brejo анонсировала Dez Mil (10,000) – экшен-рогалик о побеге из леса, который вот-вот сгорит дотла. Главная героиня, сестра Елена, провалила задание под…"
-  },
-  {
-   "title": "В Доте исправили уязвимость с дублированием приказа и забанили читеров (бесконечное золото, ульта Лешрака)",
-   "url": "https://cyber.sports.ru/dota2/1117492595-v-dote-ispravili-uyazvimost-s-dublirovaniem-prikaza-i-zabanili-chitero.html",
-   "source": "Sports Кибер",
-   "time": 1798097760,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/749/259/5/share/cf0cc9_no_text_300x300.jpg",
-   "text": "Аналитик Денис « sikle » Лерман сообщил об исправлении критической уязвимости, с помощью которой читеры набивали бесконечное золото и мгновенно убивали врагов ультимейтом Лешрака."
   },
   {
    "title": "Создатель Minecraft Нотч выпустил бесплатный аналог Factorio, созданный с помощью ИИ",
@@ -978,14 +946,6 @@
    "text": "В документе описывается система управления с использованием нескольких датчиков, которая призвана сократить задержку ввода в игровых контроллерахЧитать дальше →"
   },
   {
-   "title": "Умер легендарный Клинт Иствуд, читеры захватывают Доту – Лешрак моментально убивает, новые «Мстители» продолжают покорять прокат, Dem0n впервые попал в топ-20 от HLTV и другие новости утра",
-   "url": "https://cyber.sports.ru/dota2/1117489528-umer-legendarnyj-klint-istvud-chitery-zaxvatyvayut-dotu-teper-leshrak-.html",
-   "source": "Sports Кибер",
-   "time": 1798084800,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/748/952/8/share/722740_no_text_300x300.jpg",
-   "text": "1. Утром 23 декабря  стало известно  о смерти Клинта Иствуда.  Голливудскому актеру и режиссеру было 96 лет. Новость сообщила представитель семьи Иствуда Сюзи Аронс. Смерть…"
-  },
-  {
    "title": "Мир глазами белки за 10 часов, Claude Opus 5.6 сделала фильм из 2479 строк кода",
    "url": "https://shazoo.ru/2026/12/24/196099/mir-glazami-belki-za-10-casov-claude-opus-56-sdelala-film-iz-2479-strok-koda",
    "source": "Shazoo",
@@ -1122,14 +1082,6 @@
    "text": "По его наблюдениям, подавляющее большинство студий уже в той или иной степени прибегают к помощи нейросетей, но не готовы открыто об этом говорить."
   },
   {
-   "title": "Тайка Вайтити снимет фильм о говорящей кошке и конце света по мотивам Dungeon Crawler Carl",
-   "url": "https://shazoo.ru/2026/12/23/195989/taika-vaititi-snimet-film-o-govoriashhei-koske-i-konce-sveta-po-motivam-dungeon-crawler-carl",
-   "source": "Shazoo",
-   "time": 1798057200,
-   "image": "https://cdn.shazoo.ru/896013_yR1dLBl_123.jpg",
-   "text": "NBCUniversal решила не ограничиваться сериалом по Dungeon Crawler Carl и готовит еще и полнометражный фильм. Сериал уже находится в разработке для Peacock, а за экранизацию для…"
-  },
-  {
    "title": "Начался 4 этап тестирования эпохальных+ подземелий 3 сезона Midnight на PTR обновления 12.2",
    "url": "https://www.noob-club.ru/index.php?topic=113138.0",
    "source": "Noob Club",
@@ -1162,22 +1114,6 @@
    "text": "Студия Infold Games запустит юбилейное обновление To Silvered Years в честь 3-летия Love and Deepspace 29 декабря. Читать дальше →"
   },
   {
-   "title": "Масштабные сражения и развитие средневекового города в первом трейлере стратегии House of Elites",
-   "url": "https://shazoo.ru/2026/12/23/196073/masstabnye-srazeniia-i-razvitie-srednevekovogo-goroda-v-pervom-treilere-strategii-house-of-elites",
-   "source": "Shazoo",
-   "time": 1798056000,
-   "image": "https://cdn.shazoo.ru/896202_pBjri7i_elites.jpg",
-   "text": "Вышел дебютный трейлер House of Elites, реалтаймовой стратегии в детально проработанном средневековом мире. Игра сочетает строительство замков и городов, управление экономикой,…"
-  },
-  {
-   "title": "Новое бета-обновление для Hollow Knight: Silksong делает бой с Кармелитой чуть проще",
-   "url": "https://shazoo.ru/2026/12/23/196047/novoe-beta-obnovlenie-dlia-hollow-knight-silksong-delaet-boi-s-karmelitoi-cut-proshhe",
-   "source": "Shazoo",
-   "time": 1798054800,
-   "image": "https://cdn.shazoo.ru/896140_I3JTxLC_zagruzeno-1.jpg",
-   "text": "Team Cherry выпустила новый патч для Hollow Knight: Silksong в публичной бета-ветке в Steam. Обновление упрощает один из самых неприятных поединков игры и вносит несколько удобных…"
-  },
-  {
    "title": "DLC Echoes of Spencer для Resident Evil Requiem уже можно предзаказать",
    "url": "https://stopgame.ru/newsdata/73997/dlc_echoes_of_spencer_dlya_resident_evil_requiem_uzhe_mozhno_predzakazat",
    "source": "StopGame",
@@ -1194,12 +1130,76 @@
    "text": "Платформа «Фогейм» объявила, что 17 февраля 2027 года в Lineage 2 Essence откроются новые серверы Lite. Читать дальше →"
   },
   {
-   "title": "Триумф GTA 6, лучшие игры в Steam, «популярность» Xbox — аналитики подвели итоги 2026 года",
-   "url": "https://www.igromania.ru/news/170927/triumf-gta-6-luchshie-igryi-v-steam-populyarnost-xbox-analitiki-podveli-itogi-2026-goda/",
-   "source": "Игромания",
-   "time": 1798051620,
-   "image": "https://newcdn.igromania.ru//r/50802980116f8110b416efe4b488742a/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/23/19640d3e-6ab7-499e-bb2d-617ba76d31ff.jpg",
-   "text": "На сайте GamesIndustry опубликовали традиционные итоги года, показывающие достижения игровой индустрии за 2026 год."
+   "title": "С 1986 года тираж The Legend of Zelda достиг 163 миллионов экземпляров",
+   "url": "https://www.goha.ru/s-1986-goda-tirazh-the-legend-of-zelda-dostig-163-millionov-ekzemplyarov-lb2VVR",
+   "source": "GoHa",
+   "time": 1798049220,
+   "image": "https://images.goha.ru/E:Bv/nO/7TVHRoGR6l.jpg",
+   "text": "Культовая франшиза The Legend of Zelda приносит Nintendo огромные деньги с 1986 года, и за эти сорок лет японский гигант в сумме реализовал 163 миллиона копий. Напомним, в серии…"
+  },
+  {
+   "title": "В The Witcher 4 сюжетные арки Ковира и Цинтры будут тесно дополнять друг друга",
+   "url": "https://stopgame.ru/newsdata/73996/v_the_witcher_4_syuzhetnye_arki_kovira_i_cintry_budut_tesno_dopolnyat_drug_druga",
+   "source": "StopGame",
+   "time": 1798048023,
+   "image": "https://images.stopgame.ru/news/2026/12/23/Nfi3Tcz.jpg",
+   "text": "В четвёртом «Ведьмаке» Цири сможет исследовать два региона — родную Цинтру и северное королевство Ковир. В каждой области ожидает собственная сюжетная ветка, но, в отличие от…"
+  },
+  {
+   "title": "GTA VI, Resident Evil Requiem и Zelda: Ocarina of Time возглавили список игр года от Game Informer",
+   "url": "https://stopgame.ru/newsdata/73995/gta_vi_resident_evil_requiem_i_zelda_ocarina_of_time_vozglavili_spisok_igr_goda_ot_game_informer",
+   "source": "StopGame",
+   "time": 1798047460,
+   "image": "https://images.stopgame.ru/news/2026/12/23/i_T1VAFF.jpg",
+   "text": "GTA VI продолжает собирать урожай наград — издание Game Informer признало её лучшей игрой года. Сегодня коллектив назвал топ-10 релизов 2026-го.… […]"
+  },
+  {
+   "title": "22 млн битв и 2,7 млн покрасок юнитов в статистике Warhammer 40,000: Dawn of War IV",
+   "url": "https://stopgame.ru/newsdata/73994/22_mln_bitv_i_2_7_mln_pokrasok_yunitov_v_statistike_warhammer_40_000_dawn_of_war_iv",
+   "source": "StopGame",
+   "time": 1798047054,
+   "image": "https://images.stopgame.ru/news/2026/12/23/pdrq8o4d.jpg",
+   "text": "В преддверии новогодних праздников студия KING Art обнародовала небольшую статистику игроков Warhammer 40,000: Dawn of War IV. Как оказалось, всего за 3 недели с момента релиза…"
+  },
+  {
+   "title": "Модификация Chronicles of Morgrad для Gothic II Online получила большое обновление",
+   "url": "https://coop-land.ru/news/37558-modifikaciya-chronicles-of-morgrad-dlya-gothic-ii-online-poluchil-bolshoe-obnovlenie.html",
+   "source": "Coop-Land",
+   "time": 1798047051,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1798047102_gothic-online_-update-22.12-_-official-trailer-_-chronicles-of-morgrad-1-47-screenshot.jpg",
+   "text": "Моддеры переработали боевую систему Gothic II и сделали ее куда более зрелищной. Новые приемы освоили как разбойники с мечами, так и тролли с драконами."
+  },
+  {
+   "title": "House of Elites – средневековая стратегия с замками, викингами и феодалами без микроменеджмента",
+   "url": "https://coop-land.ru/helpguides/new/37557-house-of-elites-srednevekovaya-strategiya-s-zamkami-vikingami-i-feodalami-bez-mikromenedzhmenta.html",
+   "source": "Coop-Land",
+   "time": 1798046069,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1798046021_cover-full-2560.jpg",
+   "text": "Англофоны в шоке от трехбуквенной аббревиатуры House of Elites и ждут стратегию про мотыги, ну а мы спокойно дожидаемся смеси Stronghold, Manor Lords и Bannerlord."
+  },
+  {
+   "title": "Выживалка Last Oasis получит главу 3 шестого сезона и вернется на Xbox",
+   "url": "https://www.goha.ru/vyzhivalka-last-oasis-poluchit-glavu-3-shestogo-sezona-i-vernetsya-na-xbox-40L990",
+   "source": "GoHa",
+   "time": 1798045200,
+   "image": "https://images.goha.ru/E:D3/F3/Pj6MMk32dG.jpg",
+   "text": "Команда Last Oasis подготовила сюрприз к концу 2026 года: запуск третьей главы шестого сезона стартует 24 декабря. Главное достижение — разработчики вновь получили сертификацию…"
+  },
+  {
+   "title": "Леон сможет сражаться мечом Данте в Resident Evil Requiem — Capcom показала новые костюмы для главных героев хоррора",
+   "url": "https://gamemag.ru/news/202670/resident-evil-requiem-dlc-devil-may-cry-babymetal-costumes",
+   "source": "GameMag",
+   "time": 1798044480,
+   "image": "https://gamemag.ru/images/cache/News/News202670/9ee552863d-1_450x350.webp",
+   "text": "Облачившись в костюм Данте из Devil May Cry 5, Леон сможет использовать в ближнем бою легендарный демонический меч охотника на демонов вместо своего топора."
+  },
+  {
+   "title": "Nintendo продала за последние три года более 30 миллионов копий игр серии The Legend of Zelda",
+   "url": "https://gamemag.ru/news/202667/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
+   "source": "GameMag",
+   "time": 1798044300,
+   "image": "https://gamemag.ru/images/cache/News/News202667/84c9f1723b-1_450x350.webp",
+   "text": "Значительный вклад в продажи серии внесли The Legend of Zelda: Breath of the Wild и The Legend of Zelda: Tears of the Kingdom."
   }
  ]
 }
