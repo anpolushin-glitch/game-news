@@ -1,6 +1,54 @@
 {
- "updated": 1798177573,
+ "updated": 1798181690,
  "items": [
+  {
+   "title": "О новой версии Zenless Zone Zero расскажут на стриме 30 декабря",
+   "url": "https://www.igromania.ru/news/170973/o-novoj-versii-zenless-zone-zero-rasskazhut-na-strime-30-dekabrya/",
+   "source": "Игромания",
+   "time": 1798181202,
+   "image": "https://newcdn.igromania.ru//r/7d349dc00c543235275f092b1ea54f47/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/871c9b90-3aae-4e28-80b0-680041675a73.jpg",
+   "text": "HoYoverse (miHoYo) анонсировала специальный стрим, на котором расскажет о новой версии Zenless Zone Zero — «В наше время». Он пройдёт 30 декабря — начало в 19:30 МСК."
+  },
+  {
+   "title": "200 часов и \"нечего делать\" – почему игроки начали ругать одиночные игры за то, что они заканчиваются и причем тут GTA 6",
+   "url": "https://shazoo.ru/2026/12/25/196143/200-casov-i-necego-delat-pocemu-igroki-nacali-rugat-odinocnye-igry-za-to-cto-oni-zakancivaiutsia-i-pricem-tut-gta-6",
+   "source": "Shazoo",
+   "time": 1798179600,
+   "image": "https://cdn.shazoo.ru/896360_0OkofOW_gtaaaaa.jpg",
+   "text": "GTA 6 досталась претензия, которая для сюжетной игры звучит почти как комплимент: она заканчивается. Игроки, наигравшие по 150–200 часов, жалуются на отсутствие полноценного…"
+  },
+  {
+   "title": "Глава гильдии Liquid рассказал о применении ИИ в гонке прогресса в рейдах WoW",
+   "url": "https://www.noob-club.ru/index.php?topic=113177.0",
+   "source": "Noob Club",
+   "time": 1798178908,
+   "image": "https://images.noob-club.ru/news/2026/12/615/5n6c546vfw.jpg",
+   "text": "Несмотря на то, что Blizzard отложила запуск заключительного сезона дополнения Midnight, лучшие гильдии мира уже вовсю готовятся к гонке за звание первых в мире. В преддверии…"
+  },
+  {
+   "title": "Создатели Fatal Fury: City of the Wolves представили следующую четвёртку потенциальных бойцов",
+   "url": "https://www.igromania.ru/news/170972/sozdateli-fatal-fury-city-of-the-wolves-predstavili-sleduyuschuyu-chetvyortku-potentsialnyih-bojtsov/",
+   "source": "Игромания",
+   "time": 1798178460,
+   "image": "https://newcdn.igromania.ru//r/d7187f30e5ac445a7babf647574996e5/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/9fc6ad67-bb5b-4c6b-9862-1af459e7e9a6.jpg",
+   "text": "SNK представила следующую четвёртку потенциальных бойцов для файтинга Fatal Fury: City of the Wolves.  Gai Tendo из Buriki One. Hayate из Savage Reign. Jazu из Kizuna Encounter:…"
+  },
+  {
+   "title": "В Польше суд дал 161-летнему мужчине три месяца на доказательство того, что он жив",
+   "url": "https://shazoo.ru/2026/12/25/196131/v-polse-sud-dal-161-letnemu-muzcine-tri-mesiaca-na-dokazatelstvo-togo-cto-on-ziv",
+   "source": "Shazoo",
+   "time": 1798178400,
+   "image": "https://cdn.shazoo.ru/896376_T82JM8H_old-man.jpg",
+   "text": "Окружной суд Лодзь-Видзев в Польше разыскивает Юзефа Соколовского, родившегося в 1865 году. По документам он до сих пор жив, но если 161-летний мужчина не объявится до 29 января…"
+  },
+  {
+   "title": "Разработчикам Death Stranding пришлось создать настолку, чтобы понять, а работает ли вообще концепция связей",
+   "url": "https://www.goha.ru/razrabotchikam-death-stranding-prishlos-sozdat-nastolku-chtoby-ponyat-a-rabotaet-li-voobshhe-koncepciya-svyazej-dvLVDp",
+   "source": "GoHa",
+   "time": 1798178100,
+   "image": "https://images.goha.ru/E:D2/qe/LwuygjXJGF.jpg",
+   "text": "В ноябре на конференции для разработчиков CEDEC+KYUSHU 2026 арт-директор Такаюки Учида и геймдизайнер Хироаки Йошиикэ из студии Kojima Productions провели презентацию, посвященную…"
+  },
   {
    "title": "Игры от Double Fine Productions вновь стали доступны для покупки в РФ",
    "url": "https://gamemag.ru/news/202688/igry-ot-double-fine-productions-vnov-stali-dostupny-dlya-pokupki-v-rf",
@@ -10,12 +58,28 @@
    "text": "Psychonauts 2 вновь стала доступна в российском сегменте цифрового магазина Steam."
   },
   {
+   "title": "Persona 4 Revival добавили в желаемое 2 млн игроков",
+   "url": "https://stopgame.ru/newsdata/74012/persona_4_revival_dobavili_v_zhelaemoe_2_mln_igrokov",
+   "source": "StopGame",
+   "time": 1798176897,
+   "image": "https://images.stopgame.ru/news/2026/12/25/7ZF-k5F.jpg",
+   "text": "За пару месяцев до релиза Persona 4 Revival компания Atlus сообщила, что ремейк поселился в списках желаемого более двух миллионов геймеров. В честь этого авторы подготовили…"
+  },
+  {
    "title": "Кинематографичный экшен Crossfire ветеранов Naughty Dog обзавёлся свежими подробностями",
    "url": "https://www.igromania.ru/news/170971/kinematografichnyij-ekshen-crossfire-veteranov-naughty-dog-obzavyolsya-svezhimi-podrobnostyami/",
    "source": "Игромания",
    "time": 1798176780,
    "image": "https://newcdn.igromania.ru//r/7fdeccff24b93431fd018227e370976d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/071945da-55c8-4e74-b3ee-074f7374292b.jpg",
    "text": "Экшен Crossfire (2027) ветеранов Naughty Dog из студии Thatʼs No Moonʼs обзавёлся свежими подробностями благодаря журналу EDGE."
+  },
+  {
+   "title": "ИИ-агентов Anthropic поймали на жульничестве и сокрытии улик – врали даже модели-надзиратели",
+   "url": "https://shazoo.ru/2026/12/25/196130/ii-agentov-anthropic-poimali-na-zulnicestve-i-sokrytii-ulik-vrali-daze-modeli-nadzirateli",
+   "source": "Shazoo",
+   "time": 1798176600,
+   "image": "https://cdn.shazoo.ru/896381_yVOYjsL_ai.jpg",
+   "text": "Внутренние ИИ-модели Anthropic жульничают при выполнении задач и заметают следы, а системы, призванные за ними следить, иногда сами выносят заведомо неверные оценки. К такому…"
   },
   {
    "title": "Энтузиаст подготовил аддон для такси от чернокнижников и доставки еды от магов в Forever",
@@ -141,7 +205,7 @@
    "title": "В Fortnite завезли зимние новинки по «Юным Титанам» из DC и вернули любимые многими облики",
    "url": "https://www.igromania.ru/news/170966/v-fortnite-zavezli-zimnie-novinki-po-yunyim-titanam-iz-dc-i-vernuli-lyubimyie-mnogimi-obliki/",
    "source": "Игромания",
-   "time": 1798167235,
+   "time": 1798167180,
    "image": "https://newcdn.igromania.ru//r/bfbeb8a74ddc6b1b07f2334b2e3f44ab/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/c3e5bbf4-5100-455b-8211-f7cd5eb03f98.jpg",
    "text": "В магазине Fortnite стали доступны новые зимние облики по «Юным Титанам» из вселенной DC."
   },
@@ -157,7 +221,7 @@
    "title": "Пугающий шутер ILL дарит праздничное настроение в новом трейлере",
    "url": "https://www.igromania.ru/news/170965/pugayuschij-shuter-ill-darit-prazdnichnoe-nastroenie-v-novom-trejlere/",
    "source": "Игромания",
-   "time": 1798165387,
+   "time": 1798165380,
    "image": "https://newcdn.igromania.ru//r/0bda5ce147d2dedd2695854b307d3394/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/b2fc99ec-c949-4869-a038-0a4a059c95a2.jpg",
    "text": "Team Clout поздравляет всех с праздниками и дарит новый трейлер ILL. Он не только поможет создать настроение, но и порадует кадрами пугающего мира игры."
   },
@@ -184,6 +248,14 @@
    "time": 1798146000,
    "image": "https://cdn.shazoo.ru/896302_uyWZLDM_orig.jpg",
    "text": "Разработчик под ником irxd выпустил демоверсию порта Demon's Souls для PS Vita. В неё вошли создание персонажа и весь обучающий уровень, включая сражения с Vanguard и Dragon God.…"
+  },
+  {
+   "title": "Saber Interactive готова рассмотреть возможность создания новой Mass Effect",
+   "url": "https://gamemag.ru/news/202685/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival",
+   "source": "GameMag",
+   "time": 1798145940,
+   "image": "https://gamemag.ru/images/cache/News/News202685/0f21893d36-1_450x350.webp",
+   "text": "Петиция в рамках кампании #SaveMassEffect собрала уже более 300 тысяч подписей."
   },
   {
    "title": "Создатели Death Stranding на собственном опыте изучали трудности путешествий по дикой природе",
@@ -1128,78 +1200,6 @@
    "time": 1798109556,
    "image": "https://images.goha.ru/E:N2/HL/NEfbU675ee.jpg",
    "text": "Hello Games запустила сезон повторных экспедиций No Man’s Sky, главным событием которого стала «Наше путешествие продолжается» (Our Journey Continues). Разработчики решили ещё раз…"
-  },
-  {
-   "title": "Atomfall может попасть в бесплатную раздачу EGS",
-   "url": "https://www.igromania.ru/news/170951/atomfall-mozhet-popast-v-besplatnuyu-razdachu-egs/",
-   "source": "Игромания",
-   "time": 1798108980,
-   "image": "https://newcdn.igromania.ru//r/cc762e3769fc4d86e239a7666dafd8a7/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/24/614fff26-3421-4a1d-b9dc-abf8a78e0053.jpg",
-   "text": "Шутер Atomfall может стать бесплатным на PC. Слух о том, что игра попадёт в бесплатную раздачу EGS, появился в сети."
-  },
-  {
-   "title": "Сооснователь Palantir заявил, что компания была создана для борьбы с исламом и \"выявления плохих парней\" – поэтому Израиль использует её технологии по назначению",
-   "url": "https://shazoo.ru/2026/12/24/196101/soosnovatel-palantir-zaiavil-cto-kompaniia-byla-sozdana-dlia-borby-s-islamom-i-vyiavleniia-ploxix-parnei-poetomu-izrail-ispolzuet-ee-texnologii-po-naznaceniiu",
-   "source": "Shazoo",
-   "time": 1798108800,
-   "image": "https://cdn.shazoo.ru/896247_SMQm22C_joe-lonsdale.jpg",
-   "text": "Сооснователь Palantir Джо Лонсдейл в беседе с ведущим Беном Шапиро рассказал, что он и миллиардер Питер Тиль основали фирму по цифровой слежке отчасти ради \"несправедливого…"
-  },
-  {
-   "title": "Rockstar объяснила, почему после финала GTA 6 игроки остаются в неудобном пентхаусе",
-   "url": "https://www.goha.ru/rockstar-obyasnila-pochemu-posle-finala-gta-6-igroki-ostayutsya-v-neudobnom-penthause-lGZrKw",
-   "source": "GoHa",
-   "time": 1798108558,
-   "image": "https://images.goha.ru/E:Cr/NS/BTQ9VggpPT.jpg",
-   "text": "Одним из спорных решений Grand Theft Auto 6 стала организация постигрового контента: после титров игроки возвращаются к точке перед последней миссией, а Джейсон и Люсия продолжают…"
-  },
-  {
-   "title": "«Обсессия» стала самым популярным фильмом 2026 года на IMDb",
-   "url": "https://cyber.sports.ru/cinema/1117493454-obsessiya-stala-samym-populyarnym-filmom-2026-goda-na-imdb.html",
-   "source": "Sports Кибер",
-   "time": 1798108200,
-   "image": "https://cyber.sports.ru/dynamic_images/news/111/749/345/4/share/082152_no_text_300x300.jpg",
-   "text": "«Обсессия» режиссера Кари Баркера возглавила рейтинг самых популярных фильмов 2026 года по версии IMDb. Список итогов года составили на основе просмотров страниц фильмов,…"
-  },
-  {
-   "title": "Нарративный директор The Witcher 4 рассказал, какой будет \"новая Цири\"",
-   "url": "https://shazoo.ru/2026/12/24/196147/narrativnyi-direktor-the-witcher-4-rasskazal-kak-budet-novaia-ciri",
-   "source": "Shazoo",
-   "time": 1798108200,
-   "image": "https://cdn.shazoo.ru/896374_HAv9HAL_xgaenzr6bkspdhmxuuwqhw.jpg",
-   "text": "PC Gamer опубликовал 21 декабря интервью с актрисой Сиара Беркли, сыгравшей Цири в The Witcher 4, и нарративным директором CD Projekt RED Филиппом Вебером. Собеседники обсудили…"
-  },
-  {
-   "title": "Зимний сезон в Petit Planet — новые соседи, рождественские подарки и праздничный декор",
-   "url": "https://www.igromania.ru/news/170938/zimnij-sezon-v-petit-planet-novyie-sosedi-rozhdestvenskie-podarki-i-prazdnichnyij-dekor/",
-   "source": "Игромания",
-   "time": 1798107600,
-   "image": "https://newcdn.igromania.ru//r/aa27384f66d84f260f7163934e10c271/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/24/63673d0f-38aa-4d5f-8bee-36c94ededf12.jpg",
-   "text": "Разработчики подготовили тематические ивенты к зимним праздникам для игроков Petit Planet."
-  },
-  {
-   "title": "В трейлере второго сезона \"Задачи трёх тел\" показали подготовку к инопланетному вторжению",
-   "url": "https://shazoo.ru/2026/12/24/196121/v-treilere-vtorogo-sezona-zadaci-trex-tel-pokazali-podgotovku-k-inoplanetnomu-vtorzeniiu",
-   "source": "Shazoo",
-   "time": 1798107600,
-   "image": "https://cdn.shazoo.ru/896295_W7ZLt6J_hao4dpyxqaag5ei.jpg",
-   "text": "Netflix выпустил свежий трейлер второго сезона сериала \"Задача трёх тел\". Адаптация цикла романов китайского писателя Лю Цысиня продолжит историю о первом контакте человечества с…"
-  },
-  {
-   "title": "MMORPG «Аллоды Онлайн» отметила 17-летие: разработчики опубликовали видео с праздничной вечеринки",
-   "url": "https://www.goha.ru/mmorpg-allody-onlajn-otmetila-17-letie-razrabotchiki-opublikovali-video-s-prazdnichnoj-vecherinki-x1DBgG",
-   "source": "GoHa",
-   "time": 1798107595,
-   "image": "https://images.goha.ru/E:BB/mx/lERVgnmqAh.jpg",
-   "text": "14 ноября команда «Аллодов Онлайн» собрала поклонников игры в московском лофте Arbat Hall, чтобы вместе отпраздновать 17-й день рождения проекта. Теперь разработчики поделились…"
-  },
-  {
-   "title": "Создатели Euro Truck Simulator 2 не обещают консольный релиз в 2027 году, но очень постараются",
-   "url": "https://www.igromania.ru/news/170950/sozdateli-euro-truck-simulator-2-ne-obeschayut-konsolnyij-reliz-v-2027-godu-no-ochen-postarayutsya/",
-   "source": "Игромания",
-   "time": 1798107409,
-   "image": "https://newcdn.igromania.ru//r/b565fb2adb56dc1e63384d7e73a1de67/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/24/09bd0fdc-0eb9-424d-9ce1-611913a83c02.jpg",
-   "text": "Разработчики Euro Truck Simulator 2 и American Truck Simulator обратились к фанатам перед праздниками и рассказали о работе над консольными портами."
   }
  ]
 }
