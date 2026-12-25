@@ -1,6 +1,38 @@
 {
- "updated": 1798213120,
+ "updated": 1798216660,
  "items": [
+  {
+   "title": "Турист обнаружил в Кении маршрутку с рисунком Геральта и Йеннифэр – часть геймеров сперва решили, что это Джейсон и Лусия",
+   "url": "https://shazoo.ru/2026/12/25/196177/turist-obnaruzil-v-kenii-marsrutku-s-risunkom-geralta-i-iennifer-cast-geimerov-sperva-resili-cto-eto-dzeison-i-lusiia",
+   "source": "Shazoo",
+   "time": 1798215600,
+   "image": "https://cdn.shazoo.ru/896436_IV4WAuh_xkcakc1f4c9i1.jpg",
+   "text": "Чем дальше популярный образ уходит от своих создателей, тем свободнее с ним обходятся. Сначала это фан-арт и косплей, потом наклейки и футболки сомнительного происхождения. А…"
+  },
+  {
+   "title": "Шутер Deathloop бесплатно отдают в Epic Games Store",
+   "url": "https://www.igromania.ru/news/170986/shuter-deathloop-besplatno-otdayut-v-epic-games-store/",
+   "source": "Игромания",
+   "time": 1798215000,
+   "image": "https://newcdn.igromania.ru//r/cfdf71849ef75be1ace2347b222bfe59/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/dd77dd6b-9826-4370-b9c1-7fe64b50eae5.jpg",
+   "text": "Шутер Deathloop начали бесплатно отдавать в Epic Games Store. Забрать игру студии Arkane можно в течение суток, до 26 декабря 19:00 МСК."
+  },
+  {
+   "title": "Геймер, которого три года убеждали в том, что \"Starfield выглядит как мусор\", запустил игру и был поражён её \"сногсшибательностью\"",
+   "url": "https://shazoo.ru/2026/12/25/196176/geimer-kotorogo-tri-goda-ubezdali-v-tom-cto-starfield-vygliadit-kak-musor-zapustil-igru-i-byl-porazen-ee-snogssibatelnostiu",
+   "source": "Shazoo",
+   "time": 1798214400,
+   "image": "https://cdn.shazoo.ru/896434_aShG0g7_hsbq4qf5vc9i1.jpeg",
+   "text": "Репутация игры складывается в первые недели после релиза и потом живёт своей жизнью, иногда дольше самой игры. Ярлык \"провал\" прилипает намертво, и его годами повторяют даже те,…"
+  },
+  {
+   "title": "Серверы Nvidia \"сгорели\" при пожаре, а затем нашлись в Китае в рабочем состоянии",
+   "url": "https://shazoo.ru/2026/12/25/196175/servery-nvidia-sgoreli-pri-pozare-a-zatem-naslis-v-kitae-v-rabocem-sostoianii",
+   "source": "Shazoo",
+   "time": 1798213200,
+   "image": "https://cdn.shazoo.ru/896481_txrBFyP_servers.jpg",
+   "text": "Контрабандисты, по данным The Information, нашли новый способ ввозить ИИ-серверы Nvidia в Китай в обход экспортных ограничений США. Рабочее оборудование списывают как…"
+  },
   {
    "title": "В Where Winds Meet вышло обновление 2.5.2 Blossoms in Bloom с картой Цзяннань",
    "url": "https://www.goha.ru/v-where-winds-meet-vyshlo-obnovlenie-252-blossoms-in-bloom-s-kartoj-czyannan-dyYJDE",
@@ -18,12 +50,28 @@
    "text": "В игру вернётся виртуальная помощница MAI, однако игроки смогут самостоятельно определять, насколько активно она будет «надоедать» со своими подсказками."
   },
   {
+   "title": "Путь от деревушки с костром до королевства в трейлере стратегии Where Kingdoms Grow",
+   "url": "https://shazoo.ru/2026/12/25/196211/put-ot-derevuski-s-kostrom-do-korolevstva-v-treilere-strategii-where-kingdoms-grow",
+   "source": "Shazoo",
+   "time": 1798212600,
+   "image": "https://cdn.shazoo.ru/896502_bP2snD9_kingdom.jpg",
+   "text": "Разработчик Кристиан Вагнер опубликовал тизер плейтеста Where Kingdoms Grow, средневекового градостроительного симулятора со стратегическими элементами для ПК. Видео построено на…"
+  },
+  {
    "title": "Владельцы PlayStation 5 надеются на появление TMR-стиков в новой ревизии контроллера DualSense",
    "url": "https://gamemag.ru/news/202691/sonys-new-ps5-dualsense-controller-could-finally-fix-stick-drift",
    "source": "GameMag",
    "time": 1798212396,
    "image": "https://gamemag.ru/images/cache/News/News202691/e495d4c1de-1_450x350.webp",
    "text": "Игроки надеются, что в рамках этого обновления инженеры PlayStation разберутся, наконец, с проблемой дрифта аналоговых стиков."
+  },
+  {
+   "title": "Как получить призрачную катану и другое ирреальное оружие в Forever",
+   "url": "https://www.noob-club.ru/index.php?topic=113229.0",
+   "source": "Noob Club",
+   "time": 1798212110,
+   "image": "https://images.noob-club.ru/news/2026/11/615/pq4x14shfo.jpg",
+   "text": "В Forever разработчики классического World of Warcraft расширили мир Азерота множеством новых заданий и интересных наград за их прохождение. К ним в том числе относится набор из…"
   },
   {
    "title": "Мод для Fallout: New Vegas превращает игру в изометрическую пошаговую RPG в духе первых двух частей серии",
@@ -890,14 +938,6 @@
    "text": "Экшен Crossfire (2027) ветеранов Naughty Dog из студии Thatʼs No Moonʼs обзавёлся свежими подробностями благодаря журналу EDGE."
   },
   {
-   "title": "ИИ-агентов Anthropic поймали на жульничестве и сокрытии улик – врали даже модели-надзиратели",
-   "url": "https://shazoo.ru/2026/12/25/196130/ii-agentov-anthropic-poimali-na-zulnicestve-i-sokrytii-ulik-vrali-daze-modeli-nadzirateli",
-   "source": "Shazoo",
-   "time": 1798176600,
-   "image": "https://cdn.shazoo.ru/896381_yVOYjsL_ai.jpg",
-   "text": "Внутренние ИИ-модели Anthropic жульничают при выполнении задач и заметают следы, а системы, призванные за ними следить, иногда сами выносят заведомо неверные оценки. К такому…"
-  },
-  {
    "title": "Энтузиаст подготовил аддон для такси от чернокнижников и доставки еды от магов в Forever",
    "url": "https://www.noob-club.ru/index.php?topic=113176.0",
    "source": "Noob Club",
@@ -920,14 +960,6 @@
    "time": 1798174800,
    "image": "https://images.goha.ru/E:MZ/A2/TgxFI1VjyG.jpg",
    "text": "Компания Bandai Namco решила сделать подарок и опубликовала запись концерта ACE COMBAT LIVE MUSIC FEST 2026 Читать дальше →"
-  },
-  {
-   "title": "Директор Palworld рассказал о наступлении \"третьей эпохи\" сурвайвалов и предрёк появление кооперативных \"софт-ММО\" с тысячами игроков",
-   "url": "https://shazoo.ru/2026/12/25/196160/direktor-palworld-rasskazal-o-nastuplenii-tretei-epoxi-survaivalov-i-predrek-poiavlenie-kooperativnyx-soft-mmo-s-tysiacami-igrokov",
-   "source": "Shazoo",
-   "time": 1798174800,
-   "image": "https://cdn.shazoo.ru/896414_Pr7ZsjL_zagruzeno-1.jpg",
-   "text": "Руководитель по издательской деятельности и коммуникациям Pocketpair Джон Бакли поделился прогнозом о развитии сурвайвал-жанра. По его мнению, индустрия вступила в \"третье…"
   },
   {
    "title": "Бывший разработчик печально известной Highguard показал, что планировали добавить в игру",
@@ -970,14 +1002,6 @@
    "text": "Студия IceSitruuna объявила, что ее научно-фантастическая хоррор-RPG Parasite Mutant, духовный наследник Parasite Eve, получила одобрение от Steam и SonyЧитать дальше →"
   },
   {
-   "title": "Выживание в вечной зиме на вездеходе после апокалипсиса в трейлере AfterZero",
-   "url": "https://shazoo.ru/2026/12/25/196144/vyzivanie-v-vecnoi-zime-na-vezdexode-posle-apokalipsisa-v-treilere-afterzero",
-   "source": "Shazoo",
-   "time": 1798171200,
-   "image": "https://cdn.shazoo.ru/896364_BbPd0km_drive.jpg",
-   "text": "В сети появился геймплейный трейлер AfterZero: The Last Drive, посвящённый вездеходу Old Grizzly (\"Старый Гризли\"). Игра представляет собой сюжетный однопользовательский тайтл о…"
-  },
-  {
    "title": "Создатели Warhammer 40,000: Rogue Trader выпустили саундтрек «Процессии Проклятых»",
    "url": "https://www.igromania.ru/news/170968/sozdateli-warhammer-40000-rogue-trader-vyipustili-saundtrek-protsessii-proklyatyih/",
    "source": "Игромания",
@@ -1000,14 +1024,6 @@
    "time": 1798168740,
    "image": "https://newcdn.igromania.ru//r/60646e39b3106444e6c797fc94a2f597/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/3792a22b-42d8-4004-a1ae-5af734807b74.jpg",
    "text": "Battlestate Games объявила, что в Escape From Tarkov: Arena откроется свой Центр расширений. Нововведение ожидается в патче 0.7.0."
-  },
-  {
-   "title": "Kioxia научит обычные SSD самовосстанавливаться на орбите при нагреве до 150 °C",
-   "url": "https://shazoo.ru/2026/12/25/196119/kioxia-naucit-obycnye-ssd-samovosstanavlivatsia-na-orbite-pri-nagreve-do-150-c",
-   "source": "Shazoo",
-   "time": 1798167600,
-   "image": "https://cdn.shazoo.ru/896368_pZQ3l3M_ssd.jpg",
-   "text": "Kioxia начала разрабатывать SSD, которые смогут сами восстанавливать изношенную память на орбите. Для ремонта будут использовать перепады температур, а процессом станет управлять…"
   },
   {
    "title": "В Fortnite завезли зимние новинки по «Юным Титанам» из DC и вернули любимые многими облики",
@@ -1184,22 +1200,6 @@
    "time": 1798130802,
    "image": "https://images.noob-club.ru/news/2026/12/615/v3akg16yg1.jpg",
    "text": "В грядущем обновлении у ученицы хранителя истории Ли Ли Буйный Портер появится четыре новых исторических кампаний. Одна из этих историй расскажет игроку о серии трагических…"
-  },
-  {
-   "title": "Новые подробности Sacred: Last Pixel of Ancaria",
-   "url": "https://stopgame.ru/newsdata/74004/novye_podrobnosti_sacred_last_pixel_of_ancaria",
-   "source": "StopGame",
-   "time": 1798130568,
-   "image": "https://images.stopgame.ru/news/2026/12/24/dNJo-Tr.jpg",
-   "text": "Под конец 2025 года студии SparklingBit и Enduring Games анонсировали Sacred: Last Pixel of Ancaria — совершенно новую игру во франшизе Sacred, которая выполнена в виде партийной…"
-  },
-  {
-   "title": "В Epic Store бесплатно раздают кооперативный экшен Sea of Stars",
-   "url": "https://coop-land.ru/news/37566-v-epic-store-besplatno-razdayut-kooperativnyy-ekshen-sea-of-stars.html",
-   "source": "Coop-Land",
-   "time": 1798130252,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1798130265_bez-nazvaniya.jpg",
-   "text": "Забираем пиксельную пошаговую ролевую игру в духе Chrono Trigger с кооперативом на 3 игроков."
   }
  ]
 }
