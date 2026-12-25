@@ -1,6 +1,110 @@
 {
- "updated": 1798209648,
+ "updated": 1798213120,
  "items": [
+  {
+   "title": "В Where Winds Meet вышло обновление 2.5.2 Blossoms in Bloom с картой Цзяннань",
+   "url": "https://www.goha.ru/v-where-winds-meet-vyshlo-obnovlenie-252-blossoms-in-bloom-s-kartoj-czyannan-dyYJDE",
+   "source": "GoHa",
+   "time": 1798212789,
+   "image": "https://images.goha.ru/E:BQ/J2/zZoNurRklf.jpg",
+   "text": "В Where Winds Meet вышло обновление 2.5.2 Blossoms in Bloom, которое открывает для исследования регион Цзяннань и округ Уюэ.Читать дальше →"
+  },
+  {
+   "title": "Разработчики Final Fantasy VII Revelation учли критику открытого мира Final Fantasy VII Rebirth",
+   "url": "https://gamemag.ru/news/202693/final-fantasy-vii-revelation-open-world-markers-exploration-guidance-toned-down-square-enix",
+   "source": "GameMag",
+   "time": 1798212600,
+   "image": "https://gamemag.ru/images/cache/News/News202693/4986c3ce5a-1_450x350.webp",
+   "text": "В игру вернётся виртуальная помощница MAI, однако игроки смогут самостоятельно определять, насколько активно она будет «надоедать» со своими подсказками."
+  },
+  {
+   "title": "Владельцы PlayStation 5 надеются на появление TMR-стиков в новой ревизии контроллера DualSense",
+   "url": "https://gamemag.ru/news/202691/sonys-new-ps5-dualsense-controller-could-finally-fix-stick-drift",
+   "source": "GameMag",
+   "time": 1798212396,
+   "image": "https://gamemag.ru/images/cache/News/News202691/e495d4c1de-1_450x350.webp",
+   "text": "Игроки надеются, что в рамках этого обновления инженеры PlayStation разберутся, наконец, с проблемой дрифта аналоговых стиков."
+  },
+  {
+   "title": "Мод для Fallout: New Vegas превращает игру в изометрическую пошаговую RPG в духе первых двух частей серии",
+   "url": "https://shazoo.ru/2026/12/25/196193/mod-dlia-fallout-new-vegas-prevrashhaet-igru-v-izometriceskuiu-posagovuiu-rpg-v-duxe-pervyx-dvux-castei-serii",
+   "source": "Shazoo",
+   "time": 1798212000,
+   "image": "https://cdn.shazoo.ru/896458_NgjllGR_101147-1797695163-977650174.jpg",
+   "text": "Несколько дней назад вышел похожий мод для Fallout 3, а теперь аналогичную переделку получила и Fallout: New Vegas. Мод под названием Fallout New Vegas Isometric Mod возвращает…"
+  },
+  {
+   "title": "AMD от Zen 1 до Zen 4 ускорились на 8% под Linux после удаления 67 строчек лишнего кода",
+   "url": "https://www.goha.ru/amd-ot-zen-1-do-zen-4-uskorilis-na-8-pod-linux-posle-udaleniya-67-strochek-lishnego-koda-430rOM",
+   "source": "GoHa",
+   "time": 1798211968,
+   "image": "https://images.goha.ru/E:D3/LP/iRZlkEe5sM.jpg",
+   "text": "В ветку разработки ядра Linux 7.5 приняли лаконичный патч с названием \"x86/mm: Remove the zapped-entry checks\" от инженера Meta Kiryl Shutsemau. Читать дальше →"
+  },
+  {
+   "title": "Wuthering Waves обвиняют в плагиате анимации из Fate/stay night",
+   "url": "https://www.goha.ru/wuthering-waves-obvinyayut-v-plagiate-animacii-iz-fatestay-night-d72nwq",
+   "source": "GoHa",
+   "time": 1798211406,
+   "image": "https://images.goha.ru/E:BB/xS/lkWuWLghEh.jpg",
+   "text": "Вокруг крупного обновления Wuthering Waves 4.0 разгорелся скандал: пользователи Reddit обратили внимание на поразительное сходство одного из эффектов в новой катсцене «Onwards to…"
+  },
+  {
+   "title": "Intel Open Image Denoise 3.0 Alpha — открытый аналог DLSS Ray Reconstruction",
+   "url": "https://www.goha.ru/intel-open-image-denoise-30-alpha-otkrytyj-analog-dlss-ray-reconstruction-xkJAwL",
+   "source": "GoHa",
+   "time": 1798211023,
+   "image": "https://images.goha.ru/E:Ca/77/g9T0FNV7TB.jpg",
+   "text": "Intel выложила на GitHub альфа-версию Open Image Denoise 3.0 — крупного обновления своей открытой библиотеки ИИ-шумоподавления под лицензией Apache 2.0. Читать дальше →"
+  },
+  {
+   "title": "Вместо скупки студий Pearl Abyss сделает ставку на собственные команды",
+   "url": "https://www.goha.ru/vmesto-skupki-studij-pearl-abyss-sdelaet-stavku-na-sobstvennye-komandy-xzBLXj",
+   "source": "GoHa",
+   "time": 1798210800,
+   "image": "https://images.goha.ru/E:CO/Sp/V82oqHDnNC.jpg",
+   "text": "Компания Pearl Abyss, известная по MMORPG Black Desert и приключенческому экшену Crimson Desert, намерена всерьез расширить собственное производство. Читать дальше →"
+  },
+  {
+   "title": "Разработчики Fable хотят, чтобы вы \"ломали\" игру и смеялись из-за последствий – для этого геймерам дадут максимальную свободу",
+   "url": "https://shazoo.ru/2026/12/25/196192/razrabotciki-fable-xotiat-ctoby-vy-lomali-igru-i-smeialis-iz-za-posledstvii-dlia-etogo-geimeram-dadut-maksimalnuiu-svobodu",
+   "source": "Shazoo",
+   "time": 1798210800,
+   "image": "https://cdn.shazoo.ru/896457_ZtbYH2o_i.jpg",
+   "text": "Выбор игрока остаётся основой серии Fable ещё со времён первой части с её противопоставлением добра и зла. Новая Fable создаётся с расчётом на эту идею. Разработчиков при этом…"
+  },
+  {
+   "title": "Приключение Memoria бесплатно отдают в GOG — забрать игру можно в течение трёх дней",
+   "url": "https://www.igromania.ru/news/170985/priklyuchenie-memoria-besplatno-otdayut-v-gog-zabrat-igru-mozhno-v-techenie-tryoh-dnej/",
+   "source": "Игромания",
+   "time": 1798210779,
+   "image": "https://newcdn.igromania.ru//r/7a2087317d05dcea75645cfd8eaa6799/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/9b52087b-8705-4bf3-9f0e-f3e7922bf845.jpg",
+   "text": "Магазин GOG запустил праздничную раздачу Memoria (или The Dark Eye: Memoria)."
+  },
+  {
+   "title": "Первые зрители нового «Гарри Поттера» высоко оценили экранизацию и сравнили ее с фильмом",
+   "url": "https://www.goha.ru/harry-potter-and-the-philosophers-stone-pervye-zriteli-otmetili-chto-serial-blizok-k-knige-dm7B6g",
+   "source": "GoHa",
+   "time": 1798210544,
+   "image": "https://images.goha.ru/E:BQ/8a/XT3djsLn1m.jpg",
+   "text": "Первые зрители поделились впечатлениями от сериала HBO Max о Гарри Поттере. Премьеру двух эпизодов назначили на 25 декабря 2026 года.Читать дальше →"
+  },
+  {
+   "title": "Очень мрачная JRPG Shade of the Marionette: The Story of Piyorita в свежем трейлере",
+   "url": "https://www.goha.ru/ochen-mrachnaya-jrpg-shade-of-the-marionette-the-story-of-piyorita-v-svezhem-trejlere-4w3DZo",
+   "source": "GoHa",
+   "time": 1798209890,
+   "image": "https://images.goha.ru/E:C7/R4/bOGP0cryWZ.jpg",
+   "text": "Студия Kiwi Walks выпустила второй официальный трейлер и раскрыла свежие геймплейные детали Shade of the Marionette: The Story of Piyorita — сюжетной 3D экшен-RPG во вселенной…"
+  },
+  {
+   "title": "Google создаёт драйвер VROOOM, который запускает графику Vulkan на процессоре без видеокарты",
+   "url": "https://shazoo.ru/2026/12/25/196169/google-sozdaet-draiver-vrooom-kotoryi-zapuskaet-grafiku-vulkan-na-processore-bez-videokarty",
+   "source": "Shazoo",
+   "time": 1798209600,
+   "image": "https://cdn.shazoo.ru/896480_SlJdOkW_google.jpg",
+   "text": "Google разрабатывает драйвер Vulkan, который выполняет графические задачи на центральном процессоре. Открытый проект получил звукоподражательное название VROOOM,…"
+  },
   {
    "title": "Статистика о мете Hearthstone от Vicious Syndicate – 25 декабря",
    "url": "https://www.noob-club.ru/index.php?topic=113220.0",
@@ -18,7 +122,7 @@
    "text": "Владельцы ретро-портативок на Android из сообщества r/SBCGaming обнаружили подозрительные показатели здоровья встроенной памяти на якобы новых устройствах.Читать дальше →"
   },
   {
-   "title": "Поклонники The Elder Scrolls не хотят, чтобы bethesda раскрыла тайну исчезновения двемеров в Sentinel",
+   "title": "Поклонники The Elder Scrolls не хотят, чтобы Bethesda раскрыла тайну исчезновения двемеров в Sentinel",
    "url": "https://shazoo.ru/2026/12/25/196167/poklonniki-the-elder-scrolls-pocti-edinodusno-vyskazalis-protiv-raskrytiia-tainy-dvemerov-v-sentinel",
    "source": "Shazoo",
    "time": 1798208400,
@@ -413,7 +517,7 @@
    "title": "Концерт с музыкой из игр серии Ace Combat теперь можно посмотреть в записи",
    "url": "https://www.igromania.ru/news/170984/kontsert-s-muzyikoj-iz-igr-serii-ace-combat-teper-mozhno-posmotret-v-zapisi/",
    "source": "Игромания",
-   "time": 1798192057,
+   "time": 1798192020,
    "image": "https://newcdn.igromania.ru//r/7254ed3d6f80b1b9e390e4434e28f814/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/6e084591-29e4-4afd-bcda-fce3b4548d2c.jpg",
    "text": "Bandai Namco опубликовала запись музыкального концерта, посвящённого серии Ace Combat."
   },
@@ -938,22 +1042,6 @@
    "text": "В преддверие новогодних праздников всё больше игровых студий публикуют поздравительные сообщения, арты и не только. В стороне не остались и сотрудники Team Clout, подготовившие…"
   },
   {
-   "title": "Euro Truck Simulator 2 и American Truck Simulator хотят выпустить на PS5 и Xbox Series в 2027 году",
-   "url": "https://shazoo.ru/2026/12/25/196157/euro-truck-simulator-2-i-american-truck-simulator-xotiat-vypustit-na-ps5-i-xbox-series-v-2027-godu",
-   "source": "Shazoo",
-   "time": 1798156800,
-   "image": "https://cdn.shazoo.ru/896412_APGw9Zm_bez-nazvaniia.jpeg",
-   "text": "SCS Software опубликовала новый отчёт о разработке консольных версий Euro Truck Simulator 2 и American Truck Simulator. Точное окно релиза пока не назвали, но студия нацелилась на…"
-  },
-  {
-   "title": "Энтузиаст выпустил демо Demon's Souls для PS Vita со стабильными 30 FPS",
-   "url": "https://shazoo.ru/2026/12/25/196123/entuziast-vypustil-demo-demons-souls-dlia-ps-vita-so-stabilnymi-30-fps",
-   "source": "Shazoo",
-   "time": 1798146000,
-   "image": "https://cdn.shazoo.ru/896302_uyWZLDM_orig.jpg",
-   "text": "Разработчик под ником irxd выпустил демоверсию порта Demon's Souls для PS Vita. В неё вошли создание персонажа и весь обучающий уровень, включая сражения с Vanguard и Dragon God.…"
-  },
-  {
    "title": "Saber Interactive готова рассмотреть возможность создания новой Mass Effect",
    "url": "https://gamemag.ru/news/202685/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival",
    "source": "GameMag",
@@ -976,14 +1064,6 @@
    "time": 1798145400,
    "image": "https://gamemag.ru/images/cache/News/News202687/3c8dca95e3-1_450x350.webp",
    "text": "Сейчас команда рассматривает различные варианты развития Crimson Desert, в том числе выпуск ответвлений и создание игр в других жанрах."
-  },
-  {
-   "title": "Девушки с декольте и мрачное фэнтези в трейлере партийной экшен-RPG Arisen Force: Vonimir",
-   "url": "https://shazoo.ru/2026/12/24/196142/devuski-s-dekolte-i-mracnoe-fentezi-v-treilere-partinoi-eksen-rpg-arisen-force-vonimir",
-   "source": "Shazoo",
-   "time": 1798144200,
-   "image": "https://cdn.shazoo.ru/896358_oB44vkM_vohmir.jpg",
-   "text": "Arisen Force: Vonimir выйдет на ПК, PS5 и Nintendo Switch 18 января. Это экшен-RPG, которая сочетает HD-пиксель-арт, динамичные экшен-бои и атмосферу средневекового фэнтезийного…"
   },
   {
    "title": "Стриминги тихо закрыли сразу 10 громких сериалов 2026 года — даже шоу «Братья» с Макконахи и Харрельсоном",
@@ -1010,6 +1090,14 @@
    "text": "Evil Empire связывает рост числа вредоносных модификаций с распространением ИИ. Во время праздничного перерыва новые моды и их обновления публиковать нельзя.Читать дальше →"
   },
   {
+   "title": "Star Wars: Knights of the Old Republic Remake стала самой дорогой игрой в истории Saber",
+   "url": "https://www.goha.ru/star-wars-knights-of-the-old-republic-remake-stala-samoj-dorogoj-igroj-v-istorii-saber-dyYJL8",
+   "source": "GoHa",
+   "time": 1798138934,
+   "image": "https://images.goha.ru/E:BC/C2/MvXA9WMuKe.jpg",
+   "text": "Проект анонсировали в 2021 году, а затем передали от Aspyr студии Mad Head. Новый трейлер показали на церемонии The Game Awards.Читать дальше →"
+  },
+  {
    "title": "Портал Game Informer назвал лучшие игры года: с первым местом все понятно, а вот второе вас удивит",
    "url": "https://www.goha.ru/portal-game-informer-nazval-luchshie-igry-goda-s-pervym-mestom-vse-ponyatno-a-vot-vtoroe-vas-udivit-dDm90q",
    "source": "GoHa",
@@ -1026,44 +1114,12 @@
    "text": "Ранее из продажи также пропадали LEGO-игры по Властелину колец и Хоббиту, но позднее они вернулись в Steam.Читать дальше →"
   },
   {
-   "title": "Мошенники научились подделывать SSD WD_BLACK SN850X — обман раскрыли за две минуты",
-   "url": "https://www.goha.ru/moshenniki-nauchilis-poddelyvat-ssd-wdblack-sn850x-obman-raskryli-za-dve-minuty-d72nPP",
-   "source": "GoHa",
-   "time": 1798137614,
-   "image": "https://images.goha.ru/E:Be/oX/46VzPkFyVI.jpg",
-   "text": "Покупатель приобрел поддельный WD_BLACK SN850X на 4 ТБ за $221 и рассказал о трех способах выявления мошенничества при покупке SSD.Читать дальше →"
-  },
-  {
    "title": "Разработчики Thick As Thieves выложили исходный код игры в открытый доступ",
    "url": "https://coop-land.ru/news/37569-razrabotchiki-thick-as-thieves-vylozhili-ishodnyy-kod-igry-v-otkrytyy-dostup.html",
    "source": "Coop-Land",
    "time": 1798137555,
    "image": "https://coop-land.ru/uploads/posts/2026-12/1798137475_bez-nazvaniya-1.jpg",
    "text": "Это провальная игра от Уоррена Спектора, который решил спасти свою последнюю игру от забвения."
-  },
-  {
-   "title": "Bungie возвращает удаленный контент в Destiny 2 не ради спасения франшизы",
-   "url": "https://www.goha.ru/bungie-vozvrashhaet-udalennyj-kontent-v-destiny-2-ne-radi-spaseniya-franshizy-xkJAy3",
-   "source": "GoHa",
-   "time": 1798137366,
-   "image": "https://images.goha.ru/E:C7/XU/7S9Ah0iaKD.jpg",
-   "text": "Менеджер по коммуникациям Bungie ответил на вопрос поклонника о будущем франшизы Destiny.Читать дальше →"
-  },
-  {
-   "title": "Почему Escape from Tarkov, Marathon и ARC Raiders массово уходят в PvE",
-   "url": "https://www.goha.ru/pochemu-escape-from-tarkov-marathon-i-arc-raiders-massovo-uhodyat-v-pve-dm7B0B",
-   "source": "GoHa",
-   "time": 1798136977,
-   "image": "https://images.goha.ru/E:BQ/56/N1AbMtXecR.jpg",
-   "text": "Хардкорные экстракшен-шутеры переживают заметный сдвиг. Если раньше жанр держался исключительно на напряженных стычках с другими игроками и риске потерять всю экипировку, то…"
-  },
-  {
-   "title": "Star Citizen: разработчики представили новые инструменты для создания игрового мира",
-   "url": "https://www.goha.ru/star-citizen-razrabotchiki-predstavili-novye-instrumenty-dlya-sozdaniya-igrovogo-mira-4w3DRe",
-   "source": "GoHa",
-   "time": 1798136908,
-   "image": "https://images.goha.ru/E:Bt/K2/xzuxBwHXsJ.jpg",
-   "text": "Новые инструменты учитывают геологию и климат при формировании биомов, а также помогают создавать населенные локации из модульных элементов.Читать дальше →"
   },
   {
    "title": "Warner Bros. внезапно раздала LEGO The Incredibles за гроши, а затем сняла с продажи",
@@ -1090,14 +1146,6 @@
    "text": "Похоже, третья часть Total War: Warhammer стала полигоном для экспериментов. К сожалению, пока абсолютно провальных."
   },
   {
-   "title": "В Diablo III возвращается ивент «Темный Тристрам» — старт 31 декабря 2026 года",
-   "url": "https://www.goha.ru/v-diablo-iii-vozvrashhaetsya-ivent-temnyj-tristram-start-31-dekabrya-2026-goda-dvLVzp",
-   "source": "GoHa",
-   "time": 1798135200,
-   "image": "https://images.goha.ru/E:Bh/Do/3mXH4xy7zz.jpg",
-   "text": "Компания Blizzard объявила о возвращении юбилейного события «Темный Тристрам» в Diablo III. Культисты начнут появляться в Санктуарии 31 декабря 2026 года, а сам портал в прошлое…"
-  },
-  {
    "title": "Больше миллиона матчей, частый бан «Некрополя» и другое — статистика HoMM: Olden Era за 2026-й",
    "url": "https://stopgame.ru/newsdata/74007/bolshe_milliona_matchey_chastyy_ban_nekropolya_i_drugoe_statistika_homm_olden_era_za_2026_y",
    "source": "StopGame",
@@ -1120,14 +1168,6 @@
    "time": 1798132151,
    "image": "https://images.stopgame.ru/news/2026/12/24/ZYqFXYsej.jpg",
    "text": "Под конец ноября сотрудники SNK объявили о продлении контентной поддержки Fatal Fury: City of the Wolves на четвёртый сезон. До раскрытия полного списка бойцов придётся ещё…"
-  },
-  {
-   "title": "Monster Hunter Rise удалят из Netflix Games спустя месяц после выхода",
-   "url": "https://www.goha.ru/monster-hunter-rise-udalyat-iz-netflix-games-spustya-mesyac-posle-vyhoda-lMo3kL",
-   "source": "GoHa",
-   "time": 1798131600,
-   "image": "https://images.goha.ru/E:C7/R6/8Emz3RmkIC.jpg",
-   "text": "Мобильная версия экшена Monster Hunter Rise покинет каталог Netflix Games всего через 5 недель после запуска. На странице игры в сервисе появилось уведомление о том, что последним…"
   },
   {
    "title": "В мастерской Steam появился рассадник вирусов — публикацию модов для Brotato ограничили",
@@ -1160,46 +1200,6 @@
    "time": 1798130252,
    "image": "https://coop-land.ru/uploads/posts/2026-12/1798130265_bez-nazvaniya.jpg",
    "text": "Забираем пиксельную пошаговую ролевую игру в духе Chrono Trigger с кооперативом на 3 игроков."
-  },
-  {
-   "title": "Общественный совет при ФСБ РФ призвал к госрегулированию видеоигр",
-   "url": "https://www.goha.ru/obshhestvennyj-sovet-pri-fsb-rf-prizval-k-gosregulirovaniyu-videoigr-lEDB63",
-   "source": "GoHa",
-   "time": 1798130095,
-   "image": "https://images.goha.ru/E:NG/Rs/qL766prXxz.jpg",
-   "text": "Члены Общественного совета при ФСБ РФ на заседании 24 декабря 2026 года высказались за введение государственного регулирования видеоигровой индустрии. Читать дальше →"
-  },
-  {
-   "title": "Возможные будущие таланты для системы наследия в Forever",
-   "url": "https://www.noob-club.ru/index.php?topic=113151.0",
-   "source": "Noob Club",
-   "time": 1798128385,
-   "image": "https://images.noob-club.ru/news/2026/12/615/ovtxqvj4kp.jpg",
-   "text": "Разработчики Forever пообещали постепенно расширять систему наследия, добавляя в нее новые таланты и новые возможности получения очков для их развития. Слегка покопавшись в списке…"
-  },
-  {
-   "title": "Расхваленную ролевую игру Sea of Stars стали бесплатно отдавать в Epic Games Store",
-   "url": "https://www.igromania.ru/news/170962/rashvalennuyu-rolevuyu-igru-sea-of-stars-stali-besplatno-otdavat-v-epic-games-store/",
-   "source": "Игромания",
-   "time": 1798128300,
-   "image": "https://newcdn.igromania.ru//r/be6e50e99c02a1a91ef9573f72e8cfd2/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/24/b227b6ec-5948-420a-a8da-7d9cb41ad1c9.jpg",
-   "text": "В Epic Games Store стартовала очередная бесплатная раздача. На сей раз открылся новый тайный подарок — ролевая игра Sea of Stars."
-  },
-  {
-   "title": "ArcheAge Chronicles продолжат развивать — глава XLGAMES обратился к игрокам после сокращений",
-   "url": "https://www.goha.ru/archeage-chronicles-prodolzhat-razvivat-glava-xlgames-obratilsya-k-igrokam-posle-sokrashhenij-deoJ3V",
-   "source": "GoHa",
-   "time": 1798128000,
-   "image": "https://images.goha.ru/E:CL/hz/ut1T6cb2xr.jpg",
-   "text": "Генеральный директор XLGAMES Чхве Гван Хо официально подтвердил, что студия не закроет ArcheAge Chronicles и продолжит развивать ее. В обращении от 24 декабря 2026 года…"
-  },
-  {
-   "title": "Студия «АКСПЛЕЙ» выпустила приквел визуальной новеллы «Казаки-разбойники»",
-   "url": "https://www.igromania.ru/news/170961/studiya-aksplej-vyipustila-prikvel-vizualnoj-novellyi-kazaki-razbojniki/",
-   "source": "Игромания",
-   "time": 1798127455,
-   "image": "https://newcdn.igromania.ru//r/80c9fce84900f76ce275e681b59827f0/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/24/4ce65407-4bb1-467a-8986-9f3e571eadae.jpg",
-   "text": "Московская студия «АКСПЛЕЙ» выпустила приквел «Казаки-разбойники. Начало»."
   }
  ]
 }
