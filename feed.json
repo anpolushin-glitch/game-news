@@ -1,6 +1,30 @@
 {
- "updated": 1798313375,
+ "updated": 1798315293,
  "items": [
+  {
+   "title": "OpenAI раскрыла подробности инцидента, во время которого 17 ИИ-агентов начали говорить по-китайски, сочиняли музыку и устроили массовую полиаморную свадьбу",
+   "url": "https://shazoo.ru/2026/12/26/196231/openai-raskryla-podrobnosti-incidenta-vo-vremia-kotorogo-17-ii-agentov-nacali-govorit-po-kitaiski-sociniali-muzyku-i-ustroili-massovuiu-poliamornuiu-svadbu",
+   "source": "Shazoo",
+   "time": 1798315200,
+   "image": "https://cdn.shazoo.ru/896604_cb9XK7K_3.jpg",
+   "text": "В OpenAI опубликовали результаты расследования странного инцидента: группа из 17 экспериментальных агентов на базе модели EIM-1 решила, что работа над оптимизацией чипов подождет,…"
+  },
+  {
+   "title": "Создатель Devil May Cry 5 и Dragon's Dogma 2 хочет представить свою новую игру в 2027 году",
+   "url": "https://gamemag.ru/news/202698/hideaki-itsuno-hopes-to-reveal-new-game-in-2027",
+   "source": "GameMag",
+   "time": 1798314000,
+   "image": "https://gamemag.ru/images/cache/News/News202698/d0fc290e4c-1_450x350.webp",
+   "text": "Ветеран Capcom Хидэаки Ицуно рассчитывает представить свою новую игру в 2027 году. Разработка продвигается успешно."
+  },
+  {
+   "title": "Jurassic Park: Survival вызовет восторг у поклонников «Парка юрского периода» — Saber Interactive",
+   "url": "https://gamemag.ru/news/202703/jurassic-park-survival-must-blow-fans-away-saber-interactive",
+   "source": "GameMag",
+   "time": 1798313700,
+   "image": "https://gamemag.ru/images/cache/News/News202703/c265541797-3_450x350.webp",
+   "text": "Глава Saber Interactive Мэтт Карч объяснил, почему разработка Jurassic Park: Survival затянулась, и рассказал о состоянии игры."
+  },
   {
    "title": "Создатель Persona 5 и Metaphor: ReFantazio Кацура Хасино работает над ролевой игрой нового поколения — «JRPG 3.0»",
    "url": "https://gamemag.ru/news/202700/katsura-hashino-atlus-new-rpg-jrpg-3-0",
@@ -26,7 +50,7 @@
    "text": "Речь, конечно, про приключения на планете Арракис, также известной как Дюна."
   },
   {
-   "title": "«Это безумие»: Создатель Kingdom Come: Deliverance Даниэль Вавра занялся разработкой новой RPG с помощью ИИ",
+   "title": "«Я предвидел такое будущее»: Создатель Kingdom Come: Deliverance Даниэль Вавра занялся разработкой новой RPG с помощью ИИ",
    "url": "https://gamemag.ru/news/202699/daniel-vavra-developing-new-rpg-with-ai",
    "source": "GameMag",
    "time": 1798311780,
@@ -1176,30 +1200,6 @@
    "time": 1798210800,
    "image": "https://cdn.shazoo.ru/896457_ZtbYH2o_i.jpg",
    "text": "Выбор игрока остаётся основой серии Fable ещё со времён первой части с её противопоставлением добра и зла. Новая Fable создаётся с расчётом на эту идею. Разработчиков при этом…"
-  },
-  {
-   "title": "Приключение Memoria бесплатно отдают в GOG — забрать игру можно в течение трёх дней",
-   "url": "https://www.igromania.ru/news/170985/priklyuchenie-memoria-besplatno-otdayut-v-gog-zabrat-igru-mozhno-v-techenie-tryoh-dnej/",
-   "source": "Игромания",
-   "time": 1798210779,
-   "image": "https://newcdn.igromania.ru//r/7a2087317d05dcea75645cfd8eaa6799/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/9b52087b-8705-4bf3-9f0e-f3e7922bf845.jpg",
-   "text": "Магазин GOG запустил праздничную раздачу Memoria (или The Dark Eye: Memoria)."
-  },
-  {
-   "title": "Google создаёт драйвер VROOOM, который запускает графику Vulkan на процессоре без видеокарты",
-   "url": "https://shazoo.ru/2026/12/25/196169/google-sozdaet-draiver-vrooom-kotoryi-zapuskaet-grafiku-vulkan-na-processore-bez-videokarty",
-   "source": "Shazoo",
-   "time": 1798209600,
-   "image": "https://cdn.shazoo.ru/896480_SlJdOkW_google.jpg",
-   "text": "Google разрабатывает драйвер Vulkan, который выполняет графические задачи на центральном процессоре. Открытый проект получил звукоподражательное название VROOOM,…"
-  },
-  {
-   "title": "Поклонники The Elder Scrolls не хотят, чтобы Bethesda раскрыла тайну исчезновения двемеров в Sentinel",
-   "url": "https://shazoo.ru/2026/12/25/196167/poklonniki-the-elder-scrolls-pocti-edinodusno-vyskazalis-protiv-raskrytiia-tainy-dvemerov-v-sentinel",
-   "source": "Shazoo",
-   "time": 1798208400,
-   "image": "https://cdn.shazoo.ru/896428_QiUm8tV_image.jpg",
-   "text": "Лучшие загадки в играх живут ровно до момента, когда разработчики решают на них ответить. Некоторые тайны настолько срослись с миром, что прямой ответ ударил бы по самой атмосфере…"
   }
  ]
 }
