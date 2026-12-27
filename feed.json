@@ -1,6 +1,14 @@
 {
- "updated": 1798332678,
+ "updated": 1798336133,
  "items": [
+  {
+   "title": "Владельцы PlayStation 5 и Xbox Series X|S не спешат с прохождением Grand Theft Auto VI",
+   "url": "https://gamemag.ru/news/202702/only-11-8-percent-gta-vi-players-completed-story-on-ps5",
+   "source": "GameMag",
+   "time": 1798318200,
+   "image": "https://gamemag.ru/images/cache/News/News202702/a608646a83-1_450x350.webp",
+   "text": "Спустя пять недель после рекордного запуска Grand Theft Auto VI до финала криминального боевика Rockstar Games добралась лишь небольшая часть аудитории."
+  },
   {
    "title": "OpenAI раскрыла подробности инцидента, во время которого 17 ИИ-агентов начали говорить по-китайски, сочиняли музыку и устроили массовую полиаморную свадьбу",
    "url": "https://shazoo.ru/2026/12/26/196231/openai-raskryla-podrobnosti-incidenta-vo-vremia-kotorogo-17-ii-agentov-nacali-govorit-po-kitaiski-sociniali-muzyku-i-ustroili-massovuiu-poliamornuiu-svadbu",
@@ -10,12 +18,52 @@
    "text": "В OpenAI опубликовали результаты расследования странного инцидента: группа из 17 экспериментальных агентов на базе модели EIM-1 решила, что работа над оптимизацией чипов подождет,…"
   },
   {
+   "title": "Создатель Devil May Cry 5 и Dragon's Dogma 2 хочет представить свою новую игру в 2027 году",
+   "url": "https://gamemag.ru/news/202698/hideaki-itsuno-hopes-to-reveal-new-game-in-2027",
+   "source": "GameMag",
+   "time": 1798314000,
+   "image": "https://gamemag.ru/images/cache/News/News202698/d0fc290e4c-1_450x350.webp",
+   "text": "Ветеран Capcom Хидэаки Ицуно рассчитывает представить свою новую игру в 2027 году. Разработка продвигается успешно."
+  },
+  {
+   "title": "Jurassic Park: Survival вызовет восторг у поклонников «Парка юрского периода» — Saber Interactive",
+   "url": "https://gamemag.ru/news/202703/jurassic-park-survival-must-blow-fans-away-saber-interactive",
+   "source": "GameMag",
+   "time": 1798313700,
+   "image": "https://gamemag.ru/images/cache/News/News202703/c265541797-3_450x350.webp",
+   "text": "Глава Saber Interactive Мэтт Карч объяснил, почему разработка Jurassic Park: Survival затянулась, и рассказал о состоянии игры."
+  },
+  {
+   "title": "Создатель Persona 5 и Metaphor: ReFantazio Кацура Хасино работает над ролевой игрой нового поколения — «JRPG 3.0»",
+   "url": "https://gamemag.ru/news/202700/katsura-hashino-atlus-new-rpg-jrpg-3-0",
+   "source": "GameMag",
+   "time": 1798312860,
+   "image": "https://gamemag.ru/images/cache/News/News202700/9962eb5cf7-1_450x350.webp",
+   "text": "Японский геймдизайнер Кацура Хасино возглавил разработку новой ролевой игры, с которой надеется вывести жанр на следующий этап."
+  },
+  {
+   "title": "Разработчики из России приняли участие в создании ремейка Star Wars: Knights of the Old Republic",
+   "url": "https://gamemag.ru/news/202701/saber-explains-why-aspyr-lost-kotor-remake",
+   "source": "GameMag",
+   "time": 1798312380,
+   "image": "https://gamemag.ru/images/cache/News/News202701/9113e8419c-1_450x350.webp",
+   "text": "Aspyr не справлялась с масштабом задач по созданию ремейка Star Wars: Knights of the Old Republic, поэтому разработку передали Saber Interactive."
+  },
+  {
    "title": "Энтузиаст выпустил игру про гонки гигантских червей за спайсом",
    "url": "https://coop-land.ru/news/37585-entuziast-vypustil-igru-pro-gonki-na-gigantskih-chervey-za-spaysom.html",
    "source": "Coop-Land",
    "time": 1798312232,
    "image": "https://coop-land.ru/uploads/posts/2026-12/1798312010_bez-imeni-5.jpg",
    "text": "Речь, конечно, про приключения на планете Арракис, также известной как Дюна."
+  },
+  {
+   "title": "«Я предвидел такое будущее»: Создатель Kingdom Come: Deliverance Даниэль Вавра занялся разработкой новой RPG с помощью ИИ",
+   "url": "https://gamemag.ru/news/202699/daniel-vavra-developing-new-rpg-with-ai",
+   "source": "GameMag",
+   "time": 1798311780,
+   "image": "https://gamemag.ru/images/cache/News/News202699/d2eb7a16bf-3_450x350.webp",
+   "text": "Создатель Kingdom Come: Deliverance Даниэль Вавра экспериментирует с инструментами генеративного ИИ в надежде самостоятельно воплотить свои игровые задумки."
   },
   {
    "title": "Хакер voices38 повторно взломал Denuvo в Crimson Desert Enhanced вместе с DLC",
@@ -328,6 +376,22 @@
    "time": 1798295400,
    "image": "https://cdn.shazoo.ru/896656_eTLVT5S_earth-set.jpg",
    "text": "Исследователь ИИ из Anthropic Нитаршан Раджкумар заявил, что экипаж \"Аполлона-8\", вероятно, сфотографировал термоядерное испытание Китая через три дня после знаменитого кадра…"
+  },
+  {
+   "title": "Удачливый кролик: Disney показала трейлер сериала «Освальд»",
+   "url": "https://gamemag.ru/news/202697/udachlivyy-krolik-disney-pokazala-treyler-seriala-osvald",
+   "source": "GameMag",
+   "time": 1798295092,
+   "image": "https://gamemag.ru/images/cache/News/News202697/ed32608a5b-1_450x350.webp",
+   "text": "Мини-сериал «Освальд» про предшественника Микки Мауса начнут показывать в феврале 2027 года."
+  },
+  {
+   "title": "ГЛАВНЫЕ ИГРЫ 2027 ГОДА. ЧАСТЬ II",
+   "url": "https://gamemag.ru/specials/202581/glavnye-igry-2027-goda-chast-2",
+   "source": "GameMag",
+   "time": 1798294098,
+   "image": "https://gamemag.ru/images/cache/News/News202581/d94e40ed5d-1_450x350.webp",
+   "text": "Продолжаем рассказывать про потенциально лучшие игры, которые должный выйти в течение 2027 года."
   },
   {
    "title": "Для Star Wars: Knights of the Old Republic вышла полная русская озвучка от Mechanics VoiceOver и KotOR Russian Project",
@@ -906,6 +970,30 @@
    "text": "Компания Epic Games анонсировала очередную коллаборацию для Fortnite. В преддверие новогодних праздников список играбельных персонажей пополнят герои «Властелина колец».… […]"
   },
   {
+   "title": "В 2026 году игровой ПК-рынок обгонит консольный по объёму выручки — даже несмотря на выход Grand Theft Auto VI",
+   "url": "https://gamemag.ru/news/202695/console-gaming-decline-pc-gaming-rise",
+   "source": "GameMag",
+   "time": 1798232280,
+   "image": "https://gamemag.ru/images/cache/News/News202695/365d4cf895-1_450x350.webp",
+   "text": "По оценкам специалистов, сегмент ПК по итогам 2026 года принесёт $47,4 миллиарда, а консольный — $47,3 миллиарда."
+  },
+  {
+   "title": "Игроки ценят творческий труд разработчиков и негативно воспринимают его замену нейросетями — исследование",
+   "url": "https://gamemag.ru/news/202696/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-p",
+   "source": "GameMag",
+   "time": 1798232220,
+   "image": "https://gamemag.ru/images/cache/News/News202696/8b673494ad-1_450x350.webp",
+   "text": "Пользователи Steam называют их «сделанными наспех», «ленивыми» и «бездушными»."
+  },
+  {
+   "title": "Продажи игр серии Halo превысили 90 миллионов копий — работа над новой частью набирает обороты",
+   "url": "https://gamemag.ru/news/202694/halo-nearly-100-million-sales-across-the-franchise",
+   "source": "GameMag",
+   "time": 1798232100,
+   "image": "https://gamemag.ru/images/cache/News/News202694/57d38f59b7-1_450x350.webp",
+   "text": "В начале декабря Microsoft доверила дальнейшее развитие франшизы студии Methodical Games, которая уже приступила к активному расширению команды разработчиков."
+  },
+  {
    "title": "Как заработать золото в Forever до достижения максимального уровня?",
    "url": "https://www.noob-club.ru/index.php?topic=113236.0",
    "source": "Noob Club",
@@ -1074,12 +1162,28 @@
    "text": "В Where Winds Meet вышло обновление 2.5.2 Blossoms in Bloom, которое открывает для исследования регион Цзяннань и округ Уюэ.Читать дальше →"
   },
   {
+   "title": "Разработчики Final Fantasy VII Revelation учли критику открытого мира Final Fantasy VII Rebirth",
+   "url": "https://gamemag.ru/news/202693/final-fantasy-vii-revelation-open-world-markers-exploration-guidance-toned-down-square-enix",
+   "source": "GameMag",
+   "time": 1798212600,
+   "image": "https://gamemag.ru/images/cache/News/News202693/4986c3ce5a-1_450x350.webp",
+   "text": "В игру вернётся виртуальная помощница MAI, однако игроки смогут самостоятельно определять, насколько активно она будет «надоедать» со своими подсказками."
+  },
+  {
    "title": "Путь от деревушки с костром до королевства в трейлере стратегии Where Kingdoms Grow",
    "url": "https://shazoo.ru/2026/12/25/196211/put-ot-derevuski-s-kostrom-do-korolevstva-v-treilere-strategii-where-kingdoms-grow",
    "source": "Shazoo",
    "time": 1798212600,
    "image": "https://cdn.shazoo.ru/896502_bP2snD9_kingdom.jpg",
    "text": "Разработчик Кристиан Вагнер опубликовал тизер плейтеста Where Kingdoms Grow, средневекового градостроительного симулятора со стратегическими элементами для ПК. Видео построено на…"
+  },
+  {
+   "title": "Владельцы PlayStation 5 надеются на появление TMR-стиков в новой ревизии контроллера DualSense",
+   "url": "https://gamemag.ru/news/202691/sonys-new-ps5-dualsense-controller-could-finally-fix-stick-drift",
+   "source": "GameMag",
+   "time": 1798212396,
+   "image": "https://gamemag.ru/images/cache/News/News202691/e495d4c1de-1_450x350.webp",
+   "text": "Игроки надеются, что в рамках этого обновления инженеры PlayStation разберутся, наконец, с проблемой дрифта аналоговых стиков."
   },
   {
    "title": "Как получить призрачную катану и другое ирреальное оружие в Forever",
@@ -1096,110 +1200,6 @@
    "time": 1798212000,
    "image": "https://cdn.shazoo.ru/896458_NgjllGR_101147-1797695163-977650174.jpg",
    "text": "Несколько дней назад вышел похожий мод для Fallout 3, а теперь аналогичную переделку получила и Fallout: New Vegas. Мод под названием Fallout New Vegas Isometric Mod возвращает…"
-  },
-  {
-   "title": "Разработчики Fable хотят, чтобы вы \"ломали\" игру и смеялись из-за последствий – для этого геймерам дадут максимальную свободу",
-   "url": "https://shazoo.ru/2026/12/25/196192/razrabotciki-fable-xotiat-ctoby-vy-lomali-igru-i-smeialis-iz-za-posledstvii-dlia-etogo-geimeram-dadut-maksimalnuiu-svobodu",
-   "source": "Shazoo",
-   "time": 1798210800,
-   "image": "https://cdn.shazoo.ru/896457_ZtbYH2o_i.jpg",
-   "text": "Выбор игрока остаётся основой серии Fable ещё со времён первой части с её противопоставлением добра и зла. Новая Fable создаётся с расчётом на эту идею. Разработчиков при этом…"
-  },
-  {
-   "title": "Приключение Memoria бесплатно отдают в GOG — забрать игру можно в течение трёх дней",
-   "url": "https://www.igromania.ru/news/170985/priklyuchenie-memoria-besplatno-otdayut-v-gog-zabrat-igru-mozhno-v-techenie-tryoh-dnej/",
-   "source": "Игромания",
-   "time": 1798210779,
-   "image": "https://newcdn.igromania.ru//r/7a2087317d05dcea75645cfd8eaa6799/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/9b52087b-8705-4bf3-9f0e-f3e7922bf845.jpg",
-   "text": "Магазин GOG запустил праздничную раздачу Memoria (или The Dark Eye: Memoria)."
-  },
-  {
-   "title": "Google создаёт драйвер VROOOM, который запускает графику Vulkan на процессоре без видеокарты",
-   "url": "https://shazoo.ru/2026/12/25/196169/google-sozdaet-draiver-vrooom-kotoryi-zapuskaet-grafiku-vulkan-na-processore-bez-videokarty",
-   "source": "Shazoo",
-   "time": 1798209600,
-   "image": "https://cdn.shazoo.ru/896480_SlJdOkW_google.jpg",
-   "text": "Google разрабатывает драйвер Vulkan, который выполняет графические задачи на центральном процессоре. Открытый проект получил звукоподражательное название VROOOM,…"
-  },
-  {
-   "title": "Концерт с музыкой из игр серии Ace Combat теперь можно посмотреть в записи",
-   "url": "https://www.igromania.ru/news/170984/kontsert-s-muzyikoj-iz-igr-serii-ace-combat-teper-mozhno-posmotret-v-zapisi/",
-   "source": "Игромания",
-   "time": 1798192020,
-   "image": "https://newcdn.igromania.ru//r/7254ed3d6f80b1b9e390e4434e28f814/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/6e084591-29e4-4afd-bcda-fce3b4548d2c.jpg",
-   "text": "Bandai Namco опубликовала запись музыкального концерта, посвящённого серии Ace Combat."
-  },
-  {
-   "title": "Для ремейка Resident Evil 2 вышел мод, возвращающий механику добивания зомби ногой",
-   "url": "https://www.igromania.ru/news/170983/dlya-remejka-resident-evil-2-vyishel-mod-vozvraschayuschij-mehaniku-dobivaniya-zombi-nogoj/",
-   "source": "Игромания",
-   "time": 1798190737,
-   "image": "https://newcdn.igromania.ru//r/b8760be70e2da3f46d550b13e51025b2/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/30e9b0f9-a352-44c9-8932-5c2233e6848d.jpg",
-   "text": "Энтузиаст под ником Keff0 выпустил мод для Resident Evil 2 (2019), который возвращает популярную механику добивания. С ним игроки смогут вновь топтать головы зомби, когда…"
-  },
-  {
-   "title": "Встречайте Анну — нового резонатора из Новой Федерации в Wuthering Waves!",
-   "url": "https://www.igromania.ru/news/170975/vstrechajte-annu-novogo-rezonatora-iz-novoj-federatsii-v-wuthering-waves/",
-   "source": "Игромания",
-   "time": 1798190700,
-   "image": "https://newcdn.igromania.ru//r/fcf597718eebe296e15b946451324914/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/8344a287-4f36-4df6-9780-bde26aef6042.jpg",
-   "text": "С выходом версии 4.0 в Wuthering Waves стала доступна Анна — пятизвездочная обладательница атрибута Термо, использующая гармонизатор."
-  },
-  {
-   "title": "«Игромания» и Московский кластер видеоигр запустили голосование за лучшую игру столичных студий",
-   "url": "https://www.igromania.ru/news/170982/igromaniya-i-moskovskij-klaster-videoigr-zapustili-golosovanie-za-luchshuyu-igru-stolichnyih-studij/",
-   "source": "Игромания",
-   "time": 1798189922,
-   "image": "https://newcdn.igromania.ru//r/eb037163dd5b7fc2c38bef7a80d7e64d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/50fa00f2-fbbe-4d40-96c3-a528ea819526.jpg",
-   "text": "В честь первой годовщины работы Московского кластера видеоигр и анимации «Игромания» запустила читательское голосование за лучшую игру столичных студий."
-  },
-  {
-   "title": "Долгожданный сериал по «Гарри Поттеру» уже здесь — вышли первые эпизоды",
-   "url": "https://www.igromania.ru/news/170981/dolgozhdannyij-serial-po-garri-potteru-uzhe-zdes-vyishli-pervyie-epizodyi/",
-   "source": "Игромания",
-   "time": 1798189260,
-   "image": "https://newcdn.igromania.ru//r/bfa1a15899221f36d5b21042e605597b/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/c28e6edb-b12b-4e2b-9de6-1f25c854b254.jpg",
-   "text": "Состоялась премьера первых двух эпизодов сериала по «Гарри Поттеру»."
-  },
-  {
-   "title": "Серьёзная выживалка про зомби с милой внешностью Zeverland выйдет в ранний доступ 17 февраля",
-   "url": "https://www.igromania.ru/news/170980/seryoznaya-vyizhivalka-pro-zombi-s-miloj-vneshnostyu-zeverland-vyijdet-v-rannij-dostup-17-fevralya/",
-   "source": "Игромания",
-   "time": 1798187760,
-   "image": "https://newcdn.igromania.ru//r/a2ceef572f8166f746a54184d10455f4/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/9f59bee1-84d4-4c44-8810-e8bd7d584604.jpg",
-   "text": "Quantum Quirks объявила, что зомби-выживалка Zeverland выйдет в ранний доступ 17 февраля — на PC (страница Steam) и с текстовым переводом на русский язык."
-  },
-  {
-   "title": "Книга «Поколение GTA» вышла в России — в ней рассказана философия и история серии",
-   "url": "https://www.igromania.ru/news/170964/kniga-pokolenie-gta-vyishla-v-rossii-v-nej-rasskazana-filosofiya-i-istoriya-serii/",
-   "source": "Игромания",
-   "time": 1798187400,
-   "image": "https://newcdn.igromania.ru//r/e0e674cec3dc494533e9a0dbb17b8623/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/24/313797d8-39d3-4ea4-8805-1543aadd8e59.jpg",
-   "text": "В России вышла книга «Поколение GTA», рассказывающая полную историю и философию культовой серии."
-  },
-  {
-   "title": "Геймплейный трейлер автомобильного выживача AFTERZERO - The Last Drive",
-   "url": "https://stopgame.ru/newsdata/74015/geympleynyy_trailer_avtomobilnogo_vyzhivacha_afterzero_the_last_drive",
-   "source": "StopGame",
-   "time": 1798186957,
-   "image": "https://images.stopgame.ru/news/2026/12/25/hYBHsvd.jpg",
-   "text": "Независимая итальянская студия 3DClouds выпустила новый геймплейный трейлер своего одиночного сюжетно-ориентированного выживача AFTERZERO - The Last Drive. Основное внимание в…"
-  },
-  {
-   "title": "Выживание на Марсе с картошкой и глюками — показали 9 минут геймплея Martian Isolation",
-   "url": "https://www.igromania.ru/news/170979/vyizhivanie-na-marse-s-kartoshkoj-i-glyukami-pokazali-9-minut-gejmpleya-martian-isolation/",
-   "source": "Игромания",
-   "time": 1798186080,
-   "image": "https://newcdn.igromania.ru//r/400f837f2335442c0e95573c218c9fa5/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/25/c8db107f-b56f-4f9f-a3fe-a8011ecfcc22.jpg",
-   "text": "Одиночная игра на выживание от первого лица Martian Isolation получила 9-минутную демонстрацию нового геймплея. Он сразу напомнил многим «Марсианина» с Мэттом Дэймоном."
-  },
-  {
-   "title": "Новые подробности Crossfire — одиночного шутера от выходцев из Naughty Dog",
-   "url": "https://stopgame.ru/newsdata/74014/novye_podrobnosti_crossfire_odinochnogo_shutera_ot_vyhodcev_iz_naughty_dog",
-   "source": "StopGame",
-   "time": 1798182594,
-   "image": "https://images.stopgame.ru/news/2026/12/25/AeG-Igydn.jpg",
-   "text": "Если вы следили за церемонией награждения The Game Awards 2026, то должно быть подметили кинематографический трейлер сюжетно-ориентированного шутера Crossfire, разработкой…"
   }
  ]
 }
