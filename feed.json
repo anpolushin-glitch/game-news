@@ -1,6 +1,38 @@
 {
- "updated": 1798381751,
+ "updated": 1798383805,
  "items": [
+  {
+   "title": "Одна из лучших частей франшизы, Final Fantasy X получила нативный ПК-порт версии для PS2 с 60 FPS и нейросетевым HD-режимом",
+   "url": "https://www.goha.ru/odna-iz-luchshih-chastej-franshizy-final-fantasy-x-poluchila-nativnyj-pk-port-versii-dlya-ps2-s-60-fps-i-nejrosetevym-hd-rezhimom-dXRpMy",
+   "source": "GoHa",
+   "time": 1798383600,
+   "image": "https://images.goha.ru/E:BC/50/h5XfpsipPO.jpg",
+   "text": "На ПК появилась свежая альтернатива официальному переизданию японской RPG — энтузиаст под ником Squall1904 выпустил неофициальный нативный порт Final Fantasy X Recomp.Читать…"
+  },
+  {
+   "title": "Жена подарила мужу-геймеру вручную оформленную цитату из сериала по Fallout, которая описывает всю суть Пустошей",
+   "url": "https://shazoo.ru/2026/12/27/196234/zena-podarila-muzu-geimeru-vrucnuiu-oformlennuiu-citatu-iz-seriala-po-fallout-kotoraia-opisyvaet-vsiu-sut-pustosei",
+   "source": "Shazoo",
+   "time": 1798383600,
+   "image": "https://cdn.shazoo.ru/896611_nBiRgY4_795777-1unmwpe-fallout-tv-s1e02-21.jpg",
+   "text": "Лучшие подарки гику редко покупаются в магазине с полки \"для геймеров\", где лежат кружки с логотипами и брелки с Пип-боем. Гораздо сильнее работает вещь, которая доказывает, что…"
+  },
+  {
+   "title": "В России заработал технологический сбор на смартфоны и ноутбуки",
+   "url": "https://www.goha.ru/v-rossii-zarabotal-tehnologicheskij-sbor-na-smartfony-i-noutbuki-xqZ2E3",
+   "source": "GoHa",
+   "time": 1798383274,
+   "image": "https://images.goha.ru/E:Mn/YW/YINbnA9acd.jpg",
+   "text": "Платеж касается пяти категорий радиоэлектроники. Его размер зависит от типа устройства и наличия сведений о бренде и модели в системе маркировки.Читать дальше →"
+  },
+  {
+   "title": "Энтузиаст переписал оболочку Windows на Rust и сократил потребление памяти на 87%",
+   "url": "https://shazoo.ru/2026/12/27/196201/entuziast-perepisal-obolocku-windows-na-rust-i-sokratil-potreblenie-pamiati-na-87",
+   "source": "Shazoo",
+   "time": 1798381800,
+   "image": "https://cdn.shazoo.ru/896638_cHnK1rv_windows-11.jpg",
+   "text": "Независимый разработчик под ником HuhDept представил WinRust, открытый проект, в котором ключевые компоненты интерфейса Windows переписаны на Rust. Главная цель – уменьшить расход…"
+  },
   {
    "title": "RTX 3090 без Windows, Linux и CUDA становится в 2,6 раза быстрее при работе с нейросетями",
    "url": "https://www.goha.ru/rtx-3090-bez-windows-linux-i-cuda-stanovitsya-v-26-raza-bystree-pri-rabote-s-nejrosetyami-xRrygj",
@@ -786,7 +818,7 @@
    "text": "Сегодня мы получили стильное аниме-приключение про музыкальных партизанов."
   },
   {
-   "title": "Valve ускорила проверку личности в Steamworks с нескольких недель до 5 минут",
+   "title": "Valve перевела проверку личности в Steamworks на Sumsub: вместо недель ожидания разработчикам теперь хватает около 5 минут",
    "url": "https://www.goha.ru/valve-uskorila-proverku-lichnosti-v-steamworks-s-neskolkih-nedel-do-5-minut-dyYJ8E",
    "source": "GoHa",
    "time": 1798303118,
@@ -850,28 +882,12 @@
    "text": "Сетевой шутер XDefiant, официальные серверы которого Ubisoft отключила еще 3 июня 2025 года, неожиданно вернулся к жизни. Читать дальше →"
   },
   {
-   "title": "Инсайдер Том Хендерсон заявил, что Star Wars Jedi 3 готова к показу и выйдет в 2027 году",
-   "url": "https://www.goha.ru/insajder-tom-henderson-zayavil-chto-star-wars-jedi-3-gotova-k-pokazu-i-vyjdet-v-2027-godu-lEDBaW",
-   "source": "GoHa",
-   "time": 1798302045,
-   "image": "https://images.goha.ru/E:Mc/4g/hoPmjMvIGz.jpg",
-   "text": "Известный инсайдер Том Хендерсон в подкасте Insider Gaming Weekly прояснил судьбу третьей части Star Wars Jedi. Читать дальше →"
-  },
-  {
    "title": "Unbeatable можно бесплатно забрать в Epic Games Store",
    "url": "https://www.igromania.ru/news/171006/unbeatable-mozhno-besplatno-zabrat-v-epic-games-store/",
    "source": "Игромания",
    "time": 1798301372,
    "image": "https://newcdn.igromania.ru//r/6ea8a8a89f49c71409af9da68d0b36dd/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/26/e1576825-5614-4700-936d-28291dddc7db.jpg",
    "text": "Музыкальное приключение Unbeatable (2025) стало новой бесплатной игрой в Epic Games Store. Забрать её можно в течение суток, в том числе из России. А завтра здесь откроется новая…"
-  },
-  {
-   "title": "Моддер снизил температуру RTX 5090 в ноутбуке Razer Blade 18 с 80°C до 50°C с помощью китайской СЖО",
-   "url": "https://www.goha.ru/modder-snizil-temperaturu-rtx-5090-v-noutbuke-razer-blade-18-s-80c-do-50c-s-pomoshhyu-kitajskoj-szho-xgoXLW",
-   "source": "GoHa",
-   "time": 1798301286,
-   "image": "https://images.goha.ru/E:Co/ws/7Ra7l20gvb.jpg",
-   "text": "Энтузиаст с Reddit под ником u/ernvm радикально решил проблему нагрева флагманского ноутбука Razer Blade 18 с видеокартой GeForce RTX 5090.Читать дальше →"
   },
   {
    "title": "Как я решил сэкономить на декоре (и не только) и создал межсерверный поисковик по аукционам WoW",
@@ -1162,14 +1178,6 @@
    "text": "Создатели Escape from Tarkov из Battlestate Games представили трейлер второго сезона UNTAR Control. Его старт ожидается сегодня с выходом обновления 1.4.0."
   },
   {
-   "title": "Руководитель Rockstar назвал одну из самых любимых деталей GTA 6 – это возможность кидаться в людей собачьим дерьмом",
-   "url": "https://shazoo.ru/2026/12/26/196186/rukovoditel-rockstar-nazval-odnu-iz-samyx-liubimyx-detalei-gta-6-eto-vozmoznost-kidatsia-v-liudei-sobacim-dermom",
-   "source": "Shazoo",
-   "time": 1798270200,
-   "image": "https://cdn.shazoo.ru/896452_eCZdGI4_ds-751025-1-431120762d19.jpg",
-   "text": "Одна из главных особенностей GTA 6 – множество мелких деталей, но выбор любимой у Роба Нельсона, одного из руководителей Rockstar North, может удивить. Можно было ожидать, что он…"
-  },
-  {
    "title": "Японские разработчики поделились планами на 2027 год",
    "url": "https://stopgame.ru/newsdata/74018/yaponskie_razrabotchiki_podelilis_planami_na_2027_god",
    "source": "StopGame",
@@ -1184,14 +1192,6 @@
    "time": 1798269120,
    "image": "https://newcdn.igromania.ru//r/789788193dc24ce9dc514bdfa9748aaf/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/26/1e08ec9c-11fd-4518-8323-5fba6d638c64.jpg",
    "text": "SNK продолжает представлять потенциальных бойцов, которые могут пополнить ростер Fatal Fury: City of the Wolves в 2027 году. В свежем ролике показали персонажей из серий Savage…"
-  },
-  {
-   "title": "Apple, Amazon, Netflix и Hulu незаметно закрыли сразу 10 сериалов, включая \"Братьев\", \"Тёмную материю\" и \"Шугара\"",
-   "url": "https://shazoo.ru/2026/12/26/196181/apple-amazon-netflix-i-hulu-nezametno-zakryli-srazu-10-serialov-vkliucaia-bratev-temnuiu-materiiu-i-sugara",
-   "source": "Shazoo",
-   "time": 1798268400,
-   "image": "https://cdn.shazoo.ru/896446_ZyY6EA3_pa6pfzxld2ttt0cnnm9uuifjvgk.jpg",
-   "text": "Apple без лишнего шума закрыла несколько сериалов, в том числе два новых. Об этом сообщило издание Deadline. Стриминговый сервис не делал официальных заявлений по этому поводу.…"
   },
   {
    "title": "Создатели экшена Ananta в духе «аниме-GTA» показали геймплей, напоминающий Watch Dogs",
