@@ -1,6 +1,70 @@
 {
- "updated": 1798476186,
+ "updated": 1798479765,
  "items": [
+  {
+   "title": "ПК-бояре могут играть в Bloodborne с трассировкой путей, о которой консоли могут только мечтать",
+   "url": "https://www.goha.ru/pk-boyare-mogut-igrat-v-bloodborne-s-trassirovkoj-putej-o-kotoroj-konsoli-mogut-tolko-mechtat-dm7Bp2",
+   "source": "GoHa",
+   "time": 1798479180,
+   "image": "https://images.goha.ru/E:DK/3Q/KjSPGvYfwl.jpg",
+   "text": "Bloodborne обзавелась полноценной трассировкой пути на ПК. За проект отвечает моддер BigYig — тот самый энтузиаст, который сейчас параллельно готовит аналогичный Path Tracing-мод…"
+  },
+  {
+   "title": "Старые ПК-игроки высмеяли современные корпусы, которые превратились в аквариумы без рыбок",
+   "url": "https://shazoo.ru/2026/12/28/196280/starye-pk-igroki-vysmeiali-sovremennye-korpusy-kotorye-prevratilis-v-akvariumy-bez-rybok",
+   "source": "Shazoo",
+   "time": 1798478400,
+   "image": "https://cdn.shazoo.ru/896752_7sdjwp7_pc.jpg",
+   "text": "Громоздкий Cooler Master HAF с парой оптических приводов, отсеком под дискету и вентилятором прямо на боковой панели против стеклянного \"аквариума\" с подсветкой – простое…"
+  },
+  {
+   "title": "Конкурс «Дурацких открыток» от НК #2 – голосование",
+   "url": "https://www.noob-club.ru/index.php?topic=113357.0",
+   "source": "Noob Club",
+   "time": 1798477250,
+   "image": "https://images.noob-club.ru/news/2026/12/1n7dvptdw3.jpg",
+   "text": "Прошла неделя с начала нашего второго конкурса \"Дурацких открыток\", и за это время нам прислали дюжину работ. Теперь пришла пора определить его главного победителя, и сделаем мы…"
+  },
+  {
+   "title": "Final Fantasy VII Rebirth \"феноменально\" преображается за счет мода с трассировкой путей — Digital Foundry расхвалили работу фанатов",
+   "url": "https://www.goha.ru/final-fantasy-vii-rebirth-fenomenalno-preobrazhaetsya-za-schet-moda-s-trassirovkoj-putej-digital-foundry-rashvalili-rabotu-fanatov-dZ1p59",
+   "source": "GoHa",
+   "time": 1798477200,
+   "image": "https://images.goha.ru/E:BC/1Z/u4TNnx6f6b.jpg",
+   "text": "Digital Foundry получили доступ к предрелизной версии мода с полной трассировкой путей для Final Fantasy VII Rebirth от литовского моддера Catalyst и назвали результат его работы…"
+  },
+  {
+   "title": "Netflix показала рождественский ролик с 20 сериалами 2027 года",
+   "url": "https://shazoo.ru/2026/12/28/196277/netflix-pokazala-rozdestvenskii-rolik-s-20-serialami-2027-goda",
+   "source": "Shazoo",
+   "time": 1798477200,
+   "image": "https://cdn.shazoo.ru/896806_4iGKRNh_7vte4bqiq7virhvsk7d7ft-1920-80.jpg",
+   "text": "Netflix выпустила рождественский проморолик, посвящённый планам на 2027 год. Впервые он вышел во время трансляций NFL Christmas Gameday 25 декабря 2026 года. Новых кадров из…"
+  },
+  {
+   "title": "Средневековая песочница The End of History выйдет из раннего доступа 11 января",
+   "url": "https://www.igromania.ru/news/171043/srednevekovaya-pesochnitsa-the-end-of-history-vyijdet-iz-rannego-dostupa-11-yanvarya/",
+   "source": "Игромания",
+   "time": 1798476840,
+   "image": "https://newcdn.igromania.ru//r/55f463f4f50c1247e54bc9c4b9df42a3/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/28/98524eed-3e47-4685-9c8f-e6b0c10079b8.jpg",
+   "text": "Создатели средневековой песочницы The End of History объявили, что игра выйдет из раннего доступа в Steam 11 января 2027 года. Тогда же она станет доступна на консолях PlayStation…"
+  },
+  {
+   "title": "Epic раздает Alien: Isolation",
+   "url": "https://coop-land.ru/news/37603-epic-razdaet-alien-isolation.html",
+   "source": "Coop-Land",
+   "time": 1798476479,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1798476441_bez-imeni-1.jpg",
+   "text": "Забираем один из лучших хорроров с выживанием, который стал не просто вехой и классикой, но эталоном для целого поджанра."
+  },
+  {
+   "title": "Инженер Anthropic заявил, что ИИ Claude стоит разрешить убивать людей в некоторых случаях",
+   "url": "https://shazoo.ru/2026/12/28/196271/inzener-anthropic-zaiavil-cto-ii-claude-stoit-razresit-ubivat-liudei-v-nekotoryx-slucaiax",
+   "source": "Shazoo",
+   "time": 1798476000,
+   "image": "https://cdn.shazoo.ru/896796_XcNakhY_robot.jpg",
+   "text": "Инженер Anthropic Майкл Грачик считает, что в некоторых обстоятельствах флагманской ИИ-модели Claude стоит разрешить убивать людей. Позже он удалил свою запись в X, но 27 декабря…"
+  },
   {
    "title": "Инженер Nvidia не пустил в ядро Linux бесплатный драйвер для разделения GeForce между виртуальными машинами",
    "url": "https://shazoo.ru/2026/12/28/196250/inzener-nvidia-ne-pustil-v-iadro-linux-besplatnyi-draiver-dlia-razdeleniia-geforce-mezdu-virtualnymi-masinami",
@@ -74,7 +138,7 @@
    "text": "Take-Two Interactive, владелец Rockstar Games, подала заявки на регистрацию торговой марки SixM. Название очень похоже на продолжение FiveM, одной из крупнейших ролевых платформ…"
   },
   {
-   "title": "Геймеры спустали региональные цены в Steam c персонализированными и возмутились алчности Valve – объясняем, почему это не так",
+   "title": "Геймеры спутали региональные цены в Steam c персонализированными и возмутились алчности Valve – объясняем, почему это не так",
    "url": "https://shazoo.ru/2026/12/28/196278/geimery-spustali-regionalnye-ceny-v-steam-c-personalizirovannymi-i-vozmutilis-alcnosti-valve-obieiasniaem-pocemu-eto-ne-tak",
    "source": "Shazoo",
    "time": 1798471200,
@@ -1042,22 +1106,6 @@
    "text": "Несмотря на то что ажиотаж после выхода полной версии постепенно стихает, Path of Exile 2 не спешит терять аудиторию. Экшен-RPG от Grinding Gear Games продолжает собирать сотни…"
   },
   {
-   "title": "Трамп предупредил о риске Третьей мировой из-за запрета поставок ИИ-чипов Китаю",
-   "url": "https://www.goha.ru/tramp-predupredil-o-riske-tretej-mirovoj-iz-za-zapreta-postavok-ii-chipov-kitayu-lWowBV",
-   "source": "GoHa",
-   "time": 1798419236,
-   "image": "https://images.goha.ru/E:Be/Tf/fwkxxLmSrN.jpg",
-   "text": "Дональд Трамп заявил, что новые ограничения на экспорт американских процессоров в Китай могут спровоцировать нападение Пекина на Тайвань и привести к мировой войне. Предупреждение…"
-  },
-  {
-   "title": "Frozen Flame пробудилась после трёх с половиной лет спячки и получила масштабное обновление",
-   "url": "https://www.goha.ru/frozen-flame-probudilas-posle-tryoh-s-polovinoj-let-spyachki-i-poluchila-masshtabnoe-obnovlenie-xkJAXm",
-   "source": "GoHa",
-   "time": 1798414894,
-   "image": "https://images.goha.ru/E:Be/T1/qKMl8FY6Oq.jpg",
-   "text": "Разработчики Frozen Flame наконец вспомнили о существовании собственной игры и выпустили первое крупное обновление более чем за три с половиной года. Команда поблагодарила…"
-  },
-  {
    "title": "«Нам нужны сильные платформы»: Шон Лейден назвал конкуренцию Xbox и PlayStation залогом развития индустрии",
    "url": "https://gamemag.ru/news/202711/shawn-layden-xbox-playstation-competition-makes-industry-stronger",
    "source": "GameMag",
@@ -1130,28 +1178,12 @@
    "text": "Продюсер Resident Evil Requiem рассказал о планах Capcom на развитие серии и возможности возвращения знакомых поклонникам героев."
   },
   {
-   "title": "Геймер впервые заметил, что у Земли в Stellaris есть сразу 10 уникальных вариаций – но нет самой желанной для ветеранов",
-   "url": "https://shazoo.ru/2026/12/27/196236/geimer-vpervye-zametil-cto-u-zemli-v-stellaris-est-srazu-10-unikalnyx-variacii-no-net-samoi-zelannoi-dlia-veteranov",
-   "source": "Shazoo",
-   "time": 1798390800,
-   "image": "https://cdn.shazoo.ru/896617_fcnbGp8_lqnx43z.jpeg",
-   "text": "В космической стратегии игроку принадлежат сотни звёздных систем и тысячи кораблей, но взгляд всё равно цепляется за одну маленькую голубую точку. Так работает сентиментальность:…"
-  },
-  {
    "title": "CO-OP IV – локальный кооператив для Grand Theft Auto IV",
    "url": "https://coop-land.ru/news/37593-co-op-iv-lokalnyy-kooperativ-dlya-grand-theft-auto-iv.html",
    "source": "Coop-Land",
    "time": 1798390553,
    "image": "https://coop-land.ru/uploads/posts/2026-12/1798390483_treyler-k-zapusku-co-op-iv-prezentaciya-i-ustanovka-0-22-screenshot.jpg",
    "text": "В лучшую часть GTA теперь можно играть вдвоем на одном экране."
-  },
-  {
-   "title": "Что ждет игры Blizzard в 2027 году?",
-   "url": "https://www.noob-club.ru/index.php?topic=113251.0",
-   "source": "Noob Club",
-   "time": 1798389721,
-   "image": "https://images.noob-club.ru/news/2023/12/615/xprf4lz5pd.jpg",
-   "text": "2026 год стремительно подходит к концу и так же стремительно приближается 2027. Как обычно, мы используем этот праздничный период, чтобы подвести краткие итоги уходящего года и…"
   },
   {
    "title": "Зомби-выживач про «здравый смысл» Zeverland выйдет в раннем доступе 17 февраля 2027-го",
@@ -1162,44 +1194,12 @@
    "text": "Ролик с анонсом даты запуска Zeverland в раннем доступе.… […]"
   },
   {
-   "title": "Epic открыла новую праздничную раздачу – забираем головоломку Monument Valley 3",
-   "url": "https://coop-land.ru/news/37592-epic-otkryla-novuyu-prazdnichnuyu-razdachu-zabiraem-golovolomku-monument-valley-3.html",
-   "source": "Coop-Land",
-   "time": 1798389273,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1798389021_monument-valley-3_screenshot_03.jpg",
-   "text": "Сегодня можно получить медитативную головоломку из популярной серии головоломочных игр."
-  },
-  {
-   "title": "Вирусный дрифт Шай-Хулуда из \"Дюны 3\" превратили в браузерную игру",
-   "url": "https://shazoo.ru/2026/12/27/196241/virusnyi-drift-sai-xuluda-iz-diuny-3-prevratili-v-brauzernuiu-igru",
-   "source": "Shazoo",
-   "time": 1798389000,
-   "image": "https://cdn.shazoo.ru/896658_LZxCdpw_1213.jpg",
-   "text": "За два дня разработчик без опыта в геймдеве собрал Sandwake – браузерную игру по мотивам \"Дюны\". Он хотел повторить четырёхсекундный \"дрифт\" Шай-Хулуда из триквела, а получил…"
-  },
-  {
    "title": "Головоломка Monument Valley 3\n стала новой бесплатной игрой в Epic Games Store",
    "url": "https://www.igromania.ru/news/171020/golovolomka-monument-valley-3-stala-novoj-besplatnoj-igroj-v-epic-games-store/",
    "source": "Игромания",
    "time": 1798387465,
    "image": "https://newcdn.igromania.ru//r/e4d0bb259a4bd58aff8bd03ac3f40cb5/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/27/3935f7fd-36a3-4ab6-9482-3812962e9a3a.jpg",
    "text": "Новой бесплатной игрой в Epic Games Store стала Monument Valley 3. Забрать головоломку можно в течение суток, до 28 декабря 19:00 МСК."
-  },
-  {
-   "title": "Спустя 15 лет после релиза Skyrim любой поход в двемерские руины всё ещё превращается в попытку утащить с собой тысячи килограмм хлама",
-   "url": "https://shazoo.ru/2026/12/27/196235/spustia-15-let-posle-reliza-skyrim-liuboi-poxod-v-dvemerskie-ruiny-vse-eshhe-prevrashhaetsia-v-popytku-utashhit-s-soboi-tysiaci-kilogramm-xlama",
-   "source": "Shazoo",
-   "time": 1798387200,
-   "image": "https://cdn.shazoo.ru/896616_V1PSAj2_8da8081ed6d16cdfa0fe12dc8169568c.jpg",
-   "text": "Рано или поздно у любого героя ролевой игры спасение мира отходит на второй план. Главным квестом становится другое – дотащить до дома ещё одну шестерёнку. Драконы подождут,…"
-  },
-  {
-   "title": "Старт «Гарри Поттера» показал лучший результат для HBO в Великобритании после финала «Игры престолов»",
-   "url": "https://www.igromania.ru/news/171019/start-garri-pottera-pokazal-luchshij-rezultat-dlya-hbo-v-velikobritanii-posle-finala-igryi-prestolov/",
-   "source": "Игромания",
-   "time": 1798375541,
-   "image": "https://newcdn.igromania.ru//r/ec21505a629d1bb5e4b03fce222a742e/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/27/150a4d37-1ba0-4ae5-8e36-70b592c1d9b3.jpg",
-   "text": "Первые серии сериала по «Гарри Поттеру» только в Великобритании привлекли 2,7 млн человек."
   }
  ]
 }
