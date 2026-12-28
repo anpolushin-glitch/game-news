@@ -1,6 +1,78 @@
 {
- "updated": 1798472577,
+ "updated": 1798476186,
  "items": [
+  {
+   "title": "Инженер Nvidia не пустил в ядро Linux бесплатный драйвер для разделения GeForce между виртуальными машинами",
+   "url": "https://shazoo.ru/2026/12/28/196250/inzener-nvidia-ne-pustil-v-iadro-linux-besplatnyi-draiver-dlia-razdeleniia-geforce-mezdu-virtualnymi-masinami",
+   "source": "Shazoo",
+   "time": 1798474800,
+   "image": "https://cdn.shazoo.ru/896792_z8TzSec_rtx.jpg",
+   "text": "Инженер Nvidia Александр Курбо отклонил предложение включить в ядро Linux драйвер Open-IOV, который бесплатно делит одну видеокарту GeForce между несколькими виртуальными…"
+  },
+  {
+   "title": "The Last of Us портировали на Nintendo Switch и PlayStation Vita",
+   "url": "https://gamemag.ru/news/202717/the-last-of-us-portirovali-na-nintendo-switch-i-playstation-vita",
+   "source": "GameMag",
+   "time": 1798474451,
+   "image": "https://gamemag.ru/images/cache/News/News202717/f7151d2e37-1_450x350.webp",
+   "text": "Эпопея с вайбкодингом добралась и до маломощных консолей от Nintendo и Sony."
+  },
+  {
+   "title": "Расхваленный хоррор Alien: Isolation стали бесплатно отдавать в Epic Games Store",
+   "url": "https://www.igromania.ru/news/171042/rashvalennyij-horror-alien-isolation-stali-besplatno-otdavat-v-epic-games-store/",
+   "source": "Игромания",
+   "time": 1798473947,
+   "image": "https://newcdn.igromania.ru//r/21e3fc04a281b04fbcadc7ae3aeea0f1/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/28/a21eab57-3578-4cea-80f6-4ee8821d113b.jpg",
+   "text": "В Epic Games Store стартовала очередная бесплатная раздача. На сей раз открылся новый тайный подарок — расхваленный хоррор Alien: Isolation. Его нужно забрать до 19:00 МСК 29…"
+  },
+  {
+   "title": "Ни слова про ИИ: Marbles on Stream получила волну отрицательных отзывов из-за раскрытия использования ИИ — стримеры отказываются от игры",
+   "url": "https://www.goha.ru/ni-slova-pro-ii-marbles-on-stream-poluchila-volnu-otricatelnyh-otzyvov-iz-za-raskrytiya-ispolzovaniya-ii-strimery-otkazyvayutsya-ot-igry-ln7YGR",
+   "source": "GoHa",
+   "time": 1798473600,
+   "image": "https://images.goha.ru/E:CO/dK/L2fd6cgGrf.jpg",
+   "text": "Популярная среди Twitch-стримеров Marbles on Stream оказалась в центре скандала после того, как разработчики указали на странице Steam использование генеративного ИИ. Часть…"
+  },
+  {
+   "title": "Доджа Кэт разнесла сайт Square Enix, и игроки Final Fantasy XIV встали на её сторону",
+   "url": "https://shazoo.ru/2026/12/28/196266/dodza-ket-raznesla-sait-square-enix-i-igroki-final-fantasy-xiv-vstali-na-ee-storonu",
+   "source": "Shazoo",
+   "time": 1798473600,
+   "image": "https://cdn.shazoo.ru/896734_cnhpeMi_doja-cat.jpg",
+   "text": "Доджа Кэт (Doja Cat) раскритиковала Square Enix из-за проблем со входом в аккаунт. В ночь на 27 декабря исполнительница опубликовала в X три гневных сообщения в адрес издателя…"
+  },
+  {
+   "title": "Соцсети PlayStation вновь выбесили игроков — теперь из-за инструкции по потери гарантии",
+   "url": "https://www.igromania.ru/news/171041/sotsseti-playstation-vnov-vyibesili-igrokov-teper-iz-za-instruktsii-po-poteri-garantii/",
+   "source": "Игромания",
+   "time": 1798472640,
+   "image": "https://newcdn.igromania.ru//r/3fa9965bd896baf6a6293bb0aae4524d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/28/799dccf0-73a7-4ee6-a515-1d2db9bb1487.jpg",
+   "text": "В последние месяцы бренд PlayStation серьёзно раздражает аудиторию — в первую очередь из-за отказа от физических копий новых игр с января 2028 года. Теперь геймеры нашли новый…"
+  },
+  {
+   "title": "Анонс Ever Fables — мрачной сказки о спасении животных",
+   "url": "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh",
+   "source": "StopGame",
+   "time": 1798472634,
+   "image": "https://images.stopgame.ru/news/2026/12/28/yUqZKju.jpg",
+   "text": "Вьетнамская инди-студия NorthStar Games представила жутковатое приключение Ever Fables. Сроки релиза команда не обозначила.… […]"
+  },
+  {
+   "title": "Средневековая RPG-песочница The End of History покинет ранний доступ 11 января",
+   "url": "https://stopgame.ru/newsdata/74028/srednevekovaya_rpg_pesochnica_the_end_of_history_pokinet_ranniy_dostup_11_yanvarya",
+   "source": "StopGame",
+   "time": 1798472581,
+   "image": "https://images.stopgame.ru/news/2026/12/28/dz_koG7.jpg",
+   "text": "Разработчики из студии Tatamibeya объявили, что стратегическая RPG-песочница The End of History готовится выйти из раннего доступа и отправиться на консоли в январе 2027-го.… […]"
+  },
+  {
+   "title": "Take-Two зарегистрировала торговую марку SixM, и фанаты GTA 6 ждут ролевые серверы",
+   "url": "https://shazoo.ru/2026/12/28/196287/take-two-zaregistrirovala-torgovuiu-marku-sixm-i-fanaty-gta-6-zdut-rolevye-servery",
+   "source": "Shazoo",
+   "time": 1798472400,
+   "image": "https://cdn.shazoo.ru/896763_ACfzecb_hafduotamaa4duf.jpeg",
+   "text": "Take-Two Interactive, владелец Rockstar Games, подала заявки на регистрацию торговой марки SixM. Название очень похоже на продолжение FiveM, одной из крупнейших ролевых платформ…"
+  },
   {
    "title": "Геймеры спустали региональные цены в Steam c персонализированными и возмутились алчности Valve – объясняем, почему это не так",
    "url": "https://shazoo.ru/2026/12/28/196278/geimery-spustali-regionalnye-ceny-v-steam-c-personalizirovannymi-i-vozmutilis-alcnosti-valve-obieiasniaem-pocemu-eto-ne-tak",
@@ -994,14 +1066,6 @@
    "text": "Бывший руководитель PlayStation считает, что здоровая конкуренция платформодержателей приносит пользу всей игровой индустрии."
   },
   {
-   "title": "В файлах Grand Theft Auto 6 нашли скрытую настройку для ослабления раздражающей виньетки на экране",
-   "url": "https://www.goha.ru/v-fajlah-grand-theft-auto-6-nashli-skrytuyu-nastrojku-dlya-oslableniya-razdrazhayushhej-vinetki-na-ekrane-dJ0pgP",
-   "source": "GoHa",
-   "time": 1798398000,
-   "image": "https://images.goha.ru/E:BQ/Ez/Wr1PBbiGOq.jpg",
-   "text": "В одном из недавних обновлений для Grand Theft Auto 6 разработчики тихо добавили востребованную графическую настройку Reduce Vignetting, однако пока скрыли ее из меню. Читать…"
-  },
-  {
    "title": "«Продолжаю работать»: Создатель Yakuza впервые высказался после закрытия Nagoshi Studio и отмены Gang of Dragon",
    "url": "https://gamemag.ru/news/202710/toshihiro-nagoshi-speaks-after-studio-closure-and-gang-of-dragon-cancellation",
    "source": "GameMag",
@@ -1130,76 +1194,12 @@
    "text": "Рано или поздно у любого героя ролевой игры спасение мира отходит на второй план. Главным квестом становится другое – дотащить до дома ещё одну шестерёнку. Драконы подождут,…"
   },
   {
-   "title": "Водитель угнанного Kenworth устроил погоню по пяти округам штата Теннесси",
-   "url": "https://shazoo.ru/2026/12/27/196219/voditel-ugnannogo-kenworth-ustroil-pogoniu-po-piati-okrugam-stata-tennessi",
-   "source": "Shazoo",
-   "time": 1798385400,
-   "image": "https://cdn.shazoo.ru/896560_2O9k1yt_50872882-2270840052949716-1479497773979009024-o.jpg",
-   "text": "Дорожный патруль Теннесси задержал 33-летнего жителя Западной Вирджинии после масштабной погони на грузовом тягаче. По данным полиции, инцидент произошёл в четверг, в канун…"
-  },
-  {
-   "title": "Жена подарила мужу-геймеру вручную оформленную цитату из сериала по Fallout, которая описывает всю суть Пустошей",
-   "url": "https://shazoo.ru/2026/12/27/196234/zena-podarila-muzu-geimeru-vrucnuiu-oformlennuiu-citatu-iz-seriala-po-fallout-kotoraia-opisyvaet-vsiu-sut-pustosei",
-   "source": "Shazoo",
-   "time": 1798383600,
-   "image": "https://cdn.shazoo.ru/896611_nBiRgY4_795777-1unmwpe-fallout-tv-s1e02-21.jpg",
-   "text": "Лучшие подарки гику редко покупаются в магазине с полки \"для геймеров\", где лежат кружки с логотипами и брелки с Пип-боем. Гораздо сильнее работает вещь, которая доказывает, что…"
-  },
-  {
-   "title": "Энтузиаст переписал оболочку Windows на Rust и сократил потребление памяти на 87%",
-   "url": "https://shazoo.ru/2026/12/27/196201/entuziast-perepisal-obolocku-windows-na-rust-i-sokratil-potreblenie-pamiati-na-87",
-   "source": "Shazoo",
-   "time": 1798381800,
-   "image": "https://cdn.shazoo.ru/896638_cHnK1rv_windows-11.jpg",
-   "text": "Независимый разработчик под ником HuhDept представил WinRust, открытый проект, в котором ключевые компоненты интерфейса Windows переписаны на Rust. Главная цель – уменьшить расход…"
-  },
-  {
    "title": "Старт «Гарри Поттера» показал лучший результат для HBO в Великобритании после финала «Игры престолов»",
    "url": "https://www.igromania.ru/news/171019/start-garri-pottera-pokazal-luchshij-rezultat-dlya-hbo-v-velikobritanii-posle-finala-igryi-prestolov/",
    "source": "Игромания",
    "time": 1798375541,
    "image": "https://newcdn.igromania.ru//r/ec21505a629d1bb5e4b03fce222a742e/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/27/150a4d37-1ba0-4ae5-8e36-70b592c1d9b3.jpg",
    "text": "Первые серии сериала по «Гарри Поттеру» только в Великобритании привлекли 2,7 млн человек."
-  },
-  {
-   "title": "В Escape from Tarkov внесли первые изменения после запуска второго сезона",
-   "url": "https://www.igromania.ru/news/171018/v-escape-from-tarkov-vnesli-pervyie-izmeneniya-posle-zapuska-vtorogo-sezona/",
-   "source": "Игромания",
-   "time": 1798374588,
-   "image": "https://newcdn.igromania.ru//r/a67954776b5dbf36e49615959e9ae55f/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/27/033578d5-a7aa-4b58-8341-3abf15da8ad9.jpg",
-   "text": "Разработчики внесли первые изменения во второй сезон Escape from Tarkov под названием UNTAR Control. Они направлены на баланс. Команда изменила соотношение числа Диких и бойцов…"
-  },
-  {
-   "title": "«Мстители: Доктор Дум» с первого уик‑энда потерял больше 60 % аудитории",
-   "url": "https://www.igromania.ru/news/171017/mstiteli-doktor-dum-s-pervogo-uikenda-poteryali-bolshe-60-auditorii/",
-   "source": "Игромания",
-   "time": 1798371600,
-   "image": "https://newcdn.igromania.ru//r/018ee0550f50f787a98d492a5c868778/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/27/1e21fa11-a8d1-4f09-a5d9-972b8df2d92f.jpg",
-   "text": "Кассовые сборы фильма «Мстители: Доктор Дум» теряют темп, несмотря на Рождество в США."
-  },
-  {
-   "title": "Создатель Kingdom Come: Deliverance хвалит генеративный ИИ за скорость, но ругает за качество",
-   "url": "https://www.igromania.ru/news/171016/sozdatel-kingdom-come-deliverance-hvalit-generativnyij-ii-za-skorost-no-rugaet-za-kachestvo/",
-   "source": "Игромания",
-   "time": 1798369651,
-   "image": "https://newcdn.igromania.ru//r/605f678cec73e070279dbbb624fe9266/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/27/ebc9613f-1e3e-47f6-a19e-e719b770cb4d.jpg",
-   "text": "Ветеран индустрии Даниэль Вавра продолжает эксперименты с генеративным ИИ и делится результатами работы в соцсетях."
-  },
-  {
-   "title": "Intergalactic: The Heretic Prophet может выйти осенью 2027‑го",
-   "url": "https://www.igromania.ru/news/171015/intergalactic-the-heretic-prophet-mozhet-vyijti-osenyu-2027go/",
-   "source": "Игромания",
-   "time": 1798367280,
-   "image": "https://newcdn.igromania.ru//r/eb562f1976653e9a3b2b64ae59627b1c/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/27/8cd7ac51-6384-4d76-8353-ba03869b17aa.jpg",
-   "text": "Слухи о том, что Intergalactic: The Heretic Prophet выйдет в конце 2027‑го, всё нарастают. В этот раз инсайдеры заявили, что релиз состоится осенью."
-  },
-  {
-   "title": "Джоан Роулинг расхвалила нового Северуса Снегга в сериале «Гарри Поттер»",
-   "url": "https://www.igromania.ru/news/171014/dzhoan-rouling-rashvalila-novogo-severusa-snegga-v-seriale-garri-potter/",
-   "source": "Игромания",
-   "time": 1798365540,
-   "image": "https://newcdn.igromania.ru//r/12a22b51d2da87ebe0dbeb05c543baf7/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/27/3a78039c-f871-4e1d-ab51-a158ff7de3d7.jpg",
-   "text": "Джоан Роулинг ответила фанатам, которые считают каст Паапы Эссьеду на роль Северуса Снейпа неудачным. «Если вы посмотрите сериал, то увидите, насколько идеально он воплощает образ…"
   }
  ]
 }
