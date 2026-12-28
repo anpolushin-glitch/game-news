@@ -1,6 +1,86 @@
 {
- "updated": 1798458158,
+ "updated": 1798462019,
  "items": [
+  {
+   "title": "«Адская поездка»: Создатель Just Cause и Samson объявил о закрытии студии Liquid Swords",
+   "url": "https://gamemag.ru/news/202716/adskaya-poezdka-sozdatel-just-cause-i-samson-obyavil-o-zakrytii-studii-liquid-swords",
+   "source": "GameMag",
+   "time": 1798461682,
+   "image": "https://gamemag.ru/images/cache/News/News202716/dc70ec6254-3_450x350.webp",
+   "text": "Создатель Just Cause и Samson Кристофер Сандберг объявил о закрытии студии Liquid Swords, которая обанкротилась."
+  },
+  {
+   "title": "В Steam вышло рекордное количество игр за 2026 год — магазин Valve захлестнула волна ИИ-поделок",
+   "url": "https://gamemag.ru/news/202715/steam-record-game-releases-2026-ai-slop",
+   "source": "GameMag",
+   "time": 1798461420,
+   "image": "https://gamemag.ru/images/cache/News/News202715/121fa5839b-3_450x350.webp",
+   "text": "Доля релизов с ИИ-контентом стремительно растёт, что вызывает тревогу у разработчиков качественных игр."
+  },
+  {
+   "title": "Intel Open Image Denoise 3 уже запустили на видеокартах NVIDIA через Vulkan — урезанная нейросеть ускорила реконструкцию лучей до 3 раз",
+   "url": "https://www.goha.ru/intel-open-image-denoise-3-uzhe-zapustili-na-videokartah-nvidia-cherez-vulkan-urezannaya-nejroset-uskorila-rekonstrukciyu-luchej-do-3-raz-4w3DjP",
+   "source": "GoHa",
+   "time": 1798461318,
+   "image": "https://images.goha.ru/E:Be/WU/ShbCQqnMFK.jpg",
+   "text": "Спустя всего несколько дней после выхода первой альфа-версии Open Image Denoise 3.0 — открытой альтернативы NVIDIA DLSS Ray Reconstruction и AMD FSR Ray Regeneration — независимый…"
+  },
+  {
+   "title": "Китайский ИИ спроектировал чип с заявленным преимуществом по энергоэффективности до 7,86 раза над картой Nvidia",
+   "url": "https://shazoo.ru/2026/12/28/196261/kitaiskii-ii-sproektiroval-cip-s-zaiavlennym-preimushhestvom-po-energoeffektivnosti-do-786-raza-nad-kartoi-nvidia",
+   "source": "Shazoo",
+   "time": 1798460400,
+   "image": "https://cdn.shazoo.ru/896741_0eYkFNt_microchip.jpg",
+   "text": "MiniMax сообщила, что её ИИ-модель M4 довела ИИ-ускоритель от текстовой спецификации до готовой топологии кристалла, используя семь китайских программ для проектирования чипов.…"
+  },
+  {
+   "title": "Игровые студии поздравляют фанатов с Новым годом и Рождеством",
+   "url": "https://www.igromania.ru/news/171033/igrovyie-studii-pozdravlyayut-fanatov-s-novyim-godom-i-rozhdestvom/",
+   "source": "Игромания",
+   "time": 1798459440,
+   "image": "https://newcdn.igromania.ru//r/70423b58f5dfa7b5108ff8835ac9d743/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/28/5a9f3434-0814-4ae6-a7e0-13dbeec6cea9.jpeg",
+   "text": "Игровые студии уже начали публиковать традиционные поздравления с Новым годом и Рождеством. А мы, традиционно, собираем открытки для вас. Смотрим и заряжаемся праздничным…"
+  },
+  {
+   "title": "Star Citizen Alpha 5.0 впечатлила игроков стабильностью и новой планетой, но старые проблемы никуда не делись",
+   "url": "https://www.goha.ru/star-citizen-alpha-50-vpechatlila-igrokov-stabilnostyu-i-novoj-planetoj-no-starye-problemy-nikuda-ne-delis-deoJZM",
+   "source": "GoHa",
+   "time": 1798459200,
+   "image": "https://images.goha.ru/E:Nj/BR/3i4FY2uTlV.jpg",
+   "text": "Выход Alpha 5.0 стал для Star Citizen одним из самых обсуждаемых событий декабря. Игроки хвалят обновлённую техническую основу, производительность и красоту планеты Nyx I, однако…"
+  },
+  {
+   "title": "Японским словом 2026 года стал сленговый глагол о людях, которых заменил ИИ",
+   "url": "https://shazoo.ru/2026/12/28/196264/iaponskim-slovom-2026-goda-stal-slengovyi-glagol-o-liudiax-kotoryx-zamenil-ii",
+   "source": "Shazoo",
+   "time": 1798459200,
+   "image": "https://cdn.shazoo.ru/896740_h3bcr7e_japan.jpg",
+   "text": "Sanseido, крупнейший издатель словарей в Японии, выбрал словом 2026 года глагол \"гюрарэру\" (ギュられる). Так в японском интернете говорят о человеке, который остался без работы из-за…"
+  },
+  {
+   "title": "ГЛАВНЫЕ ФИЛЬМЫ 2027 ГОДА. ЧАСТЬ II",
+   "url": "https://gamemag.ru/specials/202651/glavnye-filmy-2027-goda-chast-2",
+   "source": "GameMag",
+   "time": 1798458785,
+   "image": "https://gamemag.ru/images/cache/News/News202651/00ba6bc100-1_450x350.webp",
+   "text": "Продолжаем рассказывать о перспективных новинках кинематографа, которые начнут показывать в кинотеатрах в 2027 году."
+  },
+  {
+   "title": "Sony предупредила владельцев PlayStation 5 о возможном использовании их данных для обучения ИИ",
+   "url": "https://gamemag.ru/news/202714/sony-playstation-privacy-policy-personal-data-ai-training",
+   "source": "GameMag",
+   "time": 1798458420,
+   "image": "https://gamemag.ru/images/cache/News/News202714/4ff475ad49-3_450x350.webp",
+   "text": "Sony обновила политику конфиденциальности PlayStation, предусмотрев использование персональных данных игроков для обучения ИИ."
+  },
+  {
+   "title": "Мод для Fallout 4 добавил трассировку лучей и DLSS, а частота кадров выросла вдвое",
+   "url": "https://shazoo.ru/2026/12/28/196258/mod-dlia-fallout-4-dobavil-trassirovku-lucei-i-dlss-a-castota-kadrov-vyrosla-vdvoe",
+   "source": "Shazoo",
+   "time": 1798458000,
+   "image": "https://cdn.shazoo.ru/896738_0YxoHOT_fallout-4-rt.jpg",
+   "text": "Спустя несколько дней после декомпиляции Fallout 4 у игры появилась крупная графическая модификация. Моддер theSchizz92 выпустил Fallout 4 RT с поддержкой DirectX 12, трассировки…"
+  },
   {
    "title": "В Final Fantasy VII Revelation пообещали раскрыть тайну концовки оригинальной Final Fantasy VII",
    "url": "https://gamemag.ru/news/202713/final-fantasy-vii-revelation-ending-resolves-original-games-mystery",
@@ -413,7 +493,7 @@
    "title": "В китайскую версию ARC Raiders могли добавить нового босса",
    "url": "https://www.igromania.ru/news/171024/v-kitajskuyu-versiyu-arc-raiders-mogli-dobavit-novogo-bossa/",
    "source": "Игромания",
-   "time": 1798442076,
+   "time": 1798442040,
    "image": "https://newcdn.igromania.ru//r/4bdf055e498c80c3b36121aced28b099/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/28/3adb6446-9d37-4f82-8800-5173d9d34fb9.jpg",
    "text": "Популярный аккаунт с утечками по ARC Raiders сообщил, что в китайской версии игры появился новый босс. По данным инсайдера, он получил название Scorched Tyrant («Опалённый тиран»)."
   },
@@ -754,7 +834,7 @@
    "text": "Продюсер Resident Evil Requiem рассказал о планах Capcom на развитие серии и возможности возвращения знакомых поклонникам героев."
   },
   {
-   "title": "Классический тир Terminator 2: Judgment Day 1991 года перенесли на ПК с HDR и световыми пистолетами",
+   "title": "Terminator 2: Judgment Day 1991 года получила неофициальный порт на Windows с поддержкой 21:9, HDR и световых пистолетов",
    "url": "https://www.goha.ru/klassicheskij-tir-terminator-2-judgment-day-1991-goda-perenesli-na-pk-s-hdr-i-svetovymi-pistoletami-ln7Y0R",
    "source": "GoHa",
    "time": 1798390800,
@@ -930,28 +1010,12 @@
    "text": "В этом году в подарках на Зимний Покров под елкой можно обнаружить предмет декора для жилья Украшение полуночи. Новинка так приглянулась художнику из команды WoW Мэтсу Мирволду,…"
   },
   {
-   "title": "Fallout 4 стремительно улучшается — моддеры вдвое улучшили производительность, подтянули освещение и добавили трассировку лучей",
-   "url": "https://www.goha.ru/fallout-4-stremitelno-uluchshaetsya-moddery-vdvoe-uluchshili-proizvoditelnost-podtyanuli-osveshhenie-i-dobavili-trassirovku-luchej-doKrEb",
-   "source": "GoHa",
-   "time": 1798378866,
-   "image": "https://images.goha.ru/E:Mn/tR/RcdVP83GZU.jpg",
-   "text": "Спустя всего несколько дней после завершения декомпиляции Fallout 4 (2015) в сети уже появился ранний проект Fallout 4 RT от моддера theSchizz92. Читать дальше →"
-  },
-  {
    "title": "Геймер-ветеран уговорил своего друга впервые запустить Fallout 4 – пришлось уточнять, что в игре нет гигантских пауков, зато водятся \"котики Пустошей\" в виде радтараканов",
    "url": "https://shazoo.ru/2026/12/27/196194/geimer-veteran-ugovoril-svoego-druga-vpervye-zapustit-fallout-4-prislos-utocniat-cto-v-igre-net-gigantskix-paukov-zato-vodiatsia-kotiki-pustosei-v-vide-radtarakanov",
    "source": "Shazoo",
    "time": 1798378200,
    "image": "https://cdn.shazoo.ru/896459_vHudSbG_84896-1718938946.jpg",
    "text": "Опытный игрок в постапокалиптические RPG давно не замечает, насколько дико выглядит мир Пустоши. Мутанты, радиация и гигантские насекомые для ветерана просто пейзаж. Новичку же…"
-  },
-  {
-   "title": "Из единственной нормальной части S.T.A.L.K.E.R. хотят сделать конфетку — моддеры внедряют в игру трассировку путей и не только",
-   "url": "https://www.goha.ru/iz-edinstvennoj-normalnoj-chasti-stalker-hotyat-sdelat-konfetku-moddery-vnedryayut-v-igru-trassirovku-putej-i-ne-tolko-dpP5EN",
-   "source": "GoHa",
-   "time": 1798376409,
-   "image": "https://images.goha.ru/E:CM/9p/38B7SHVYHk.jpg",
-   "text": "У оригинальной S.T.A.L.K.E.R.: Shadow of Chernobyl теперь есть возможность обзавестись полноценной трассировкой путей для всего освещения и отражений, а также отдельным эффектом…"
   },
   {
    "title": "Моддеры добавили в неофициальный ПК-порт GTA 6 полноценную трассировку путей, но требования у неё запредельные",
@@ -1066,14 +1130,6 @@
    "text": "Джоан Роулинг ответила фанатам, которые считают каст Паапы Эссьеду на роль Северуса Снейпа неудачным. «Если вы посмотрите сериал, то увидите, насколько идеально он воплощает образ…"
   },
   {
-   "title": "Новая киберстратегия Пентагона подразумевает привлечение частных компаний для ведения кибервойны – чиновники уверяют, что это не похоже на \"каперские патенты\"",
-   "url": "https://shazoo.ru/2026/12/27/196229/novaia-kiberstrategiia-pentagona-podrazumevaet-privlecenie-castnyx-kompanii-dlia-vedeniia-kibervoiny-cinovniki-uveriaiut-cto-eto-ne-poxoze-na-kaperskie-patenty",
-   "source": "Shazoo",
-   "time": 1798363800,
-   "image": "https://cdn.shazoo.ru/896597_FzyoQ6f_18biz-anthropic-pentagon-01-gwht-superjumbo.jpg",
-   "text": "Пентагон опубликовал рассекреченную версию своей киберстратегии на 2026 год, которая фактически представляет собой план действий на ближайшие годы. Предыдущая стратегия была…"
-  },
-  {
    "title": "Глава разработки Dave the Diver гордится тем, что GTA 6 сделали без ИИ",
    "url": "https://www.igromania.ru/news/171013/glava-razrabotki-dave-the-diver-gorditsya-tem-chto-gta-6-sdelali-bez-ii/",
    "source": "Игромания",
@@ -1082,28 +1138,12 @@
    "text": "Создатель Dave the Diver горд тем, что Grand Theft Auto VI сделали без генеративного ИИ. И сильно уважает за это разработчиков из Rockstar. «Создавать игры становится всё проще…"
   },
   {
-   "title": "Фанат Hearts of Iron 4 выяснил, что иконка доктрины массированного штурма срисована со снимка из Сталинграда 1943 года",
-   "url": "https://shazoo.ru/2026/12/27/196198/fanat-hearts-of-iron-4-vyiasnil-cto-ikonka-doktriny-massirovannogo-sturma-srisovana-so-snimka-iz-stalingrada-1943-goda",
-   "source": "Shazoo",
-   "time": 1798362000,
-   "image": "https://cdn.shazoo.ru/896467_qevdBZV_2.jpg",
-   "text": "Маленькие картинки в интерфейсе стратегий обычно никто не разглядывает. Это пиктограммы, на которые кликают сотни раз за партию и тут же забывают. Но иногда за значком размером с…"
-  },
-  {
    "title": "Jak X: Combat Racing авторов The Last of Us неофициально портировали на PC",
    "url": "https://www.igromania.ru/news/171012/jak-x-combat-racing-avtorov-the-last-of-us-neofitsialno-portirovali-na-pc/",
    "source": "Игромания",
    "time": 1798360316,
    "image": "https://newcdn.igromania.ru//r/9c30ae565dc1a29fbfbbb9be4c9d3941/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/27/9df673c1-227a-41fd-872b-fec37d7a0f9b.jpg",
    "text": "Фанаты создали PC‑порт гонок Jak X: Combat Racing. Программисты отметили, что не использовали ИИ."
-  },
-  {
-   "title": "Режиссеры новых \"Мстителей\" рассказали, над чем работал Доктор Дум до гибели семьи",
-   "url": "https://shazoo.ru/2026/12/27/196202/rezissery-novyx-mstitelei-rasskazali-nad-cem-rabotal-doktor-dum-do-gibeli-semi",
-   "source": "Shazoo",
-   "time": 1798360200,
-   "image": "https://cdn.shazoo.ru/896641_HUB714v_avengers-doomsday.jpg",
-   "text": "Джо и Энтони Руссо рассказали, какой эксперимент проводил Доктор Дум в фильме \"Мстители: Судный день\". Виктор фон Дум пытался создать источник чистой возобновляемой энергии, но в…"
   },
   {
    "title": "PS6 может стоить сильно дешевле ожиданий, заявил аналитик",
@@ -1160,46 +1200,6 @@
    "time": 1798318740,
    "image": "https://gamemag.ru/images/cache/News/News202706/8cdb88315c-1_450x350.webp",
    "text": "Аналитик Omdia считает, что Sony может пойти на существенное субсидирование PlayStation 6 ради привлечения наиболее активных игроков."
-  },
-  {
-   "title": "Продажи Steam Deck обвалились на 76% в 2026 году — Boiling Steam",
-   "url": "https://gamemag.ru/news/202705/steam-deck-sales-plummeted-76-percent-in-2026",
-   "source": "GameMag",
-   "time": 1798318680,
-   "image": "https://gamemag.ru/images/cache/News/News202705/5062cfea2a-1_450x350.webp",
-   "text": "По оценкам Boiling Steam, в 2026 году Valve продала всего 270 тысяч портативных ПК Steam Deck — на 76% меньше, чем в 2025 году."
-  },
-  {
-   "title": "Владельцы PlayStation 5 и Xbox Series X|S не спешат с прохождением Grand Theft Auto VI",
-   "url": "https://gamemag.ru/news/202702/only-11-8-percent-gta-vi-players-completed-story-on-ps5",
-   "source": "GameMag",
-   "time": 1798318200,
-   "image": "https://gamemag.ru/images/cache/News/News202702/a608646a83-1_450x350.webp",
-   "text": "Спустя пять недель после рекордного запуска Grand Theft Auto VI до финала криминального боевика Rockstar Games добралась лишь небольшая часть аудитории."
-  },
-  {
-   "title": "Создатель Devil May Cry 5 и Dragon's Dogma 2 хочет представить свою новую игру в 2027 году",
-   "url": "https://gamemag.ru/news/202698/hideaki-itsuno-hopes-to-reveal-new-game-in-2027",
-   "source": "GameMag",
-   "time": 1798314000,
-   "image": "https://gamemag.ru/images/cache/News/News202698/d0fc290e4c-1_450x350.webp",
-   "text": "Ветеран Capcom Хидэаки Ицуно рассчитывает представить свою новую игру в 2027 году. Разработка продвигается успешно."
-  },
-  {
-   "title": "Jurassic Park: Survival вызовет восторг у поклонников «Парка юрского периода» — Saber Interactive",
-   "url": "https://gamemag.ru/news/202703/jurassic-park-survival-must-blow-fans-away-saber-interactive",
-   "source": "GameMag",
-   "time": 1798313700,
-   "image": "https://gamemag.ru/images/cache/News/News202703/c265541797-3_450x350.webp",
-   "text": "Глава Saber Interactive Мэтт Карч объяснил, почему разработка Jurassic Park: Survival затянулась, и рассказал о состоянии игры."
-  },
-  {
-   "title": "Создатель Persona 5 и Metaphor: ReFantazio Кацура Хасино работает над ролевой игрой нового поколения — «JRPG 3.0»",
-   "url": "https://gamemag.ru/news/202700/katsura-hashino-atlus-new-rpg-jrpg-3-0",
-   "source": "GameMag",
-   "time": 1798312860,
-   "image": "https://gamemag.ru/images/cache/News/News202700/9962eb5cf7-1_450x350.webp",
-   "text": "Японский геймдизайнер Кацура Хасино возглавил разработку новой ролевой игры, с которой надеется вывести жанр на следующий этап."
   }
  ]
 }
