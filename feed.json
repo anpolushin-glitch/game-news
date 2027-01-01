@@ -1,13 +1,581 @@
 {
- "updated": 1798796379,
+ "updated": 1798826320,
  "items": [
   {
-   "title": "Heroes2 3D переводит Heroes of Might and Magic II в полноценное 3D с трассировкой лучей",
-   "url": "https://www.goha.ru/heroes2-3d-perevodit-heroes-of-might-and-magic-ii-v-polnocennoe-3d-s-trassirovkoj-luchej-xRryYB",
+   "title": "Дефицит памяти заставил южнокорейцев красть RAM, SSD и видеокарты у работодателей",
+   "url": "https://shazoo.ru/2027/01/01/196457/deficit-pamiati-zastavil-iuznokoreicev-krast-ram-ssd-i-videokarty-u-rabotodatelei",
+   "source": "Shazoo",
+   "time": 1798824600,
+   "image": "https://cdn.shazoo.ru/897109_CjxCT9B_cards.jpg",
+   "text": "Рост цен на ПК-комплектующие, вызванный нехваткой памяти из-за ИИ, оживил рынок б/у железа. Однако не все его участники готовы действовать законно, если появляется шанс заработать…"
+  },
+  {
+   "title": "Игроки Assassin’s Creed Black Flag Resynced погладили 15 миллионов котиков и потопили 381 миллион кораблей",
+   "url": "https://www.goha.ru/igroki-assassins-creed-black-flag-resynced-pogladili-15-millionov-kotikov-i-potopili-381-million-korablej-l6VWep",
    "source": "GoHa",
-   "time": 1798796006,
-   "image": "https://images.goha.ru/E:NX/Nu/I4aSB0IyzZ.jpg",
-   "text": "Фанатский мод Heroes2 3D добавляет в классическую Heroes of Might and Magic II (1996 год) полноценный трехмерный рендерер на базе бесплатного движка fheroes2. Читать дальше →"
+   "time": 1798822800,
+   "image": "https://images.goha.ru/E:NU/tq/DozF4aa2La.jpg",
+   "text": "Ubisoft подвела статистические итоги 2026 года для Assassin’s Creed Black Flag Resynced, показав главные достижения сообщества с момента релиза.Читать дальше →"
+  },
+  {
+   "title": "Бывший глава PlayStation назвал Expedition 33 образцом игры с умеренным бюджетом",
+   "url": "https://shazoo.ru/2027/01/01/196416/byvsii-glava-playstation-nazval-expedition-33-obrazcom-igry-s-umerennym-biudzetom",
+   "source": "Shazoo",
+   "time": 1798822800,
+   "image": "https://cdn.shazoo.ru/897028_o1bYVJh_bez-nazvaniia.jpeg",
+   "text": "Шон Лейден, бывший председатель Sony Interactive Entertainment Worldwide Studios, высказался о дебютной игре Sandfall Clair Obscur: Expedition 33. Он считает, что тайтл…"
+  },
+  {
+   "title": "Фанатский мод Diablo II: Lord of Destruction – d2up получил 6 акт",
+   "url": "https://www.noob-club.ru/index.php?topic=113577.0",
+   "source": "Noob Club",
+   "time": 1798822704,
+   "image": "https://images.noob-club.ru/news/2027/01/615/jecm21oro1.jpg",
+   "text": "Фанатский мод d2up представляет из себя неофициальную ремастер-версию оригинальной Diablo II: Lord of Destruction в версии из обновления 1.14d с улучшенной графикой и небольшими…"
+  },
+  {
+   "title": "Улучшенные модели и эффекты в трейлере фанатского ремастера Red Alert 2: Chronostorm",
+   "url": "https://shazoo.ru/2027/01/01/196456/ulucsennye-modeli-i-effekty-v-treilere-fanatskogo-remastera-red-alert-2-chronostorm",
+   "source": "Shazoo",
+   "time": 1798821000,
+   "image": "https://cdn.shazoo.ru/897108_u0G4QWt_red.jpg",
+   "text": "Red Alert 2 через четверть века после релиза получила то, чего так и не дождалась от EA, – ремастер, пусть и фанатский. Мод Chronostorm собрали двое давних поклонников стратегий,…"
+  },
+  {
+   "title": "Mad World: Age of Darkness после перезапуска станет платной и откажется от продажи игровых преимуществ",
+   "url": "https://www.goha.ru/mad-world-age-of-darkness-posle-perezapuska-stanet-platnoj-i-otkazhetsya-ot-prodazhi-igrovyh-preimushhestv-l6VWjp",
+   "source": "GoHa",
+   "time": 1798820100,
+   "image": "https://images.goha.ru/E:CL/ot/zcNjVag7hE.jpg",
+   "text": "LightningGames рассчитывает бороться с ботами и продавать косметику, но пока не знает, окупятся ли серверы и дальнейшие обновления.Читать дальше →"
+  },
+  {
+   "title": "UNFIT вышла в Steam: онлайн превысил 5500 человек за несколько часов",
+   "url": "https://www.goha.ru/unfit-vyshla-v-steam-onlajn-prevysil-5500-chelovek-za-neskolko-chasov-dJ0pGN",
+   "source": "GoHa",
+   "time": 1798819920,
+   "image": "https://images.goha.ru/E:CA/II/taujkF7Rao.jpg",
+   "text": "Игрокам предстоит выживать на фабрике, набирать очки в испытаниях и сражаться за победу в финальной дуэли.Читать дальше →"
+  },
+  {
+   "title": "Фанаты представили ремастер Diablo I – «Brutal Diablo»",
+   "url": "https://www.noob-club.ru/index.php?topic=113576.0",
+   "source": "Noob Club",
+   "time": 1798819727,
+   "image": "https://images.noob-club.ru/news/2027/01/615/tqja2n8joi.jpg",
+   "text": "31 декабря вселенная Diablo отметила свой юбилей: первая часть серии вышла в далеком 1996 году. Хотя многие того ждут, Blizzard пока не порадовала сообщество игры официальной…"
+  },
+  {
+   "title": "Главные релизы для Nintendo Switch 2 в 2027 году: от The Duskbloods до Metroid Ravenous",
+   "url": "https://www.goha.ru/glavnye-relizy-dlya-nintendo-switch-2-v-2027-godu-ot-the-duskbloods-do-metroid-ravenous-dyYJXk",
+   "source": "GoHa",
+   "time": 1798819200,
+   "image": "https://images.goha.ru/E:BB/jW/zmdmA2TRo2.jpg",
+   "text": "Nintendo Switch 2 уже полтора года на рынке, и 2027 год обещает стать для консоли насыщенным на крупные премьеры.Читать дальше →"
+  },
+  {
+   "title": "Создатель The Binding of Isaac хочет сделать новый платформер, но не Super Meat Boy 2",
+   "url": "https://shazoo.ru/2027/01/01/196444/sozdatel-super-meat-boy-xocet-sdelat-novyi-platformer-no-ne-sikvel",
+   "source": "Shazoo",
+   "time": 1798819200,
+   "image": "https://cdn.shazoo.ru/897090_QovkiPw_imagessteamusercontent.jpg",
+   "text": "Геймдизайнер The Binding of Isaac и Super Meat Boy Эдмунд Макмиллен провёл короткую сессию вопросов и ответов в соцсетях, где прокомментировал слухи о возможном возвращении к…"
+  },
+  {
+   "title": "It Takes Another Two: представлен тизер продолжения кооперативного приключения",
+   "url": "https://www.goha.ru/it-takes-another-two-predstavlen-tizer-prodolzheniya-kooperativnogo-priklyucheniya-dDm9RB",
+   "source": "GoHa",
+   "time": 1798818310,
+   "image": "https://images.goha.ru/E:Nj/FW/NHXGYpIhlx.jpg",
+   "text": "Новую игру Hazelight выпустит Electronic Arts. В тизере показали кукольных персонажей и серого слона в короне.Читать дальше →"
+  },
+  {
+   "title": "Чип PlayStation 6 мог дойти до ревизии B0 – в драйверах AMD нашли следы новой консоли Sony",
+   "url": "https://shazoo.ru/2027/01/01/196452/cip-playstation-6-mog-doiti-do-revizii-b0-v-draiverax-amd-nasli-sledy-novoi-konsoli-sony",
+   "source": "Shazoo",
+   "time": 1798817400,
+   "image": "https://cdn.shazoo.ru/897154_alW2PyY_ps6.jpg",
+   "text": "AMD, похоже, случайно подсказала, на какой стадии находится разработка чипа PlayStation 6. 29 декабря 2026 года пользователь форума AnandTech под ником SixPie обнаружил в…"
+  },
+  {
+   "title": "Первые четыре минуты аниме «ЛОНА» про будущее, восстание мертвецов, мозги, нейроны и память",
+   "url": "https://www.goha.ru/pervye-chetyre-minuty-anime-lona-pro-budushhee-vosstanie-mertvecov-mozgi-nejrony-i-pamyat-xLopzN",
+   "source": "GoHa",
+   "time": 1798816020,
+   "image": "https://images.goha.ru/E:BQ/57/NawXi7n97g.jpg",
+   "text": "До весеннего сезона еще далеко, но Wit Studio решила показать, с чего начнется аниме «ЛОНА», и залила первые четыре минуты на YouTube. Оригинальный сюжет перенесет зрителей в…"
+  },
+  {
+   "title": "Bloodborne на ПК запустили с частотой 467 FPS без генерации кадров",
+   "url": "https://www.goha.ru/bloodborne-na-pk-zapustili-s-chastotoj-467-fps-bez-generacii-kadrov-4VepOn",
+   "source": "GoHa",
+   "time": 1798815877,
+   "image": "https://images.goha.ru/E:N2/Dr/uxIy2nHng9.jpg",
+   "text": "Обновление также исправляет ошибки при высокой частоте кадров, улучшает стабильность сетевой игры и добавляет свободную камеру.Читать дальше →"
+  },
+  {
+   "title": "Фанаты Bethesda гадают, с кем The Elder Scrolls 6 придётся сразиться за титул \"Игры года\" – с The Witcher 4, Divinity или даже Cyberpunk 2",
+   "url": "https://shazoo.ru/2027/01/01/196437/fanaty-bethesda-gadaiut-s-kem-the-elder-scrolls-6-pridetsia-srazitsia-za-titul-igry-goda-s-the-witcher-4-divinity-ili-daze-cyberpunk-2",
+   "source": "Shazoo",
+   "time": 1798815600,
+   "image": "https://cdn.shazoo.ru/897081_ZPdNN1O_fl2i6yfkg8i1-1536x960.jpg",
+   "text": "Ожидание долгожданной игры со временем превращается в отдельный жанр развлечений со своими теориями, гаданиями на датах и тотализаторами. Но с The Elder Scrolls 6 ситуация дошла…"
+  },
+  {
+   "title": "Разработчик Project Zomboid не злится на 30% комиссии Steam – Valve спасла студию от счетов за серверы",
+   "url": "https://shazoo.ru/2027/01/01/196446/razrabotcik-project-zomboid-ne-zlitsia-na-30-komissii-steam-valve-spasla-studiiu-ot-scetov-za-servery",
+   "source": "Shazoo",
+   "time": 1798813800,
+   "image": "https://cdn.shazoo.ru/897092_s9xYDni_imagessteamusercontent-1.jpg",
+   "text": "Споры вокруг 30%-й комиссии Steam не утихают годами, но у создателей Project Zomboid к Valve вопросов нет. В интервью сооснователь студии The Indie Stone и геймдиректор игры Энди…"
+  },
+  {
+   "title": "Обвал на рынке Хуацянбэй в Шэньчжэне: модули DDR4 резко упали в цене",
+   "url": "https://www.goha.ru/obval-na-rynke-huacyanbej-v-shenchzhene-moduli-ddr4-rezko-upali-v-cene-dZ1pKX",
+   "source": "GoHa",
+   "time": 1798812525,
+   "image": "https://images.goha.ru/E:Be/nu/D1FnAC9IiO.jpg",
+   "text": "На торговой площадке Хуацянбэй (Huaqiangbei) в китайском Шэньчжэне зафиксировано резкое падение цен на оперативную память DDR4. Читать дальше →"
+  },
+  {
+   "title": "Почему раньше до этого не додумались? Рендер Tamnora для Blender ускоряет трассировку лучей в десятки раз за счет принципов обсчета для игр",
+   "url": "https://www.goha.ru/pochemu-ranshe-do-etogo-ne-dodumalis-render-tamnora-dlya-blender-uskoryaet-trassirovku-luchej-v-desyatki-raz-za-schet-principov-obscheta-dlya-igr-d72neQ",
+   "source": "GoHa",
+   "time": 1798812000,
+   "image": "https://images.goha.ru/E:N1/wP/TZUrEFkFqH.jpg",
+   "text": "В мире 3D-графики появился любопытный открытый проект Tambora (лицензия GNU GPL 3.0), созданный разработчиком под ником ZDisket. Читать дальше →"
+  },
+  {
+   "title": "В списке самых прибыльных игр 2026 года Steam всего две полноценных одиночных игры",
+   "url": "https://shazoo.ru/2027/01/01/196414/v-spiske-samyx-pribylnyx-igr-2026-goda-steam-vsego-dve-polnocennyx-odinocnyx-igry",
+   "source": "Shazoo",
+   "time": 1798812000,
+   "image": "https://cdn.shazoo.ru/897024_tYQZDYN_grace.jpg",
+   "text": "Valve опубликовала список самых прибыльных игр 2026 года в Steam, составленный по объёму выручки. Окончательные данные появятся только 1 января, но часть результатов уже заметна.…"
+  },
+  {
+   "title": "World of Warcraft в 2027 году: патч 12.2 Eclipse, анонс The Last Titan и планы для Forever",
+   "url": "https://www.goha.ru/world-of-warcraft-v-2027-godu-patch-122-eclipse-anons-the-last-titan-i-plany-dlya-forever-4808KY",
+   "source": "GoHa",
+   "time": 1798811541,
+   "image": "https://images.goha.ru/E:N2/AH/qsO2h5H4sr.jpg",
+   "text": "После насыщенного 2026 года Blizzard откажется от BlizzCon 2027, но оставит плотный график для World of Warcraft. Читать дальше →"
+  },
+  {
+   "title": "Злодей Бонда, Черная Пантера и герои Call of Duty – кого будут кастить в 2027 году",
+   "url": "https://shazoo.ru/2027/01/01/196449/zlodei-bonda-cernaia-pantera-i-geroi-call-of-duty-kogo-budut-kastit-v-2027-godu",
+   "source": "Shazoo",
+   "time": 1798810200,
+   "image": "https://cdn.shazoo.ru/897139_B55mT3G_123.jpg",
+   "text": "В 2027 году студиям предстоит закрыть множество ключевых ролей. Variety составила свой рейтинг, и в нём есть действительно несколько важных для студий решений. Если у вас есть…"
+  },
+  {
+   "title": "Nintendo Switch 2 разогнали, и теперь консоль «вывозит» GTA IV в 1440p и Demon's Souls в 1080p при 60 кадрах в секунду",
+   "url": "https://www.goha.ru/nintendo-switch-2-razognali-i-teper-konsol-vyvozit-gta-iv-v-1440p-i-demons-souls-v-1080p-pri-60-kadrah-v-sekundu-ln7Y9g",
+   "source": "GoHa",
+   "time": 1798809826,
+   "image": "https://images.goha.ru/E:Cd/5B/ovpgnwEsMt.jpg",
+   "text": "Homebrew-сцена вокруг Nintendo Switch 2 продолжает быстро набирать обороты. Читать дальше →"
+  },
+  {
+   "title": "Есть вероятность, что среди AMD RX 10000 будут монстры — в драйвере нашли намек на чип с 192 вычислительными блоками",
+   "url": "https://www.goha.ru/est-veroyatnost-chto-sredi-amd-rx-10000-budut-monstry-v-drajvere-nashli-namek-na-chip-s-192-vychislitelnymi-blokami-lWowpk",
+   "source": "GoHa",
+   "time": 1798809512,
+   "image": "https://images.goha.ru/E:Mq/Bm/YLBCNz0Jos.jpg",
+   "text": "Энтузиаст и инсайдер Tomasz Gawroński покопался в свежем публичном драйвере AMD Adrenalin 26.12.1 и библиотеке Platform Abstraction Library, обнаружив любопытные подробности о…"
+  },
+  {
+   "title": "Street Fighter отметит 40-летие почти двадцатимесячным празднованием",
+   "url": "https://www.goha.ru/street-fighter-otmetit-40-letie-pochti-dvadcatimesyachnym-prazdnovaniem-dvLVay",
+   "source": "GoHa",
+   "time": 1798809187,
+   "image": "https://images.goha.ru/E:Nl/zg/J1YjYHZKC4.jpg",
+   "text": "Легендарная серия Street Fighter готовится к масштабному юбилею. Capcom решила не ограничиваться одним праздничным мероприятием: торжества в честь 40-летия франшизы растянутся с 1…"
+  },
+  {
+   "title": "GameSir представила контроллер Project Tarantula 2 с мини-экранами вместо привычных обозначений кнопок",
+   "url": "https://www.goha.ru/gamesir-predstavila-kontroller-project-tarantula-2-s-mini-ekranami-vmesto-privychnyh-oboznachenij-knopok-lMo3Bo",
+   "source": "GoHa",
+   "time": 1798808833,
+   "image": "https://images.goha.ru/E:Nj/7q/0eyBzp5yH4.jpg",
+   "text": "Компания GameSir показала необычный игровой контроллер Project Tarantula 2, главной особенностью которого стали цветные дисплеи прямо под кнопками ABXY. Владельцы смогут…"
+  },
+  {
+   "title": "Главные игры января 2027. Проекты, которые нельзя пропустить",
+   "url": "https://coop-land.ru/helpguides/top/37610-glavnye-igry-yanvarya-2027-proekty-kotorye-nelzya-propustit.html",
+   "source": "Coop-Land",
+   "time": 1798808790,
+   "image": "https://coop-land.ru/uploads/posts/2026-12/1798530272_m.jpg",
+   "text": "Январь традиционно считается относительно спокойным месяцем для игровой индустрии, однако начало 2027 года обещает несколько интересных премьер."
+  },
+  {
+   "title": "Кооперативный экстракшен Gravebound добрался до полноценного релиза",
+   "url": "https://www.goha.ru/kooperativnyj-ekstrakshen-gravebound-dobralsya-do-polnocennogo-reliza-lb2V8Y",
+   "source": "GoHa",
+   "time": 1798808549,
+   "image": "https://images.goha.ru/E:Ca/OV/tAoPGWsJ8r.jpg",
+   "text": "Постапокалиптическая охота за добычей вышла на новый этап: Gravebound официально покинула ранний доступ и добралась до версии 1.0. Разработчики поблагодарили игроков за помощь в…"
+  },
+  {
+   "title": "Генератор кадров AMD FMF прокачали под Linux — моддеры добавили технологии мультигенерацию кадров",
+   "url": "https://www.goha.ru/generator-kadrov-amd-fmf-prokachali-pod-linux-moddery-dobavili-tehnologii-multigeneraciyu-kadrov-xkJAqN",
+   "source": "GoHa",
+   "time": 1798808400,
+   "image": "https://images.goha.ru/E:BE/bJ/3cbZKrbOqc.jpg",
+   "text": "Разработчик открытого проекта AFMF-Linux выпустил обновление 2.1.0, которое выводит неофициальный генератор кадров под Linux на новый уровень. Читать дальше →"
+  },
+  {
+   "title": "Геймеры считают, что на Steam Awards голосовать нужно только за купленные игры",
+   "url": "https://shazoo.ru/2027/01/01/196412/geimery-scitaiut-cto-na-steam-awards-golosovat-nuzno-tolko-za-kuplennye-igry",
+   "source": "Shazoo",
+   "time": 1798808400,
+   "image": "https://cdn.shazoo.ru/897020_WTDzMeE_maelle.jpg",
+   "text": "Голосование Steam Awards 2026 ещё не закончилось, а среди игроков уже предлагают пускать к урне только тех, у кого номинированная игра лежит в библиотеке Steam. Логика на первый…"
+  },
+  {
+   "title": "Показ третьего сезона «Mushoku Tensei: Реинкарнация безработного» возобновится в июле 2027 года",
+   "url": "https://www.goha.ru/pokaz-tretego-sezona-mushoku-tensei-reinkarnaciya-bezrabotnogo-vozobnovitsya-v-iyule-2027-goda-deoJDn",
+   "source": "GoHa",
+   "time": 1798808241,
+   "image": "https://images.goha.ru/E:Ca/Gu/ttqH0LoKsB.jpg",
+   "text": "Studio Bind уточнила премьерное окно новых эпизодов аниме «Mushoku Tensei: Реинкарнация безработного»: продолжение третьего сезона фанаты увидят в июле 2027 года, в том числе и в…"
+  },
+  {
+   "title": "Разработчики Marbles on Stream не собираются отказываться от ИИ из-за бойкота стримеров",
+   "url": "https://www.goha.ru/razrabotchiki-marbles-on-stream-ne-sobirayutsya-otkazyvatsya-ot-ii-iz-za-bojkota-strimerov-dN0pGq",
+   "source": "GoHa",
+   "time": 1798808090,
+   "image": "https://images.goha.ru/E:Nl/sk/X3M9c8HFC1.jpg",
+   "text": "Популярность Marbles on Stream во многом держится на Twitch, но теперь игра рискует потерять именно ту аудиторию, которая помогла ей стать известной. Стримеры начали отказываться…"
+  },
+  {
+   "title": "Кристофер Нолан, создатели «Южного парка» и другие представители Голливуда рассказали, как ИИ меняет кино",
+   "url": "https://www.goha.ru/kristofer-nolan-sozdateli-yuzhnogo-parka-i-drugie-predstaviteli-gollivuda-rasskazali-kak-ii-menyaet-kino-40L9Bw",
+   "source": "GoHa",
+   "time": 1798807804,
+   "image": "https://images.goha.ru/E:NG/Yr/pxx3Dp4JBg.jpg",
+   "text": "Искусственный интеллект постепенно проникает во все этапы кинопроизводства — от создания раскадровок и визуальных эффектов до написания сценариев и разработки концепций фильмов.…"
+  },
+  {
+   "title": "Фанаты объединили Elden Ring, Nightreign и Dark Souls III в огромном дополнении The Long Night",
+   "url": "https://shazoo.ru/2027/01/01/196441/fanaty-obieedinili-elden-ring-nightreign-i-dark-souls-iii-v-ogromnom-dopolnenii-the-long-night",
+   "source": "Shazoo",
+   "time": 1798806600,
+   "image": "https://cdn.shazoo.ru/897153_gkiwxzB_elden-ring.jpg",
+   "text": "29 декабря 2026 года в раннем доступе на ПК вышла Elden Ring: The Long Night, масштабная фанатская модификация, которая перерабатывает основную игру и добавляет новую кампанию.…"
+  },
+  {
+   "title": "Skyblivion — фанатский ремейк Oblivion﻿ на базе Skyrim — выйдет 20 марта 2027 года",
+   "url": "https://www.igromania.ru/news/171118/skyblivion-fanatskij-remejk-oblivion-na-baze-skyrim-vyijdet-20-marta-2027-goda/",
+   "source": "Игромания",
+   "time": 1798806480,
+   "image": "https://newcdn.igromania.ru//r/848ce4ae9ecf74dd11fbb0ec99b68df0/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/1/79ea0543-7e09-4bee-9b2b-ab54b17e396d.jpg",
+   "text": "Команда Skyblivion, фанатской модификации-ремейка The Elder Scrolls 4: Oblivion на базе The Elder Scrolls 5: Skyrim, назвали дату выхода проекта — 20 марта 2027 года."
+  },
+  {
+   "title": "Пользователи жалуются на деградацию GPT-6.3 Astra, Gemini Neon и Claude — некоторые тесты подтверждают падение качества",
+   "url": "https://www.goha.ru/polzovateli-zhaluyutsya-na-degradaciyu-gpt-63-astra-gemini-neon-i-claude-nekotorye-testy-podtverzhdayut-padenie-kachestva-dyYJak",
+   "source": "GoHa",
+   "time": 1798805443,
+   "image": "https://images.goha.ru/E:CA/IG/MAoVA1UbzA.jpg",
+   "text": "Новые ИИ-модели продолжают устанавливать рекорды в синтетических тестах, но часть пользователей утверждает, что в повседневной работе нейросети становятся заметно хуже. Жалобы…"
+  },
+  {
+   "title": "В США могут обязать пользователей подтверждать личность перед скачиванием некоторых ИИ-моделей",
+   "url": "https://www.goha.ru/v-ssha-mogut-obyazat-polzovatelej-podtverzhdat-lichnost-pered-skachivaniem-nekotoryh-ii-modelej-430r5G",
+   "source": "GoHa",
+   "time": 1798805220,
+   "image": "https://images.goha.ru/E:BQ/82/vLctV4KrGt.jpg",
+   "text": "В американском Конгрессе появился законопроект TRACE Act, который может изменить правила распространения открытых моделей искусственного интеллекта. Если инициативу примут,…"
+  },
+  {
+   "title": "Игрокам The First Descendant раздадут более 20 миллионов золота в честь Нового года",
+   "url": "https://www.goha.ru/igrokam-the-first-descendant-razdadut-bolee-20-millionov-zolota-v-chest-novogo-goda-d72naQ",
+   "source": "GoHa",
+   "time": 1798804965,
+   "image": "https://images.goha.ru/E:DK/2r/ZPFobAL65c.jpg",
+   "text": "Разработчики The First Descendant поздравили игроков с окончанием 2026 года и подготовили праздничный подарок. Каждый потомок, который заглянет в игру во время акции, сможет…"
+  },
+  {
+   "title": "Неофициальный ПК-порт The Order: 1886 получил трассировку лучей, DLSS 5 и генерацию кадров до 4х",
+   "url": "https://www.goha.ru/neoficialnyj-pk-port-the-order-1886-poluchil-trassirovku-luchej-dlss-5-i-generaciyu-kadrov-do-4h-dm7Bg5",
+   "source": "GoHa",
+   "time": 1798804800,
+   "image": "https://images.goha.ru/E:Co/c0/jHs8QmJ4hY.jpg",
+   "text": "Разработчик под ником Seecto выпустил The Order 1886 RTX Enhanced — новый форк неофициального нативного ПК-порта эксклюзива PlayStation 4. Читать дальше →"
+  },
+  {
+   "title": "Lucasfilm может возродить фильм \"Лэндо\" с Дональдом Гловером спустя шесть лет",
+   "url": "https://shazoo.ru/2027/01/01/196423/lucasfilm-mozet-vozrodit-film-lendo-s-donaldom-gloverom-spustia-sest-let",
+   "source": "Shazoo",
+   "time": 1798804800,
+   "image": "https://cdn.shazoo.ru/897068_9ADZD0y_123.jpg",
+   "text": "Lucasfilm, по данным инсайдера Дэниела Рихтмана, снова возвращается к фильму \"Лэндо\" (Lando) по \"Звёздным войнам\" с Дональдом Гловером. Историю анонсировали, переписывали и…"
+  },
+  {
+   "title": "Игроки MMORPG Shroud of the Avatar получили бесплатный слот персонажа и новые пиратские приключения",
+   "url": "https://www.goha.ru/igroki-mmorpg-shroud-of-the-avatar-poluchili-besplatnyj-slot-personazha-i-novye-piratskie-priklyucheniya-xkJALN",
+   "source": "GoHa",
+   "time": 1798804671,
+   "image": "https://images.goha.ru/E:Cr/Jw/C8zbXgyF97.jpg",
+   "text": "В Shroud of the Avatar: Forsaken Virtues вышло обновление, которое принесло игрокам немало подарков и несколько заметных изменений. Все аккаунты получили дополнительный слот…"
+  },
+  {
+   "title": "Экспериментальный компилятор gpucc ускорил сборку Linux в 49 раз благодаря видеокарте",
+   "url": "https://www.goha.ru/eksperimentalnyj-kompilyator-gpucc-uskoril-sborku-linux-v-49-raz-blagodarya-videokarte-dm7Bz5",
+   "source": "GoHa",
+   "time": 1798803731,
+   "image": "https://images.goha.ru/E:Cd/5H/1oqcjgZNYf.jpg",
+   "text": "Разработчик Кристиан Клемон представил экспериментальный компилятор gpucc, который переносит большую часть процесса сборки программ с центрального процессора на видеокарту.Читать…"
+  },
+  {
+   "title": "Игроки MMORPG Albion Online получат ездового зверя «Рысь» за приглашение друзей",
+   "url": "https://www.goha.ru/igroki-mmorpg-albion-online-poluchat-ezdovogo-zverya-rys-za-priglashenie-druzej-4w3DQm",
+   "source": "GoHa",
+   "time": 1798803428,
+   "image": "https://images.goha.ru/E:Nl/pt/CdRrfvtXh0.jpg",
+   "text": "В Albion Online стартовал новый реферальный сезон, главным призом которого стала оболочка «Рысь» для Быстрокогтя. Заодно разработчики подготовили дополнительные награды для тех,…"
+  },
+  {
+   "title": "Rockstar незаметно усложнила отношения Джейсона и Люсии в GTA 6, утверждает датамайнер",
+   "url": "https://shazoo.ru/2027/01/01/196440/rockstar-nezametno-usloznila-otnoseniia-dzeisona-i-liusii-v-gta-6-utverzdaet-datamainer",
+   "source": "Shazoo",
+   "time": 1798803000,
+   "image": "https://cdn.shazoo.ru/897152_95ILB9k_gta-6.jpg",
+   "text": "Rockstar Games изменила систему отношений в GTA 6 без предупреждения, и поддерживать крепкую связь между Джейсоном и Люсией стало труднее. Об этом заявил известный в сообществе…"
+  },
+  {
+   "title": "Forza Horizon 6 получила свой Marathon и внедорожный Subaru Outback Wilderness",
+   "url": "https://www.goha.ru/forza-horizon-6-poluchila-svoj-marathon-i-vnedorozhnyj-subaru-outback-wilderness-lEDBZJ",
+   "source": "GoHa",
+   "time": 1798802739,
+   "image": "https://images.goha.ru/E:Mn/UO/hqRCjc8Ixg.jpg",
+   "text": "Разработчики Forza Horizon 6 начали новый год с пополнения автомобильного парка и свежих развлечений на острове Legend Island. Игрокам стала доступна Subaru Outback Wilderness…"
+  },
+  {
+   "title": "Магия любви: рейтинг Love and Deepspace сильно вырос всего за одну новогоднюю ночь",
+   "url": "https://www.goha.ru/magiya-lyubvi-rejting-love-and-deepspace-silno-vyros-vsego-za-odnu-novogodnyuyu-noch-xgoXVV",
+   "source": "GoHa",
+   "time": 1798802114,
+   "image": "https://images.goha.ru/E:Mn/Ya/4tXLPw84bl.jpg",
+   "text": "После бурного лета 2026 года рейтинг Love and Deepspace в китайском сегменте Google Play внезапно поднялся до 4,0 (а местами, по словам игроков, доходил до 4,3), хотя полгода…"
+  },
+  {
+   "title": "Война доберется до Euro Truck Simulator 2 в 2027 году, но пока лишь в виде баз",
+   "url": "https://www.goha.ru/vojna-doberetsya-do-euro-truck-simulator-2-v-2027-godu-no-poka-lish-v-vide-baz-lKLpXe",
+   "source": "GoHa",
+   "time": 1798801501,
+   "image": "https://images.goha.ru/E:Bt/JO/RECHWJ211y.jpg",
+   "text": "Разработчики Euro Truck Simulator 2 продолжают показывать города, которые появятся в рамках масштабного обновления UK Rework. На этот раз SCS Software представила Портсмут —…"
+  },
+  {
+   "title": "Вечный ледник, рейд Surging Snow и спутники: что вышло в Sword of Justice 2.1.3",
+   "url": "https://www.goha.ru/vechnyj-lednik-rejd-surging-snow-i-sputniki-chto-vyshlo-v-sword-of-justice-213-xqZ29Q",
+   "source": "GoHa",
+   "time": 1798801266,
+   "image": "https://images.goha.ru/E:BB/tu/OARlFTnCMx.jpg",
+   "text": "Для MMORPG Sword of Justice вышло обновление 2.1.3, приуроченное к старту 1 января 2027 года второго сезона Mystech Marvels с обнулением рангов и боевого пропуска. Читать дальше →"
+  },
+  {
+   "title": "26-летняя видеокарта 3dfx Voodoo 5 запустила Painkiller на 44 FPS — помог новый кастомный драйвер ReinventFX",
+   "url": "https://www.goha.ru/26-letnyaya-videokarta-3dfx-voodoo-5-zapustila-painkiller-na-44-fps-pomog-novyj-kastomnyj-drajver-reinventfx-4w3DJm",
+   "source": "GoHa",
+   "time": 1798801200,
+   "image": "https://images.goha.ru/E:Be/l6/HsGnGM3sm6.jpg",
+   "text": "Двухчиповый ускоритель 3dfx Voodoo 5 5500, вышедший еще в 2000 году, неожиданно получил вторую жизнь. Читать дальше →"
+  },
+  {
+   "title": "После GTA 6 живой Лос-Сантос из GTA 5 внезапно превратился в город-призрак",
+   "url": "https://shazoo.ru/2027/01/01/196411/posle-gta-6-zivoi-los-santos-iz-gta-5-vnezapno-prevratilsia-v-gorod-prizrak",
+   "source": "Shazoo",
+   "time": 1798801200,
+   "image": "https://cdn.shazoo.ru/897019_Z5b14MJ_gta5.jpg",
+   "text": "Месяц в GTA 6 сыграл с Лос-Сантосом злую шутку. Игрок прошёл новую часть, закрыл побочные активности и ради ностальгии вернулся в GTA 5. Город, который ещё перед релизом казался…"
+  },
+  {
+   "title": "Hawthorn получит пролог в раннем доступе 21 января — разработчики готовят новые анонсы",
+   "url": "https://www.goha.ru/hawthorn-poluchit-prolog-v-rannem-dostupe-21-yanvarya-razrabotchiki-gotovyat-novye-anonsy-doKrG6",
+   "source": "GoHa",
+   "time": 1798801052,
+   "image": "https://images.goha.ru/E:Mb/qk/ura0Uu5Ama.jpg",
+   "text": "Создатели уютной приключенческой игры Hawthorn поздравили сообщество с наступающим Новым годом и поблагодарили игроков за поддержку. Небольшая независимая команда также напомнила…"
+  },
+  {
+   "title": "Древнейшая MMORPG Meridian 59 получила патч с переработкой Подземного озера и кучей правок",
+   "url": "https://www.goha.ru/drevnejshaya-mmorpg-meridian-59-poluchila-patch-s-pererabotkoj-podzemnogo-ozera-i-kuchej-pravok-dpP5Av",
+   "source": "GoHa",
+   "time": 1798801013,
+   "image": "https://images.goha.ru/E:N4/aF/4pvf4vkTad.jpg",
+   "text": "К смене 2026 и 2027 годов для Meridian 59 вышло обновление V1.8.0, которое добавило погодное разнообразие, переработало ряд зон и закрыло давние баги. Читать дальше →"
+  },
+  {
+   "title": "Южная Корея ужесточит контроль над зарубежными игровыми студиями: реформа локальных представителей заработает 21 апреля 2027 года",
+   "url": "https://www.goha.ru/yuzhnaya-koreya-uzhestochit-kontrol-nad-zarubezhnymi-igrovymi-studiyami-reforma-lokalnyh-predstavitelej-zarabotaet-21-aprelya-2027-goda-lOmpAE",
+   "source": "GoHa",
+   "time": 1798800758,
+   "image": "https://images.goha.ru/E:BE/fQ/Di02IcgyBr.jpg",
+   "text": "Министерство культуры, спорта и туризма Южной Кореи с 21 апреля 2027 года ужесточает требования к зарубежным игровым компаниям в рамках реформы института локальных…"
+  },
+  {
+   "title": "Lost Judgment взломали на ПК — хакер Natsue обошел защиту Denuvo в первый день 2027 года",
+   "url": "https://www.goha.ru/lost-judgment-vzlomali-na-pk-haker-natsue-oboshel-zashhitu-denuvo-v-pervyj-den-2027-goda-lPvy9P",
+   "source": "GoHa",
+   "time": 1798800482,
+   "image": "https://images.goha.ru/E:Mn/Rb/c1jEqOPu2s.jpg",
+   "text": "ПК-версию детективного экшена Lost Judgment от Ryu Ga Gotoku Studio и SEGA взломали — релиз стал одним из первых громких обходов Denuvo в 2027 году.Читать дальше →"
+  },
+  {
+   "title": "Мод Freedom Arrow для Broken Arrow открыл бета-тест с армией Китая и ботом DeepSeek",
+   "url": "https://www.goha.ru/mod-freedom-arrow-dlya-broken-arrow-otkryl-beta-test-s-armiej-kitaya-i-botom-deepseek-la5Zwp",
+   "source": "GoHa",
+   "time": 1798800403,
+   "image": "https://images.goha.ru/E:C7/Mw/lXrPMUDa3R.jpg",
+   "text": "Для Broken Arrow стартовала открытая бета мода Freedom Arrow, который опередил планы Steel Balalaika и Slitherine по вводу Китая (официальное дополнение ждут не раньше конца 2027…"
+  },
+  {
+   "title": "Порно-выживание Wild Life выйдет 8 февраля",
+   "url": "https://www.goha.ru/porno-vyzhivanie-wild-life-vyjdet-8-fevralya-ljjGJE",
+   "source": "GoHa",
+   "time": 1798800261,
+   "image": "https://images.goha.ru/E:NU/nU/ctZWji9XVn.jpg",
+   "text": "Команда Wild Life снова сдвинула дату выхода игры — релиз перенесли с 8 февраля на 19 апреля 2027 года.Читать дальше →"
+  },
+  {
+   "title": "Skyblivion выйдет 20 марта 2027 года — команда показала масштабный разбор ремейка Oblivion",
+   "url": "https://www.goha.ru/skyblivion-vyjdet-20-marta-2027-goda-komanda-pokazala-masshtabnyj-razbor-remejka-oblivion-dQYpBz",
+   "source": "GoHa",
+   "time": 1798799977,
+   "image": "https://images.goha.ru/E:DH/kV/doU6jLu5da.jpg",
+   "text": "Команда Skyblivion объявила дату релиза масштабного фанатского ремейка The Elder Scrolls IV: Oblivion на движке Skyrim — проект выйдет 20 марта 2027 года после более чем 13 лет…"
+  },
+  {
+   "title": "Gears of War: E-Day возглавила топ игр Xbox Game Pass за 2026 год по версии Pure Xbox",
+   "url": "https://www.goha.ru/gears-of-war-e-day-vozglavila-top-igr-xbox-game-pass-za-2026-god-po-versii-pure-xbox-d2yYrO",
+   "source": "GoHa",
+   "time": 1798799812,
+   "image": "https://images.goha.ru/E:MZ/KU/wNKsfc8Ibt.jpg",
+   "text": "Портал Pure Xbox подвел итоги читательского голосования за лучшие игры каталога Xbox Game Pass, вышедшие в 2026 году.Читать дальше →"
+  },
+  {
+   "title": "inFAMOUS и inFAMOUS 2 получили нативные ПК-порты с 4K, 240 FPS и DLSS",
+   "url": "https://www.goha.ru/infamous-i-infamous-2-poluchili-nativnye-pk-porty-s-4k-240-fps-i-dlss-l5Z2vq",
+   "source": "GoHa",
+   "time": 1798799693,
+   "image": "https://images.goha.ru/E:Be/rS/b0LWtCI6nY.jpg",
+   "text": "Пока Sony не торопится переносить классику PlayStation 3 на современные платформы, энтузиаст Sami Alenazi выпустил нативные ПК-версии inFAMOUS и inFAMOUS 2. Читать дальше →"
+  },
+  {
+   "title": "Исследование Steam: японские игроки пишут отзывы позже англоязычных и играют дольше",
+   "url": "https://www.goha.ru/issledovanie-steam-yaponskie-igroki-pishut-otzyvy-pozzhe-angloyazychnyh-i-igrayut-dolshe-lrVWBR",
+   "source": "GoHa",
+   "time": 1798799517,
+   "image": "https://images.goha.ru/E:BB/y6/RO3hKbv93a.jpg",
+   "text": "Новое исследование отзывов в Steam показало заметные различия между японской и англоязычной аудиторией. Читать дальше →"
+  },
+  {
+   "title": "Escape from Tarkov получила праздничные обновления, музыкальный ролик и рецепт оливье по-Норвински",
+   "url": "https://www.goha.ru/escape-from-tarkov-poluchila-prazdnichnye-obnovleniya-muzykalnyj-rolik-i-recept-olive-po-norvinski-dYzpPp",
+   "source": "GoHa",
+   "time": 1798799455,
+   "image": "https://images.goha.ru/E:NX/bp/33R4l146bW.jpg",
+   "text": "Авторы Escape from Tarkov из Battlestate Games подвели итоги 2026 года серией небольших обновлений и праздничных видео. Читать дальше →"
+  },
+  {
+   "title": "Актёр озвучки Hollow Knight: Silksong делает 3D-соулслайк, потому что в 2D уже не переплюнуть Team Cherry",
+   "url": "https://shazoo.ru/2027/01/01/196447/akter-ozvucki-hollow-knight-silksong-delaet-3d-soulslaik-potomu-cto-v-2d-uze-ne-perepliunut-team-cherry",
+   "source": "Shazoo",
+   "time": 1798799400,
+   "image": "https://cdn.shazoo.ru/897093_T8BH1lW_ss-2dfa6b6776604581d7486dd52fa9838373c0f7d61920x1080.jpg",
+   "text": "Разработчик Hacknet и актёр озвучки Hollow Knight: Silksong Мэтт Троббиани рассказал в интервью, почему его следующий проект – \"доступный соулслайк\" Winds of Viridia – создаётся в…"
+  },
+  {
+   "title": "Вышел новый эпизод EPIC NPC Man: «Злодейский план»",
+   "url": "https://www.noob-club.ru/index.php?topic=113575.0",
+   "source": "Noob Club",
+   "time": 1798799090,
+   "image": "https://images.noob-club.ru/news/2027/01/615/7rt43synuo.jpg",
+   "text": "Viva La Dirt League выложили новый эпизод своего юмористического сериала \"EPIC NPC Man\", который повествует о жизни игроков и персонажей в типичной RPG-игре. Свежее видео…"
+  },
+  {
+   "title": "Red Alert 2: Chronostorm — фанатский ремастер классической стратегии получил первый тизер",
+   "url": "https://www.goha.ru/red-alert-2-chronostorm-fanatskij-remaster-klassicheskoj-strategii-poluchil-pervyj-tizer-dB0GWB",
+   "source": "GoHa",
+   "time": 1798798962,
+   "image": "https://images.goha.ru/E:Co/ps/7HMBLXUz84.jpg",
+   "text": "Фанаты Command & Conquer опубликовали первый тизер Red Alert 2: Chronostorm — бесплатного неофициального ремастера классической стратегии Westwood и дополнения Yuri’s…"
+  },
+  {
+   "title": "И тут у Marvel лажа: «Мстителей: Доктор Дум» уже качественно слили в Сеть в HD",
+   "url": "https://www.goha.ru/i-tut-u-marvel-lazha-mstitelej-doktor-dum-uzhe-kachestvenno-slili-v-set-v-hd-l9qZO3",
+   "source": "GoHa",
+   "time": 1798798806,
+   "image": "https://images.goha.ru/E:N4/aH/ck5hqMlekO.jpg",
+   "text": "Мало Marvel с Disney было разгромных обзоров накануне премьеры, так теперь кинокомикс «Мстители: Доктор Дум» еще и утек в Интернет всего через две недели после премьеры, что может…"
+  },
+  {
+   "title": "Witchbrook возглавила топ самых желанных игр января в Steam, обойдя ANANTA",
+   "url": "https://www.goha.ru/witchbrook-vozglavila-top-samyh-zhelannyh-igr-yanvarya-v-steam-obojdya-ananta-4Aw1mJ",
+   "source": "GoHa",
+   "time": 1798798797,
+   "image": "https://images.goha.ru/E:Co/tN/H4sYPrMTke.jpg",
+   "text": "Ролевой симулятор жизни Witchbrook стал самой ожидаемой новинкой января 2027 года в Steam. Уютная история об ученице магического колледжа в приморском городке с бизнесом и…"
+  },
+  {
+   "title": "Мод d2up добавил шестой акт в Diablo 2: Lord of Destruction в честь 30-летия серии",
+   "url": "https://www.goha.ru/mod-d2up-dobavil-shestoj-akt-v-diablo-2-lord-of-destruction-v-chest-30-letiya-serii-lGZrDQ",
+   "source": "GoHa",
+   "time": 1798798616,
+   "image": "https://images.goha.ru/E:Nj/8V/WltINcv9Dv.jpg",
+   "text": "К 30-летнему юбилею серии Diablo энтузиасты выпустили крупный мод d2up для классической Diablo 2: Lord of Destruction версии 1.14d. Читать дальше →"
+  },
+  {
+   "title": "Энтузиаст создал проект шлема господства Короля-лича для сбора из деталей LEGO",
+   "url": "https://www.noob-club.ru/index.php?topic=113574.0",
+   "source": "Noob Club",
+   "time": 1798798519,
+   "image": "https://images.noob-club.ru/news/2027/01/615/ng12n0t35b.jpg",
+   "text": "Энтузиаст по прозвищу GentviIas продолжает воплощать в жизнь разные задумки из World of Warcraft с помощью деталей Lego и на днях вслед за Королем-личом Артасом на ледяном троне…"
+  },
+  {
+   "title": "Трейлер второго сезона «Асоки»: Шпилька и Энакин, Чоппер, Траун и батальные пиу-пиу",
+   "url": "https://www.goha.ru/trejler-vtorogo-sezona-asoki-shpilka-i-enakin-chopper-traun-i-batalnye-piu-piu-430reG",
+   "source": "GoHa",
+   "time": 1798798094,
+   "image": "https://images.goha.ru/E:N1/zs/nEDnvHqeBE.jpg",
+   "text": "«Война начинается»: Дэйв Филони начал 2027 год с полноценного трейлера «Асоки», благо второй сезон стартует на Disney+ с двух эпизодов уже 20 января, чтобы вывести сериал на новый…"
+  },
+  {
+   "title": "Duet Night Abyss перейдет на сезонную модель в обновлении 2.0 в январе 2027 года",
+   "url": "https://www.goha.ru/duet-night-abyss-perejdet-na-sezonnuyu-model-v-obnovlenii-20-v-yanvare-2027-goda-x1DBYo",
+   "source": "GoHa",
+   "time": 1798798021,
+   "image": "https://images.goha.ru/E:BB/qW/Ipm2SFohEE.jpg",
+   "text": "Авторы Duet Night Abyss опубликовали новогоднее обращение и обозначили главные перемены на 2027 год. Уже в январе игра получит обновление 2.0 и перейдет на сезонную модель…"
+  },
+  {
+   "title": "RTX 5080 \"скукожат\" до двухвентиляторной версии — Colorful готовит нечто необычное",
+   "url": "https://www.goha.ru/rtx-5080-skukozhat-do-dvuhventilyatornoj-versii-colorful-gotovit-nechto-neobychnoe-lEDBbJ",
+   "source": "GoHa",
+   "time": 1798797600,
+   "image": "https://images.goha.ru/E:Mn/wy/I7gxbhxQ3B.jpg",
+   "text": "Компания Colorful расширяет свою серию компактных видеокарт iGame Mini. По данным утечки, производитель работает над GeForce RTX 5080 Mini, которая встанет в линейке выше…"
+  },
+  {
+   "title": "Геймеры выбрали самое уродливое оружие в Skyrim – лидером стала дубина из драконьей кости и булава из сталгрима",
+   "url": "https://shazoo.ru/2027/01/01/196368/geimery-vybrali-samoe-urodlivoe-oruzie-v-skyrim-liderom-stala-dubina-iz-drakonei-kosti-i-bulava-iz-stalgrima",
+   "source": "Shazoo",
+   "time": 1798797600,
+   "image": "https://cdn.shazoo.ru/896940_6YNZ7RS_97314-1555501327-1611946097.jpg",
+   "text": "Мастерство кузнеца в ролевых играх принято измерять сложностью изделий: чем выше навык, тем изящнее клинки и вычурнее гравировка. Логика понятная и почти неоспоримая. Ровно до…"
+  },
+  {
+   "title": "Хидэо Кодзима раскрыл планы на 2027 год: OD, PHYSINT и три экранизации Death Stranding",
+   "url": "https://www.goha.ru/hideo-kodzima-raskryl-plany-na-2027-god-od-physint-i-tri-ekranizacii-death-stranding-xzBLPe",
+   "source": "GoHa",
+   "time": 1798797417,
+   "image": "https://images.goha.ru/E:Co/mM/HOhNlmzdpM.jpg",
+   "text": "Гейм-дизайнер Хидэо Кодзима поздравил фанатов с Новым 2027 годом (годом Овцы) и поделился графиком работы Kojima Productions. Хоррор OD выходит на ключевой этап: после оставшихся…"
   },
   {
    "title": "Фанаты Warhammer 40,000 возмутились потоком ИИ-анимаций и ждут реакции Games Workshop",
@@ -18,108 +586,12 @@
    "text": "Под конец 2026 года социальные сети заполонили сгенерированные ИИ ролики по Warhammer 40,000, в которых знаменитые герои вселенной сходятся в хаотичных поединках. Фанаты ответили…"
   },
   {
-   "title": "Это был самый паршивый Новый год за всю историю халявы в EGS: финальной раздачей стала PAYDAY 3",
-   "url": "https://www.goha.ru/eto-byl-samyj-parshivyj-novyj-god-za-vsyu-istoriyu-halyavy-v-egs-finalnoj-razdachej-stala-payday-3-4VepQn",
-   "source": "GoHa",
-   "time": 1798795642,
-   "image": "https://images.goha.ru/E:Nj/Lp/A1Kdi3pyBR.jpg",
-   "text": "Epic Games Store завершает новогодний марафон раздачей кооперативного шутера PAYDAY 3 от Starbreeze Entertainment. Читать дальше →"
-  },
-  {
-   "title": "Сколько стоит «бесплатная» Path of Exile 2: игроки спорят о вкладках сундука за 4–20 евро",
-   "url": "https://www.goha.ru/skolko-stoit-besplatnaya-path-of-exile-2-igroki-sporyat-o-vkladkah-sunduka-za-420-evro-dZ1pOX",
-   "source": "GoHa",
-   "time": 1798795495,
-   "image": "https://images.goha.ru/E:Bs/va/MlWd7BWGh3.jpg",
-   "text": "По оценкам аналитиков Alinea Analytics, бесплатный релиз Path of Exile 2 в Steam принес авторам 81 миллион долларов за первые 18 дней. Читать дальше →"
-  },
-  {
-   "title": "Ламповое сообщество Bitcraft Online превратилось в токсиков и буянов из-за прекращения активной разработки игры",
-   "url": "https://www.goha.ru/lampovoe-soobshhestvo-bitcraft-online-prevratilos-v-toksikov-i-buyanov-iz-za-prekrashheniya-aktivnoj-razrabotki-igry-4808PY",
-   "source": "GoHa",
-   "time": 1798795424,
-   "image": "https://images.goha.ru/E:BE/el/gN49JjJ2eo.jpg",
-   "text": "Для поклонников BitCraft Online конец 2026 года оказался неприятным сюрпризом. Всего через полтора месяца после полноценного релиза MMORPG студия Clockwork Labs объявила, что…"
-  },
-  {
-   "title": "Игроки World of Warcraft: Forever требуют защиты от ниндзя-лутеров — решение было еще в 2011 году",
-   "url": "https://www.goha.ru/igroki-world-of-warcraft-forever-trebuyut-zashhity-ot-nindzya-luterov-reshenie-bylo-eshhe-v-2011-godu-ln7Y1g",
-   "source": "GoHa",
-   "time": 1798795312,
-   "image": "https://images.goha.ru/E:C7/R5/Ru7h298zlD.jpg",
-   "text": "В World of Warcraft: Forever эпические предметы ценятся гораздо выше, чем в современной версии игры, поэтому редкая добыча с привязкой при надевании (BoE) часто провоцирует…"
-  },
-  {
-   "title": "Предрегистрации Ananta превысили 34,4 миллиона — до финальной награды осталось меньше 515 тысяч",
-   "url": "https://www.goha.ru/predregistracii-ananta-prevysili-344-milliona-do-finalnoj-nagrady-ostalos-menshe-515-tysyach-lWowjk",
-   "source": "GoHa",
-   "time": 1798795173,
-   "image": "https://images.goha.ru/E:Bt/D1/IWhPNraIUD.jpg",
-   "text": "Бесплатная ролевая игра Ananta от Naked Rain Studio и NetEase Games собрала свыше 34,4 миллиона предварительных регистраций по всему миру. Читать дальше →"
-  },
-  {
-   "title": "Полный возврат с процентами: Sony через суд требует у властей США компенсации за отмененные тарифы Трампа",
-   "url": "https://www.goha.ru/polnyj-vozvrat-s-procentami-sony-cherez-sud-trebuet-u-vlastej-ssha-kompensacii-za-otmenennye-tarify-trampa-dvLV2y",
-   "source": "GoHa",
-   "time": 1798794915,
-   "image": "https://images.goha.ru/E:Bh/Hv/ue5ePKfNJn.jpg",
-   "text": "Sony и Sony Interactive Entertainment 28 декабря 2026 года подали иск в Суд международной торговли США, требуя полностью вернуть деньги, уплаченные по отмененным импортным…"
-  },
-  {
-   "title": "Шикарный скин Феникс в Marvel Rivals возбудил нетакусей: разработичков снова обвиняют во всех грехах человечества",
-   "url": "https://www.goha.ru/shikarnyj-skin-feniks-v-marvel-rivals-vozbudil-netakusej-razrabotichkov-snova-obvinyayut-vo-vseh-grehah-chelovechestva-lMo31o",
-   "source": "GoHa",
-   "time": 1798794675,
-   "image": "https://images.goha.ru/E:N4/rh/WSUqkE18O7.jpg",
-   "text": "Демонстрация легендарного облика «Черная королева» для Джин Грей в Marvel Rivals спровоцировал бурные споры на Reddit и в соцсети X.Читать дальше →"
-  },
-  {
-   "title": "Goddess of Victory: NIKKE заработала 1,5 миллиарда долларов — рекорд среди оригинальных корейских игр",
-   "url": "https://www.goha.ru/goddess-of-victory-nikke-zarabotala-15-milliarda-dollarov-rekord-sredi-originalnyh-korejskih-igr-lb2VmY",
-   "source": "GoHa",
-   "time": 1798794349,
-   "image": "https://images.goha.ru/E:N4/at/SoEVgndrbv.jpg",
-   "text": "Мобильный шутер Goddess of Victory: NIKKE от студии Shift Up и издателя Level Infinite преодолел отметку в 1,5 миллиарда долларов совокупной выручки по всему миру. Читать дальше →"
-  },
-  {
-   "title": "Китайские смартфоны теряют рынок Европы из-за роста цен на чипы памяти для ИИ",
-   "url": "https://www.goha.ru/kitajskie-smartfony-teryayut-rynok-evropy-iz-za-rosta-cen-na-chipy-pamyati-dlya-ii-deoJ8n",
-   "source": "GoHa",
-   "time": 1798794151,
-   "image": "https://images.goha.ru/E:Nj/MU/fJY1A5MRvp.jpg",
-   "text": "Китайские производители смартфонов резко сдают позиции в Европе и Великобритании из-за подорожания чипов памяти, спрос на которые разогнали дата-центры для ИИ. Читать дальше →"
-  },
-  {
-   "title": "SpaceX открыла закрытую бету Grok 5 — Илон Маск уложился в сроки после Рождества",
-   "url": "https://www.goha.ru/spacex-otkryla-zakrytuyu-betu-grok-5-ilon-mask-ulozhilsya-v-sroki-posle-rozhdestva-dN0peq",
-   "source": "GoHa",
-   "time": 1798794018,
-   "image": "https://images.goha.ru/E:Ca/Nu/j1R7afAE5g.jpg",
-   "text": "SpaceX 30–31 декабря 2026 года запустила закрытую бету модели Grok 5 для ограниченного круга тестировщиков и подписчиков тарифа Ultra за $200 в месяц. Читать дальше →"
-  },
-  {
-   "title": "Режиссер фильма Elden Ring заставил актеров посмотреть, как он играет в эту игру, в рамках подготовки к съемкам",
-   "url": "https://www.goha.ru/rezhisser-filma-elden-ring-zastavil-akterov-posmotret-kak-on-igraet-v-etu-igru-v-ramkah-podgotovki-k-semkam-la5Zrp",
-   "source": "GoHa",
-   "time": 1798794000,
-   "image": "https://images.goha.ru/E:NG/cH/vQQr8tgQ2z.jpg",
-   "text": "Алекс Гарленд решил познакомить актёрский состав будущей экранизации Elden Ring с миром Междуземья довольно необычным способом. Вместо привычных презентаций он приглашал коллег на…"
-  },
-  {
    "title": "Джонни Депп может сыграть в \"Пиратах Карибского моря 6\", но уже второстепенную роль",
    "url": "https://shazoo.ru/2027/01/01/196445/dzonni-depp-vedet-peregovory-o-vozvrashhenii-k-roli-dzeka-vorobia-v-piratax-karibskogo-moria-6",
    "source": "Shazoo",
    "time": 1798794000,
    "image": "https://cdn.shazoo.ru/897091_rNYA4Md_filmz-ru-f-77370.jpg",
    "text": "Похоже, фанаты \"Пиратов Карибского моря\" всё-таки снова увидят капитана Джека Воробья. По данным СМИ, Джонни Депп ведёт переговоры о возвращении к своей культовой роли в шестой…"
-  },
-  {
-   "title": "Слава роботам! Tesla представила Optimus Gen 3: роботы играют в футбол и носят диван без оператора",
-   "url": "https://www.goha.ru/slava-robotam-tesla-predstavila-optimus-gen-3-roboty-igrayut-v-futbol-i-nosyat-divan-bez-operatora-40L9ew",
-   "source": "GoHa",
-   "time": 1798793602,
-   "image": "https://images.goha.ru/E:Co/jX/UqqI9Uktil.jpg",
-   "text": "Tesla 31 декабря 2026 года официально показала третье поколение человекоподобных роботов Optimus Gen 3, подчеркнув их полную самостоятельность. Читать дальше →"
   },
   {
    "title": "В США хотят запретить анонимное скачивание открытых ИИ-моделей с Hugging Face и GitHub",
@@ -130,14 +602,6 @@
    "text": "В США могут обязать пользователей регистрироваться и раскрывать личные данные перед скачиванием ИИ-моделей с открытыми весами. Такие правила содержатся в законопроекте H.R. 11301,…"
   },
   {
-   "title": "Firefox привлёк 8 миллионов пользователей благодаря европейскому закону о выборе браузера",
-   "url": "https://www.goha.ru/firefox-privlyok-8-millionov-polzovatelej-blagodarya-evropejskomu-zakonu-o-vybore-brauzera-ljjGoE",
-   "source": "GoHa",
-   "time": 1798790400,
-   "image": "https://images.goha.ru/E:Be/l2/3W8wf1STC0.jpg",
-   "text": "Европейские требования к производителям смартфонов неожиданно помогли Firefox укрепить позиции на рынке браузеров. Mozilla заявила, что после внедрения обязательного экрана выбора…"
-  },
-  {
    "title": "Геймеры не понимаю куда делись полуголые девушки с рекламы автомойки в GTA 6 из трейлеров и социальных сетей игры",
    "url": "https://shazoo.ru/2027/01/01/196413/geimery-ne-ponimaiu-kuda-delis-polugolye-devuski-s-reklamy-avtomoiki-v-gta-6-iz-treilerov-i-socialnyx-setei-igry",
    "source": "Shazoo",
@@ -146,7 +610,7 @@
    "text": "В GTA 6 нашлась, пожалуй, самая честная пародия на интернет-рекламу. Автомойку Big Joe в местных соцсетях и на телеканале Weezel продвигают роликами с эффектными девушками в…"
   },
   {
-   "title": "Возвращение писателя. Alan Wake 3 скорей всего уже в разработке",
+   "title": "Возвращение писателя. Alan Wake 3 скорее всего уже в разработке",
    "url": "https://coop-land.ru/news/37635-vozvraschenie-pisatelya-alan-wake-3-skorey-vsego-uzhe-v-razrabotke.html",
    "source": "Coop-Land",
    "time": 1798790396,
@@ -162,52 +626,12 @@
    "text": "На дверях робототакси Tesla Cybercab красуется надпись, которую издалека легко принять за логотип Cyberpunk 2077. Те же рубленые угловатые буквы, тот же скошенный ритм. Сходство…"
   },
   {
-   "title": "Рабочие промокоды для Arknights: Endfield на январь 2027 года",
-   "url": "https://www.goha.ru/rabochie-promokody-dlya-arknights-endfield-na-yanvar-2027-goda-xgoXPV",
-   "source": "GoHa",
-   "time": 1798787657,
-   "image": "https://images.goha.ru/E:NJ/G9/4QrFneVn9D.jpg",
-   "text": "Новый месяц — время промокодов для Arknights: Endfield. Читать дальше →"
-  },
-  {
-   "title": "Актуальные промокоды Zenless Zone Zero на январь 2027 года",
-   "url": "https://www.goha.ru/aktualnye-promokody-zenless-zone-zero-na-yanvar-2027-goda-lKLpee",
-   "source": "GoHa",
-   "time": 1798787484,
-   "image": "https://images.goha.ru/E:CO/aO/7PP0D4jZf0.jpg",
-   "text": "Новый месяц — актуальные промокоды! Читать дальше →"
-  },
-  {
-   "title": "Глава издательского отдела Palworld назвал Crimson Desert «Red Dead Redemption 2 на стероидах»",
-   "url": "https://www.goha.ru/glava-izdatelskogo-otdela-palworld-nazval-crimson-desert-red-dead-redemption-2-na-steroidah-dQYpnz",
-   "source": "GoHa",
-   "time": 1798787100,
-   "image": "https://images.goha.ru/E:BS/zl/RHl5fssq1K.jpg",
-   "text": "Необычайно насыщенный открытый мир Crimson Desert продолжает впечатлять даже тех, кто сам работает над масштабными песочницами. Джон «Баки» Бакли из Pocketpair,…"
-  },
-  {
-   "title": "Рабочие промокоды Honkai: Star Rail на январь 2027 года",
-   "url": "https://www.goha.ru/rabochie-promokody-honkai-star-rail-na-yanvar-2027-goda-xqZ2nQ",
-   "source": "GoHa",
-   "time": 1798786932,
-   "image": "https://images.goha.ru/E:C7/JQ/lCUGR7oBlv.jpg",
-   "text": "Новый месяц — время актуальных промокодов для Honkai: Star Rail. Читать дальше →"
-  },
-  {
    "title": "Предполагаемый ИИ-клон Dear Passengers собрал более 325 тысяч игроков в Steam ещё до выхода оригинала",
    "url": "https://shazoo.ru/2027/01/01/196439/predpolagaemyi-ii-klon-dear-passengers-sobral-bolee-325-tysiac-igrokov-v-steam-eshhe-do-vyxoda-originala",
    "source": "Shazoo",
    "time": 1798786800,
    "image": "https://cdn.shazoo.ru/897140_BwQSr2C_frienslop.jpg",
    "text": "Демоверсия All Passengers Buckle Up стала одним из самых заметных хитов Steam в конце декабря. По данным SteamDB, во вторник, 29 декабря, в неё одновременно играли 325 544…"
-  },
-  {
-   "title": "Рабочие промокоды Genshin Impact на январь 2027 года",
-   "url": "https://www.goha.ru/rabochie-promokody-genshin-impact-na-yanvar-2027-goda-doKrw6",
-   "source": "GoHa",
-   "time": 1798786789,
-   "image": "https://images.goha.ru/E:MZ/Qo/ihatQmzx1l.jpg",
-   "text": "Новый месяц — время актуальных промокодов для Genshin Impact.Читать дальше →"
   },
   {
    "title": "Геймеры почти единогласно застрелили бы Буби в GTA 6, если бы у них была такая возможность",
@@ -258,28 +682,12 @@
    "text": "Череда переносов подошла к концу — авторы глобальной модификации Skyblivion определились с точной датой релиза и опубликовали свежий видеодневник разработки, призванный…"
   },
   {
-   "title": "Icarus: вышло обновление с двумя новыми рюкзаками, которые можно изготовить на планете",
-   "url": "https://www.goha.ru/icarus-vyshlo-obnovlenie-s-dvumya-novymi-ryukzakami-kotorye-mozhno-izgotovit-na-planete-dpP5Wv",
-   "source": "GoHa",
-   "time": 1798761075,
-   "image": "https://images.goha.ru/E:MZ/Ct/mg12OeZpHy.jpg",
-   "text": "В игре продолжается ивент с двойным опытом. Новые рюкзаки можно изготовить на электрическом верстаке для брони.Читать дальше →"
-  },
-  {
    "title": "Начался 154 рейтинговый сезон Hearthstone – «Небесный кошмар»",
    "url": "https://www.noob-club.ru/index.php?topic=113571.0",
    "source": "Noob Club",
    "time": 1798758003,
    "image": "https://images.noob-club.ru/news/2026/12/615/on3m0198xe.jpg",
    "text": "Наступил январь 2027 г. и в Hearthstone начался 154 сезон рейтинговых игр, за участие в котором можно получить звездную рубашку для карт. Одержите 5 побед в рейтинговом режиме в…"
-  },
-  {
-   "title": "Misa Online: открытое бета-тестирование MMORPG начнется 8 января",
-   "url": "https://www.goha.ru/misa-online-otkrytoe-beta-testirovanie-mmorpg-nachnetsya-8-yanvarya-lOmpeE",
-   "source": "GoHa",
-   "time": 1798752259,
-   "image": "https://images.goha.ru/E:Mq/Pl/psoZNbtgTb.jpg",
-   "text": "В трейлере показали поселение на воде, бой на круглой арене и большую огненную птицу. В Steam дата выхода игры пока не объявлена.Читать дальше →"
   },
   {
    "title": "Лучшие игры 2026 года — топ редакции GameMAG.ru",
@@ -354,22 +762,6 @@
    "text": "Четыре компьютера в разных стилях, общий длинный стол и 3D-принтер Bambu Lab P1S в углу. Так выглядит домашний компьютерный клуб, который житель Индианы обустроил для себя, жены и…"
   },
   {
-   "title": "Самодостаточные персонажи смогут пользоваться услугами наемных ремесленников в Forever",
-   "url": "https://www.noob-club.ru/index.php?topic=113566.0",
-   "source": "Noob Club",
-   "time": 1798740452,
-   "image": "https://images.noob-club.ru/news/2026/12/615/jilk10due7.jpg",
-   "text": "5 февраля в Forever появится \"Хардкорный\" свод правил, в котором у каждого персонажа Азерота будет всего одна жизнь. Вместе с тем искателям приключений станет доступен…"
-  },
-  {
-   "title": "В Goddess of Victory: NIKKE вышло новогоднее обновление с Dorothy: Goddess",
-   "url": "https://www.goha.ru/v-goddess-of-victory-nikke-vyshlo-novogodnee-obnovlenie-s-dorothy-goddess-ln7YrN",
-   "source": "GoHa",
-   "time": 1798740000,
-   "image": "https://images.goha.ru/E:CO/Zm/yF5dvGgWO1.jpg",
-   "text": "Level Infinite выпустила крупное новогоднее обновление для Goddess of Victory: NIKKE на ПК, iOS и Android. ГЧитать дальше →"
-  },
-  {
    "title": "Final Fantasy 7 Remake получила модификацию с полноценной трассировкой лучей",
    "url": "https://shazoo.ru/2026/12/31/196432/final-fantasy-7-remake-polucila-modifikaciiu-s-polnocennoi-trassirovkoi-lucei",
    "source": "Shazoo",
@@ -384,30 +776,6 @@
    "time": 1798738200,
    "image": "https://cdn.shazoo.ru/897106_T49lk0B_20777.jpg",
    "text": "Valve опубликовала итоги года Best of Steam 2026, и ролевая игра с открытым миром от CD Projekt RED попала на платиновый уровень сразу в четырёх категориях. Речь о разделах \"Самые…"
-  },
-  {
-   "title": "Китайцы сделали 3D-версию NIKKE и назвали ее Oathvara — Android-геймеры уже могут поиграть на ЗБТ",
-   "url": "https://www.goha.ru/kitajcy-sdelali-3d-versiyu-nikke-i-nazvali-ee-oathvara-android-gejmery-uzhe-mogut-poigrat-na-zbt-lPvyWP",
-   "source": "GoHa",
-   "time": 1798736594,
-   "image": "https://images.goha.ru/E:N4/rf/gOSgYjIyi3.jpg",
-   "text": "Студия XVerse начала закрытое техническое тестирование Awakening Test для мобильного 3D-шутера Oathvara.Читать дальше →"
-  },
-  {
-   "title": "Азерот отмечает наступление нового 2027 года",
-   "url": "https://www.noob-club.ru/index.php?topic=113554.0",
-   "source": "Noob Club",
-   "time": 1798736403,
-   "image": "https://images.noob-club.ru/news/2019/12/615/m357l809jc.jpg",
-   "text": "Жители Азерота встречают новый год! C 20:00 МСК сегодня и до 08:00 МСК завтрашнего утра во всех столицах фракций, а также Пиратской Бухте каждый час можно любоваться праздничными…"
-  },
-  {
-   "title": "Симулятор снегомеса SnowRunner тизерит парочку новых грузовиков на начало следующего года",
-   "url": "https://www.goha.ru/simulyator-snegomesa-snowrunner-tizerit-parochku-novyh-gruzovikov-na-nachalo-sleduyushhego-goda-dvLVpw",
-   "source": "GoHa",
-   "time": 1798736400,
-   "image": "https://images.goha.ru/E:Ca/S2/ZeGxbfhb4B.jpg",
-   "text": "Студия Saber Interactive в конце 2026 года опубликовала в соцсетях тизер самостоятельного дополнения для симулятора бездорожья SnowRunner. Читать дальше →"
   },
   {
    "title": "Серия Resident Evil может получить полноценный кроссовер с неназванной игрой",
@@ -432,14 +800,6 @@
    "time": 1798733337,
    "image": "https://newcdn.igromania.ru//r/f681c1c6295cab7deb101d1ee6c30c2a/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/31/d8543e8d-74df-4fc9-b040-90f2d29f8c28.jpg",
    "text": "Шутер об ограбления Payday 3 стал последней бесплатной раздачей в Epic Games Store в 2026 году. Забрать игру можно в течение недели, до вечера 7 января."
-  },
-  {
-   "title": "Геймдиректор Control Resonant объяснил роль Сэма Лейка и намекнул на новые части Alan Wake",
-   "url": "https://www.goha.ru/gejmdirektor-control-resonant-obyasnil-rol-sema-lejka-i-nameknul-na-novye-chasti-alan-wake-deoJLj",
-   "source": "GoHa",
-   "time": 1798732800,
-   "image": "https://images.goha.ru/E:NX/br/k7nTNwMgF8.jpg",
-   "text": "Геймдиректор Control Resonant Микаэль Касуринен в интервью RPG Site раскрыл распределение ролей внутри Remedy Entertainment.Читать дальше →"
   },
   {
    "title": "Суд счёл платный доступ к постам Трампа в Truth Social \"вероятно неконституционным\" – президенту США могут запретить писать в этой соцсети",
@@ -474,14 +834,6 @@
    "text": "Журналисты GamesRadar+ продолжают делиться ответами разработчиков, которые размышляют о Grand Theft Auto VI и её влиянии на игровую индустрию."
   },
   {
-   "title": "Shadow of the Colossus с PS4 получила нативный ПК-порт — 275 FPS в 1440p на RTX 4090, трассировка лучей, DLSS/FSR/XeSS и ультраширокие экраны",
-   "url": "https://www.goha.ru/shadow-of-the-colossus-s-ps4-poluchila-nativnyj-pk-port-275-fps-v-1440p-na-rtx-4090-trassirovka-luchej-dlssfsrxess-i-ultrashirokie-ekrany-d2yYeO",
-   "source": "GoHa",
-   "time": 1798730130,
-   "image": "https://images.goha.ru/E:NG/jF/EvtNU1ZnPj.jpg",
-   "text": "Сообщество продолжает переносить консольные эксклюзивы на ПК, не дожидаясь официальных анонсов. Читать дальше →"
-  },
-  {
    "title": "Зимнее автомобильное выживание My Winter Car получило кооператив на 8 игроков",
    "url": "https://coop-land.ru/helpguides/mods/37632-my-winter-car.html",
    "source": "Coop-Land",
@@ -490,52 +842,12 @@
    "text": "Мерзнуть в цифровом воплощении финской глубинке и возиться с драндулетом теперь можно компанией."
   },
   {
-   "title": "Блестящая 2B из NieR:Automata будет блистать еще сильнее с модом на трассировку путей",
-   "url": "https://www.goha.ru/blestyashhaya-2b-iz-nierautomata-budet-blistat-eshhe-silnee-s-modom-na-trassirovku-putej-l5Z2eq",
-   "source": "GoHa",
-   "time": 1798729591,
-   "image": "https://images.goha.ru/E:D5/am/kEERXmHykG.jpg",
-   "text": "Энтузиасты продолжают вытягивать старые ПК-версии игр за уши в 2027 год. На Nexus Mods вышел масштабный мод, который добавляет в NieR:Automata полноценную трассировку путей в…"
-  },
-  {
-   "title": "В Marvel Rivals вышло финальное обновление 2026 года с празднованием на Таймс-сквер и очень горячим скином для Феникс",
-   "url": "https://www.goha.ru/v-marvel-rivals-vyshlo-finalnoe-obnovlenie-2026-goda-s-prazdnovaniem-na-tajms-skver-i-ochen-goryachim-skinom-dlya-feniks-40L9rN",
-   "source": "GoHa",
-   "time": 1798729200,
-   "image": "https://images.goha.ru/E:Mn/c0/1Bfh3kxnbv.jpg",
-   "text": "NetEase Games выпустила новогоднее обновление для Marvel Rivals без отключения серверов. Читать дальше →"
-  },
-  {
    "title": "Игроки GTA 6 нашли тайный кол-центр мошенников, но отомстить за спам-звонки Люсии пока нельзя",
    "url": "https://shazoo.ru/2026/12/31/196395/igroki-gta-6-nasli-tainyi-kol-centr-mosennikov-no-otomstit-za-spam-zvonki-liusii-poka-nelzia",
    "source": "Shazoo",
    "time": 1798729200,
    "image": "https://cdn.shazoo.ru/897049_bZFOIzQ_gta-6.jpg",
    "text": "Игроки GTA 6 нашли в Амброзии скрытый офис телефонных мошенников с фермой ботов и стеной с фотографиями пожилых жертв. Расправиться с аферистами пока не выйдет, ведь помещение…"
-  },
-  {
-   "title": "Последний патч BitCraft Online выйдет 21 января: что ждет MMORPG после ухода команды",
-   "url": "https://www.goha.ru/poslednij-patch-bitcraft-online-vyjdet-21-yanvarya-chto-zhdet-mmorpg-posle-uhoda-komandy-lrVW8R",
-   "source": "GoHa",
-   "time": 1798728675,
-   "image": "https://images.goha.ru/E:NJ/2B/TNXsDRy18M.jpg",
-   "text": "После девяти лет создания Clockwork Labs 31 января 2027 года остановит активную разработку MMORPG BitCraft Online. Читать дальше →"
-  },
-  {
-   "title": "SSD подешевеют раньше DDR5: почему DRAM продолжит дорожать в первом квартале 2027 года",
-   "url": "https://www.goha.ru/ssd-podesheveyut-ranshe-ddr5-pochemu-dram-prodolzhit-dorozhat-v-pervom-kvartale-2027-goda-dYzpXp",
-   "source": "GoHa",
-   "time": 1798728517,
-   "image": "https://images.goha.ru/E:Nl/sh/ICpZ1CiaSd.jpg",
-   "text": "Согласно свежему отчету TrendForce от 29 декабря 2026 года, контрактные цены на флеш-память NAND в первом квартале 2027 года упадут на 3–8% по сравнению с предыдущим…"
-  },
-  {
-   "title": "На мировом рынке начали падать спотовые цены на память DDR5 — обвал достиг 38%",
-   "url": "https://www.goha.ru/na-mirovom-rynke-nachali-padat-spotovye-ceny-na-pamyat-ddr5-obval-dostig-38-dB0GeB",
-   "source": "GoHa",
-   "time": 1798728405,
-   "image": "https://images.goha.ru/E:N1/pN/wUBnRlGaLB.jpg",
-   "text": "Крупные сборщики электроники начали резко урезать заказы на 2027 год, и это уже обвалило мировые котировки оперативной памяти DDR5. Читать дальше →"
   },
   {
    "title": "Alan Wake 3 находится в разработке?",
@@ -568,22 +880,6 @@
    "time": 1798726560,
    "image": "https://newcdn.igromania.ru//r/cbdebff7b4b9b3125864e700e7cbd78d/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/31/afd13dae-e1ec-44ae-a32c-38f996a6994a.jpg",
    "text": "Судя по всему, зомби-экшен Dead Island 2 получит версию для Nintendo Switch 2. На это указывает возрастной рейтинг, который присвоили соответствующей версии игры на Тайване."
-  },
-  {
-   "title": "Каким будет первое обновление Forever и что успели сделать разработчики на пути к нему",
-   "url": "https://www.noob-club.ru/index.php?topic=113564.0",
-   "source": "Noob Club",
-   "time": 1798726513,
-   "image": "https://images.noob-club.ru/news/2026/12/615/6cmbqultup.jpg",
-   "text": "Запуск хардкорного режимаХардкорный режим WoW Forever выйдет 4 февраля 2027 года – ровно через три месяца после запуска игры. Его тестирование уже началось на PTR. Пока там не…"
-  },
-  {
-   "title": "Босс Where Winds Meet скромничает: он «не считает», что 2026-й был «годом китайских игр»",
-   "url": "https://www.goha.ru/boss-where-winds-meet-skromnichaet-on-ne-schitaet-chto-2026-j-byl-godom-kitajskih-igr-lGZreQ",
-   "source": "GoHa",
-   "time": 1798725600,
-   "image": "https://images.goha.ru/E:BE/UK/umykvSiCzv.jpg",
-   "text": "Эрик Чжэн, возглавляющий издательское направление Where Winds Meet, в беседе с RPG Site отверг идею называть 2026 год эпохой исключительного подъема китайского геймдева. Читать…"
   },
   {
    "title": "Исполнительница роли Карлах из Baldur's Gate 3 считает, что именно эта игра сделала глубокий сюжет и романтические линии нормой для индустрии",
@@ -626,22 +922,6 @@
    "text": "Пошли последние часы 2026 года — где-то люди уже вовсю отмечают, а в каких-то уголках планеты усиленно строгают салаты и другие праздничные угощения, пока часы не пробили полночь.…"
   },
   {
-   "title": "Анимешный экшен про тяночек Tsurugihime от создателя Fate/Grand Order перенесли на 2027 год",
-   "url": "https://www.goha.ru/animeshnyj-ekshen-pro-tyanochek-tsurugihime-ot-sozdatelya-fategrand-order-perenesli-na-2027-god-4808pj",
-   "source": "GoHa",
-   "time": 1798722000,
-   "image": "https://images.goha.ru/E:Be/us/XXUmpMzfh6.jpg",
-   "text": "Студия Fahrenheit 213, которую основал бывший руководитель Fate/Grand Order Ёсукэ Сиокава, перенесла выход экшена Tsurugihime в ранний доступ Steam с 2026 на 2027 год. Читать…"
-  },
-  {
-   "title": "Final Fantasy 7 Remake тоже получила мод с полноценной трассировкой лучей, но без Reshade",
-   "url": "https://www.goha.ru/final-fantasy-7-remake-tozhe-poluchila-mod-s-polnocennoj-trassirovkoj-luchej-no-bez-reshade-d72nvX",
-   "source": "GoHa",
-   "time": 1798722000,
-   "image": "https://images.goha.ru/E:BQ/BQ/JWyDAe41gM.jpg",
-   "text": "Пока в сети обсуждают моды с трассировкой пути для Final Fantasy VII Rebirth, энтузиаст под ником LuxSpieler выпустил свежий мод, добавляющий настоящую трассировку лучей в первую…"
-  },
-  {
    "title": "Мёд от Rare и самая тихая комната: 10 необычных традиций студий Xbox",
    "url": "https://shazoo.ru/2026/12/31/196417/med-ot-rare-i-samaia-tixaia-komnata-10-neobycnyx-tradicii-studii-xbox",
    "source": "Shazoo",
@@ -666,44 +946,12 @@
    "text": "Креативный директор студии Necrosoft Games, создавшей Demonschool, Брэндон Шеффилд надеется, что механики отношений в GTA 6 помогут молодым парням научиться уважительнее…"
   },
   {
-   "title": "В Black Desert стартовал ивент «Желание в год красной козы!», а также события в честь Пробуждения Агента.",
-   "url": "https://www.goha.ru/v-black-desert-startoval-ivent-zhelanie-v-god-krasnoj-kozy-a-takzhe-sobytiya-v-chest-probuzhdeniya-agenta-l9qZM3",
-   "source": "GoHa",
-   "time": 1798719371,
-   "image": "https://images.goha.ru/E:Cd/5H/jx5wlPn8WR.jpg",
-   "text": "В Black Desert стартовало сразу несколько внутриигровых событий, посвященных Новому Году и пробуждению Жнеца.Читать дальше →"
-  },
-  {
-   "title": "Друзья, читатели GoHa.Ru, поздравляем вас с Новым годом!",
-   "url": "https://www.goha.ru/druzya-chitateli-goharu-pozdravlyaem-vas-s-novym-godom-4Aw16O",
-   "source": "GoHa",
-   "time": 1798718400,
-   "image": "https://images.goha.ru/E:NU/fw/qxfHN85HJh.jpg",
-   "text": "Желаем вам побольше хороших игр, интересных событий, крепкого здоровья и поводов для радости. Читать дальше →"
-  },
-  {
    "title": "Sony разрешила себе обучать ИИ на данных игроков PlayStation без возможности отказа",
    "url": "https://shazoo.ru/2026/12/31/196418/sony-razresila-sebe-obucat-ii-na-dannyx-igrokov-playstation-bez-vozmoznosti-otkaza",
    "source": "Shazoo",
    "time": 1798718400,
    "image": "https://cdn.shazoo.ru/897067_d42lkUw_ddw4niyqskpsvm7wlea6ag.jpg",
    "text": "Sony в течение последней недели рассылает владельцам аккаунтов PlayStation письма об обновлении политики конфиденциальности. В документе появилась формулировка, по которой Sony…"
-  },
-  {
-   "title": "Игроки Forever готовят замены аддону Wuber для телепортации чернокнижниками",
-   "url": "https://www.noob-club.ru/index.php?topic=113563.0",
-   "source": "Noob Club",
-   "time": 1798717983,
-   "image": "https://images.noob-club.ru/news/2026/12/615/islprc2058.jpg",
-   "text": "После того как аддон Wuber, предлагающий услуги телепортации от чернокнижников, начал стремительно набирать популярность среди игроков Forever, энтузиасты из сообщества принялись…"
-  },
-  {
-   "title": "«Я играл хуже него»: Дэниел Рэдклифф признал, что Доминик Маклафлин вжился в образ Гарри Поттера лучше",
-   "url": "https://www.goha.ru/ya-igral-huzhe-nego-deniel-redkliff-priznal-chto-dominik-maklaflin-vzhilsya-v-obraz-garri-pottera-luchshe-nego-4Aw1eJ",
-   "source": "GoHa",
-   "time": 1798717677,
-   "image": "https://images.goha.ru/E:Ca/RL/fTq1IBROS7.jpg",
-   "text": "Дэниел Рэдклифф рассказал о знакомстве с Домиником Маклафлином, который исполняет роль Гарри Поттера в новой экранизации, и заявил, что юный актер уже превосходит его самого на…"
   },
   {
    "title": "Уоррен Спектор признал себя виновным в том, что System Shock 3 так и не вышла – у разработчика было слишком много идей и слишком мало денег",
@@ -730,156 +978,12 @@
    "text": "Голоса копились, страсти кипели, а имена фаворитов менялись едва ли не каждый день – у вас есть ровно один клик, чтобы узнать название главной игры года!"
   },
   {
-   "title": "Просто выбросьте их: ASUS посоветовала отказаться от 239 старых ноутбуков, так как не собирается чинить их косяк",
-   "url": "https://www.goha.ru/prosto-vybroste-ih-asus-posovetovala-otkazatsya-ot-239-staryh-noutbukov-tak-kak-ne-sobiraetsya-chinit-ih-kosyak-x1DBeo",
-   "source": "GoHa",
-   "time": 1798714943,
-   "image": "https://images.goha.ru/E:N1/wO/cc2hgjyHI3.jpg",
-   "text": "ASUS обновила бюллетень безопасности и порекомендовала прекратить эксплуатацию 239 старых ноутбуков из-за уязвимости в драйвере тачпада Smart Gesture. Читать дальше →"
-  },
-  {
-   "title": "AMD тестирует графику RDNA 5 (AlphaTrion2) в версиях на 44, 48 и 64 вычислительных блока, а также для PlayStation 6",
-   "url": "https://www.goha.ru/amd-testiruet-grafiku-rdna-5-alphatrion2-v-versiyah-na-44-48-i-64-vychislitelnyh-bloka-a-takzhe-dlya-playstation-6-dm7BY9",
-   "source": "GoHa",
-   "time": 1798714800,
-   "image": "https://images.goha.ru/E:NU/qM/lk3we639th.jpg",
-   "text": "На форумах AnandTech пользователь под ником SixPie поделился свежей утечкой о будущей графической архитектуре AMD RDNA 5.Читать дальше →"
-  },
-  {
-   "title": "Squadron 42 выйдет 30 июня 2027 года, а ее технологии перенесут в Star Citizen",
-   "url": "https://www.goha.ru/squadron-42-vyjdet-30-iyunya-2027-goda-a-ee-tehnologii-perenesut-v-star-citizen-xkJA9E",
-   "source": "GoHa",
-   "time": 1798714800,
-   "image": "https://images.goha.ru/E:Be/WS/mNPXmiA0BF.jpg",
-   "text": "Спустя всего несколько дней после релиза Star Citizen Alpha 5.0 основатель Cloud Imperium Games Крис Робертс опубликовал традиционное ежегодное письмо сообществу. Читать дальше →"
-  },
-  {
-   "title": "NASA опубликовала фотографию снятого с орбиты полярного сияния под трек \"Secunda\" из Skyrim",
-   "url": "https://shazoo.ru/2026/12/31/196433/nasa-opublikovala-fotografiiu-sniatogo-s-orbity-poliarnogo-siianiia-pod-trek-secunda-iz-skyrim",
-   "source": "Shazoo",
-   "time": 1798714800,
-   "image": "https://cdn.shazoo.ru/897074_9LdHLPO_3.jpg",
-   "text": "Хорошая игровая музыка рано или поздно перестаёт принадлежать игре. Она расходится по плейлистам \"для учёбы\", свадебным подборкам и выступлениям на ярмарках реконструкторов. Но…"
-  },
-  {
-   "title": "Amazon, Alphabet, Meta, Microsoft и Oracle разгоняют капзатраты на фоне страхов перед ИИ-пузырем",
-   "url": "https://www.goha.ru/amazon-alphabet-meta-microsoft-i-oracle-razgonyayut-kapzatraty-na-fone-strahov-pered-ii-puzyrem-xzBLze",
-   "source": "GoHa",
-   "time": 1798714799,
-   "image": "https://images.goha.ru/E:N4/rj/uxYRHZdcWS.jpg",
-   "text": "По оценкам Visible Alpha и Financial Times, в 2027 году совокупные капитальные затраты Amazon, Alphabet, Meta (запрещена в РФ), Microsoft и Oracle на ИИ могут достичь $1,2…"
-  },
-  {
-   "title": "Вы же это сами и создали: Anthropic отразила атаки на фоне кражи кода Gemini 4 у Google",
-   "url": "https://www.goha.ru/vy-zhe-eto-sami-i-sozdali-anthropic-otrazila-ataki-na-fone-krazhi-koda-gemini-4-u-google-dXRpL6",
-   "source": "GoHa",
-   "time": 1798714660,
-   "image": "https://images.goha.ru/E:D5/eL/nhCtEtL2NC.jpg",
-   "text": "Anthropic столкнулась с попытками взлома примерно в то же время, когда злоумышленники похитили код моделей Gemini 4 Hydrogen и Gemini 4 Carbon у Google (24–25 декабря 2026 года).…"
-  },
-  {
-   "title": "Утечка кода Gemini 4 у Google — эксперты опасаются кражи базы моделей",
-   "url": "https://www.goha.ru/utechka-koda-gemini-4-u-google-eksperty-opasayutsya-krazhi-bazy-modelej-xLopeN",
-   "source": "GoHa",
-   "time": 1798714606,
-   "image": "https://images.goha.ru/E:BT/0Q/pDwxE1PoWe.jpg",
-   "text": "Инцидент с проникновением в тестовую среду Gemini 4 Hydrogen и Gemini 4 Carbon 24–25 декабря 2026 года мог затронуть более ценные активы Google, чем заявлено публично. Читать…"
-  },
-  {
-   "title": "Кладбище студий Electronic Arts закрыла 15 игр за 2026 год",
-   "url": "https://www.goha.ru/kladbishhe-studij-electronic-arts-zakryla-15-igr-za-2026-god-dJ0peN",
-   "source": "GoHa",
-   "time": 1798714512,
-   "image": "https://images.goha.ru/E:NX/Qi/4pPiz62csI.jpg",
-   "text": "2026 год стал для Electronic Arts временем жесткой реструктуризации: издатель отключил серверы и сервисы сразу для 15 игр, а главным ударом стало закрытие студии BioWare и…"
-  },
-  {
-   "title": "Театр для глупцов: экс-глава PlayStation Шон Лейден назвал консольные войны показным шоу ради продаж",
-   "url": "https://www.goha.ru/teatr-dlya-glupcov-eks-glava-playstation-shon-lejden-nazval-konsolnye-vojny-pokaznym-shou-radi-prodazh-xRry8B",
-   "source": "GoHa",
-   "time": 1798714397,
-   "image": "https://images.goha.ru/E:D3/IU/rugCmr7Zzb.jpg",
-   "text": "Бывший глава Sony Interactive Entertainment Worldwide Studios Шон Лейден в подкасте Kit & Krysta заявил, что консольные войны десятилетиями оставались театральным представлением…"
-  },
-  {
-   "title": "Авторы отличной RPG Queen’s Domain сменят жанр в новой игре — ориентируются на Resident Evil",
-   "url": "https://www.goha.ru/avtory-otlichnoj-rpg-queens-domain-smenyat-zhanr-v-novoj-igre-orientiruyutsya-na-resident-evil-dDm9eB",
-   "source": "GoHa",
-   "time": 1798714293,
-   "image": "https://images.goha.ru/E:Be/yJ/Iuk190NsoC.jpg",
-   "text": "Разработчики Queen’s Domain Эрик Бергер и Брэдли Бут в интервью Polygon рассказали, что их следующая игра отойдет от формулы King’s Field. Читать дальше →"
-  },
-  {
-   "title": "Поддержка Nintendo Switch от Tencent в Китае завершилась — ремонт и гарантия отключены",
-   "url": "https://www.goha.ru/podderzhka-nintendo-switch-ot-tencent-v-kitae-zavershilas-remont-i-garantiya-otklyucheny-4VepRn",
-   "source": "GoHa",
-   "time": 1798713578,
-   "image": "https://images.goha.ru/E:CL/vz/201tMGJ5J3.jpg",
-   "text": "Поддержка Nintendo Switch от Tencent в материковом Китае официально завершилась: ремонт и гарантийное обслуживание консоли прекращены вслед за отключением онлайн-сервисов в 2026…"
-  },
-  {
-   "title": "«У нас нулевая толерантность к ИИ» — разработчики Teamfight Tactics рассказали о своей позиции",
-   "url": "https://www.goha.ru/u-nas-nulevaya-tolerantnost-k-ii-razrabotchiki-teamfight-tactics-rasskazali-o-svoej-pozicii-dZ1pzX",
-   "source": "GoHa",
-   "time": 1798713323,
-   "image": "https://images.goha.ru/E:Bs/uy/WrO8H3g7d9.jpg",
-   "text": "Директор по продукту и ответственный за игровой процесс Teamfight Tactics опубликовал развернутый пост, в котором прямо заявил о позиции Riot относительно искусственного…"
-  },
-  {
    "title": "Вышла полная версия Zenderal – гигантской модификации для Skyrim и Enderal",
    "url": "https://coop-land.ru/helpguides/mods/37630-vyshla-polnaya-versiya-zenderal-gigantskoy-modifikacii-dlya-skyrim-i-enderal.html",
    "source": "Coop-Land",
    "time": 1798713010,
    "image": "https://coop-land.ru/uploads/posts/2026-12/1798713005_zenderal-1.0-_-official-release-trailer-0-13-screenshot.jpg",
    "text": "Игроков ждут обновленные бои, улучшенная графика, огнестрельное оружие и сотни заклинаний. А также продолжительное веселье с установкой всех 350 гигабайт модификации."
-  },
-  {
-   "title": "Корсет, плащ и пылающий хлыст – Феникс в Marvel Rivals получит самый дерзкий образ из комиксов",
-   "url": "https://shazoo.ru/2026/12/31/196438/korset-plashh-i-pylaiushhii-xlyst-feniks-v-marvel-rivals-polucit-samyi-derzkii-obraz-iz-komiksov",
-   "source": "Shazoo",
-   "time": 1798713000,
-   "image": "https://cdn.shazoo.ru/897088_RM58LDc_phoenix.jpg",
-   "text": "NetEase Games представила новый костюм для Феникс в Marvel Rivals, в котором Джин Грей предстанет Чёрной Королевой Клуба Адского Пламени. Облик поступит в магазин 1 января в 05:00…"
-  },
-  {
-   "title": "AI LIMIT получит в 2027 году версию для новой платформы, бесплатное обновление и масштабное сюжетное DLC",
-   "url": "https://www.goha.ru/ai-limit-poluchit-v-2027-godu-versiyu-dlya-novoj-platformy-besplatnoe-obnovlenie-i-masshtabnoe-syuzhetnoe-dlc-4w3DoZ",
-   "source": "GoHa",
-   "time": 1798711200,
-   "image": "https://images.goha.ru/E:DH/ZM/yRLyInrs1Z.jpg",
-   "text": "Продюсер по издательской части AI LIMIT Цзявэй Чжоу поделился с фанатами планами на 2027 год.Читать дальше →"
-  },
-  {
-   "title": "Первые тесты китайской видеокарты Moore Threads MTT S180 с 96 ГБ VRAM ставят ее на один уровень с RTX 5060",
-   "url": "https://www.goha.ru/pervye-testy-kitajskoj-videokarty-moore-threads-mtt-s180-s-96-gb-vram-stavyat-ee-na-odin-uroven-s-rtx-5060-lEDB06",
-   "source": "GoHa",
-   "time": 1798711200,
-   "image": "https://images.goha.ru/E:Mn/Qs/s7kGaCKN26.jpg",
-   "text": "На бумаге свежий флагман Moore Threads MTT S180 выглядит впечатляюще: двухчиповая архитектура, 96 ГБ видеопамяти и теоретическая вычислительная мощность, сопоставимая с GeForce…"
-  },
-  {
-   "title": "ModDB назвал топ-10 лучших модов 2026 года – половина из них сделана для Half-Life",
-   "url": "https://shazoo.ru/2026/12/31/196393/moddb-nazval-top-10-lucsix-modov-2026-goda-polovina-iz-nix-sdelana-dlia-half-life",
-   "source": "Shazoo",
-   "time": 1798711200,
-   "image": "https://cdn.shazoo.ru/897101_Sd04Fd7_20251123190959-1.jpg",
-   "text": "Портал ModDB подвёл итоги ежегодного читательского голосования Mod of the Year 2026. В этом году список превратился в настоящий бенефис сообщества Valve: больше половины топ-10…"
-  },
-  {
-   "title": "Оборона от сотен врагов и неизбежная гибель в трейлере стратегии Promoted to Die",
-   "url": "https://shazoo.ru/2026/12/31/196407/oborona-ot-soten-vragov-i-neizbeznaia-gibel-v-treilere-strategii-promoted-to-die",
-   "source": "Shazoo",
-   "time": 1798709400,
-   "image": "https://cdn.shazoo.ru/897014_6ctdNzD_attack.jpg",
-   "text": "Вышел анонсирующий трейлер Promoted to Die, одиночной стратегии в реальном времени в пиксельной графике. В первом трейлере нам показывают геймплей тайтла на разных планетах. Мы…"
-  },
-  {
-   "title": "\"Бухта вдов\" и \"Звездные войны: Видения. Девятый джедай\" вошли в топ-20 лучших новых сериалов 2026 года на Metacritic",
-   "url": "https://shazoo.ru/2026/12/31/196318/zvezdnye-voiny-videniia-deviatyi-dzedai-i-buxta-vdov-vosli-v-top-20-lucsix-novyx-serialov-2026-goda-na-metacritic",
-   "source": "Shazoo",
-   "time": 1798707600,
-   "image": "https://cdn.shazoo.ru/896841_PjDg98e_l-intro-1786630830.jpg",
-   "text": "Агрегатор Metacritic подвел итоги года и опубликовал официальный список самых высокооцененных дебютных сериалов (включая мини-сериалы), премьера которых состоялась в США в период…"
   },
   {
    "title": "GOG раздает квест Anna's Quest бесплатно",
@@ -890,68 +994,12 @@
    "text": "Забираем мрачную сказку Daedalic про девочку с телекинезом и говорящего мишку."
   },
   {
-   "title": "Геймдиректор Final Fantasy 7 Revelation не смог назвать любимого персонажа из игры, потому что \"это всё равно что спросить, кого ты любишь больше – маму или папу?\"",
-   "url": "https://shazoo.ru/2026/12/31/196325/geimdirektor-final-fantasy-7-revelation-ne-smog-nazvat-liubimogo-personaza-iz-igry-potomu-cto-eto-vse-ravno-cto-sprosit-kogo-ty-liubis-bolse-mamu-ili-papu",
-   "source": "Shazoo",
-   "time": 1798705800,
-   "image": "https://cdn.shazoo.ru/896849_P38Fgj9_sg-1790046037-95362919.jpg",
-   "text": "Геймдиректор Final Fantasy 7 Revelation Наоки Хамагути не может выбрать любимого персонажа, и дело не в желании избежать споров с фанатами. За годы работы над ремейком Клауд и…"
-  },
-  {
-   "title": "Автор \"Метро\" Дмитрий Глуховский прокомментировал решение признать создателей Metro 2039 \"нежелательной\" организацией в России",
-   "url": "https://shazoo.ru/2026/12/31/196443/avtor-metro-dmitrii-gluxovskii-prokommentiroval-resenie-priznat-sozdatelei-metro-2039-nezelatelnoi-organizaciei-v-rossii",
-   "source": "Shazoo",
-   "time": 1798704000,
-   "image": "https://cdn.shazoo.ru/897121_6Kfs037_metro-2039.jpg",
-   "text": "Министерство юстиции России внесло 4A Games, разработчика серии шутеров от первого лица Metro, в перечень \"нежелательных\" организаций. Сама запись датирована 17 декабря 2026 года,…"
-  },
-  {
-   "title": "27% жителей России не планируют смотреть сериал о Гарри Поттере от HBO",
-   "url": "https://shazoo.ru/2026/12/31/196422/27-zitelei-rossii-ne-planiruiut-smotret-serial-o-garri-pottere-ot-hbo",
-   "source": "Shazoo",
-   "time": 1798702200,
-   "image": "https://cdn.shazoo.ru/897064_1X4vZAL_haksbu6xcailkqa.jpeg",
-   "text": "Аналитики \"Ванта груп\", которая специализируется на консалтинге в индустрии развлечений, выяснили, как россияне относятся к новой экранизации книг Джоан Роулинг. Первый сезон…"
-  },
-  {
-   "title": "Почему именно Гэндальф пошёл с Братством Кольца, а Глорфиндел остался в Ривенделле",
-   "url": "https://shazoo.ru/2026/12/31/196406/pocemu-imenno-gendalf-posel-s-bratstvom-kolca-a-glorfindel-ostalsia-v-rivendelle",
-   "source": "Shazoo",
-   "time": 1798700400,
-   "image": "https://cdn.shazoo.ru/897013_C2Rkfbq_gandalf.jpg",
-   "text": "Глорфиндела, эльфийского владыку из Ривенделла, по популярной версии не взяли в Братство Кольца, так как в незримом мире он сиял слишком ярко для тайной миссии. Но тогда возникает…"
-  },
-  {
-   "title": "Отец довел дочерь до слез из-за судьбы Мордина в Mass Effect 3",
-   "url": "https://shazoo.ru/2026/12/31/196405/otec-dovel-docer-do-slez-iz-za-sudby-mordina-v-mass-effect-3",
-   "source": "Shazoo",
-   "time": 1798698600,
-   "image": "https://cdn.shazoo.ru/897012_WxGs3fz_asari.jpg",
-   "text": "Мордин Солус в Mass Effect 3 снова довёл человека до слёз. На этот раз под удар попала 17-летняя девушка, которая всю трилогию лично решала за Шепарда, кого спасать, кого прощать…"
-  },
-  {
-   "title": "Даже спустя 20 лет геймеры поражаются атмосферой первой The Witcher и её арт-дизайном",
-   "url": "https://shazoo.ru/2026/12/31/196353/daze-spustia-20-let-geimery-porazaiutsia-atmosferoi-pervoi-the-witcher-i-ee-art-dizainom",
-   "source": "Shazoo",
-   "time": 1798696800,
-   "image": "https://cdn.shazoo.ru/896894_OUHv7r1_5.jpg",
-   "text": "Графика стареет быстрее всего остального в играх, и через пять лет вчерашний технологический прорыв уже вызывает неловкую улыбку. Но иногда случается обратное: тайтл с угловатыми…"
-  },
-  {
    "title": "1,9 млрд убийств и 82 млн смертей в статистке Assassin's Creed: Black Flag Resynced",
    "url": "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced",
    "source": "StopGame",
    "time": 1798694283,
    "image": "https://images.stopgame.ru/news/2026/12/31/Sb9D4GePr.jpg",
    "text": "[…]"
-  },
-  {
-   "title": "Фанат Crusader Kings 3 увидел в игре иссохших мумий вместо своих героев и с ужасом узнал, что на самом деле так выглядят все персонажи в игре под одеждой",
-   "url": "https://shazoo.ru/2026/12/31/196434/fanat-crusader-kings-3-uvidel-v-igre-issoxsix-mumii-vmesto-svoix-geroev-i-s-uzasom-uznal-cto-na-samom-dele-tak-vygliadiat-vse-personazi-v-igre-pod-odezdoi",
-   "source": "Shazoo",
-   "time": 1798693200,
-   "image": "https://cdn.shazoo.ru/897076_FLGc4rl_lmnayujw84ai1.jpeg",
-   "text": "Видеоигровая графика во многом держится на том, чего игрок никогда не должен увидеть. Достаточно одного сбоя, и благородный средневековый двор превращается в собрание иссохших…"
   },
   {
    "title": "PS+ в январе — Ghost of Yōtei: Legends, Kena, Party Animals и Tails of Iron 2",
@@ -984,46 +1032,6 @@
    "time": 1798664100,
    "image": "https://gamemag.ru/images/cache/Reviews/Reviews2752/44d46bd712-1_450x350.webp",
    "text": "Разработчикам удалось совместить зрелищную постановку уровня большого кино, едкую сатиру и беспрецедентную для серии свободу действий."
-  },
-  {
-   "title": "Учёные выяснили, когда запечатали пещеру с 60 тысячами древних рукописей в Китае",
-   "url": "https://shazoo.ru/2026/12/30/196402/ucenye-vyiasnili-kogda-zapecatali-peshheru-s-60-tysiacami-drevnix-rukopisei-v-kitae",
-   "source": "Shazoo",
-   "time": 1798660800,
-   "image": "https://cdn.shazoo.ru/897084_2FnM6MK_cave.jpg",
-   "text": "Международная группа учёных впервые установила, когда запечатали знаменитую \"библиотечную пещеру\" в китайском Дуньхуане. Радиоуглеродный анализ штукатурки у входа показал, что…"
-  },
-  {
-   "title": "Samsung представила огромный 200-мегапиксельный сенсор, но Galaxy S27 Ultra его вряд ли получит",
-   "url": "https://shazoo.ru/2026/12/30/196366/samsung-predstavila-ogromnyi-200-megapikselnyi-sensor-no-galaxy-s27-ultra-ego-vriad-li-polucit",
-   "source": "Shazoo",
-   "time": 1798659000,
-   "image": "https://cdn.shazoo.ru/897001_oRRHC4e_samsung.jpg",
-   "text": "Samsung представила ISOCELL HPU, мобильный сенсор на 200 мегапикселей с крупным для смартфонов оптическим форматом 1/1,1 дюйма. Но в линейке Galaxy S27 он, скорее всего, не…"
-  },
-  {
-   "title": "Valve назвала самые популярные игры Steam за 2026 год",
-   "url": "https://coop-land.ru/news/37626-valve-nazvala-samye-populyarnye-igry-steam-za-2026-god.html",
-   "source": "Coop-Land",
-   "time": 1798658366,
-   "image": "https://coop-land.ru/uploads/posts/2026-12/1798658392_bez-imeni-1.jpg",
-   "text": "Valve подвела финансовые итоги года в Steam и назвала дюжину новинок с наибольшей выручкой. К монстрам уровня Call of Duty и Forza пробилась инди-игра."
-  },
-  {
-   "title": "Дуайт Шрут и Рон Свонсон впервые встретятся на одной сцене в кроссовере \"Офиса\" и \"Парков и зон отдыха\"",
-   "url": "https://shazoo.ru/2026/12/30/196398/duait-srut-i-ron-svonson-vpervye-vstretiatsia-na-odnoi-scene-v-krossovere-ofisa-i-parkov-i-zon-otdyxa",
-   "source": "Shazoo",
-   "time": 1798657200,
-   "image": "https://cdn.shazoo.ru/897082_SpR0SlX_cover.jpg",
-   "text": "Рэйн Уилсон и Ник Офферман снова сыграют Дуайта Шрута и Рона Свонсона в живом кроссовере \"Офиса\" и \"Парков и зон отдыха\". Благотворительное шоу состоится 7 марта 2027 года в…"
-  },
-  {
-   "title": "Китай хочет запретить производство, продажу и даже хранение майнеров для добычи биткоина",
-   "url": "https://shazoo.ru/2026/12/30/196385/kitai-xocet-zapretit-proizvodstvo-prodazu-i-daze-xranenie-mainerov-dlia-dobyci-bitkoina",
-   "source": "Shazoo",
-   "time": 1798655400,
-   "image": "https://cdn.shazoo.ru/897058_7ED5TvB_china.jpg",
-   "text": "Китай готовит новые ограничения для криптоиндустрии, самые жёсткие с 2021 года, когда в стране запретили майнинг. Теперь запрет может распространиться не только на добычу…"
   },
   {
    "title": "Самые популярные новости, статьи и обзоры за 2026 год",
@@ -1192,14 +1200,6 @@
    "time": 1798621140,
    "image": "https://newcdn.igromania.ru//r/8b5797b9735d03f6e730203cef0b0ece/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/30/68b2ed3e-2b7b-45a0-bfb6-3493ab5dc44e.jpg",
    "text": "Студия lemorion_1224 объявила, что продажи MECCHA CHAMELEON превысили 22 000 000 копий! Напомним, что популярная игра в прятки вышла 10 июня только на PC."
-  },
-  {
-   "title": "В Delta Force возвращается коллаборация с «Пилой» — с 1 января по 14 февраля",
-   "url": "https://www.igromania.ru/news/171096/v-delta-force-vozvraschaetsya-kollaboratsiya-s-piloj-s-1-yanvarya-po-14-fevralya/",
-   "source": "Игромания",
-   "time": 1798619862,
-   "image": "https://newcdn.igromania.ru//r/8953a5b5f70160dafcdcf056e3b0eed4/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2026/12/30/74f9fd05-e9d4-4550-b08d-a51fdf4fdb52.jpg",
-   "text": "Создатели многопользовательского шутера Delta Force (2025) из TiMi Studio Group объявили о возвращении коллаборации с франшизой «Пила»."
   }
  ]
 }
